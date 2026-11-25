@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"assignments/assignment_06/requirements.md","startedAt":"2026-11-25T17:56:06.083Z","attemptId":"9d9f5585-2c72-4706-bbb8-960828b54848","segmentId":"bdd95fd4-199b-449d-b0de-7af649083d4f","sourceWindowId":"f8cbecab-e09b-42a8-8099-c64c38311d54","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"7fb70056507aa4037bdab0ac9d9df8cce3ced779","seq":1,"ms":-55,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-55,"op":"fs.create"}
+{"seq":3,"ms":321372,"op":"end"}
