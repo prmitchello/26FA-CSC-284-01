@@ -6850,3 +6850,6 @@
 {"executionId":"90821617-98b3-43df-9a34-234287fe8dbc","terminalId":"924e4351-1ce3-45eb-b99c-52ae978e1d6c","commandLine":"cd ..","confidence":2,"doc":11,"seq":6849,"ms":79571753,"op":"terminal.start"}
 {"executionId":"90821617-98b3-43df-9a34-234287fe8dbc","terminalId":"924e4351-1ce3-45eb-b99c-52ae978e1d6c","data":"\u001b]633;C\u0007\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                         \r \r","doc":11,"seq":6850,"ms":79571754,"op":"terminal.output"}
 {"executionId":"90821617-98b3-43df-9a34-234287fe8dbc","terminalId":"924e4351-1ce3-45eb-b99c-52ae978e1d6c","commandLine":"cd ..","confidence":2,"exitCode":0,"doc":11,"seq":6851,"ms":79571754,"op":"terminal.end"}
+{"branch":"main","commit":"7fb70056507aa4037bdab0ac9d9df8cce3ced779","seq":6852,"ms":79650272,"op":"source.context"}
+{"doc":4,"seq":6853,"ms":79650272,"op":"close"}
+{"doc":2,"seq":6854,"ms":79650716,"op":"close"}
