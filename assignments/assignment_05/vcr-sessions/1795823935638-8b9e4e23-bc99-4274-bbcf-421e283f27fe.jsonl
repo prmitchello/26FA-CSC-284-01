@@ -8,3 +8,4 @@
 {"executionId":"67a5ffa2-08d4-42dd-82b9-515b007cb991","terminalId":"4a6e8028-aee0-4426-8916-1298735e6691","commandLine":"","confidence":2,"doc":2,"seq":7,"ms":274418,"op":"terminal.start"}
 {"executionId":"67a5ffa2-08d4-42dd-82b9-515b007cb991","terminalId":"4a6e8028-aee0-4426-8916-1298735e6691","data":"\u001b]633;C\u0007","doc":2,"seq":8,"ms":274419,"op":"terminal.output"}
 {"executionId":"67a5ffa2-08d4-42dd-82b9-515b007cb991","terminalId":"4a6e8028-aee0-4426-8916-1298735e6691","commandLine":"","confidence":2,"exitCode":null,"doc":2,"seq":9,"ms":274419,"op":"terminal.end"}
+{"seq":10,"ms":307342,"op":"end"}
