@@ -203,3 +203,4 @@
 {"executionId":"2e005e9a-ad3f-41e8-ac4c-4fa472029ba2","exitCode":0,"doc":2,"seq":202,"ms":945090,"op":"task.processEnd"}
 {"executionId":"2e005e9a-ad3f-41e8-ac4c-4fa472029ba2","doc":2,"seq":203,"ms":945091,"op":"task.end"}
 {"executionId":"9df1555f-b8a8-4f25-83a7-a43940b9a5af","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":204,"ms":945093,"op":"debug.start"}
+{"executionId":"9df1555f-b8a8-4f25-83a7-a43940b9a5af","doc":2,"seq":205,"ms":960283,"op":"debug.end"}
