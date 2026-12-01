@@ -332,3 +332,29 @@
 {"version":197,"changes":[{"offset":618,"length":0,"text":"d"}],"doc":1,"seq":331,"ms":468254,"op":"edit"}
 {"version":198,"changes":[{"offset":619,"length":0,"text":"l"}],"doc":1,"seq":332,"ms":468352,"op":"edit"}
 {"doc":1,"seq":333,"ms":469365,"op":"save"}
+{"version":199,"changes":[{"offset":141,"length":0,"text":"("}],"doc":1,"seq":334,"ms":498396,"op":"edit"}
+{"doc":1,"seq":335,"ms":499405,"op":"save"}
+{"version":200,"changes":[{"offset":145,"length":0,"text":")"}],"doc":1,"seq":336,"ms":500573,"op":"edit"}
+{"doc":1,"seq":337,"ms":501588,"op":"save"}
+{"text":"#include <iostream>\n#include <regex>\n#include <fstream>\n// #include <ifstream>\n\nusing namespace std;\n\nint main(){\n\n\n    std::regex pattern(\"\\(\\d+)\\\");\n\n    std::smatch match;\n\n\n    fstream file (\"textFile.txt\");\n    // file = new file (\"textFile.txt\");\n\n    if(file.is_open()){\n        std::cout<<\"the file was open\"<<endl;\n    }else{\n        std::cout<<\"file could not be opened\";\n    }\n\n\n    std::string line;\n\n    int c =0;\n    while(c !=3 ){\n\n        getline(file,line);\n\n        cout<<line<<endl;\n\n        if(std::regex_match(line,pattern)){\n            cout<<\"match\";\n        }else{\n            cout<<\"no match\"<<endl;\n        }\n\n        c++;\n    }\n\n}\n\n// int main() {\n//     std::regex pattern(\"\\\\d+\");\n//     std::string text = \"12345\";\n\n//     if (std::regex_match(text, pattern)) {\n//         std::cout << \"Valid number\";\n//     }\n// }\n\n\n// #include <iostream>\n// #include <regex>\n\n// int main() {\n//     std::regex pattern(\"\\\\d+\");\n//     std::smatch match;\n\n//     std::string text = \"Age: 25\";\n\n//     if (std::regex_search(text, match, pattern)) {\n//         std::cout << match.str();\n//     }\n// }\n","version":201,"snapshot":true,"doc":1,"seq":338,"ms":509062,"op":"edit"}
+{"version":202,"changes":[{"offset":147,"length":0,"text":"\\"}],"doc":1,"seq":339,"ms":509224,"op":"edit"}
+{"version":203,"changes":[{"offset":148,"length":0,"text":"s"}],"doc":1,"seq":340,"ms":509520,"op":"edit"}
+{"doc":1,"seq":341,"ms":510533,"op":"save"}
+{"version":204,"changes":[{"offset":149,"length":0,"text":"+"}],"doc":1,"seq":342,"ms":511455,"op":"edit"}
+{"doc":1,"seq":343,"ms":512469,"op":"save"}
+{"version":205,"changes":[{"offset":150,"length":0,"text":"[]"}],"doc":1,"seq":344,"ms":514520,"op":"edit"}
+{"doc":1,"seq":345,"ms":515533,"op":"save"}
+{"version":206,"changes":[{"offset":151,"length":0,"text":"-"}],"doc":1,"seq":346,"ms":516467,"op":"edit"}
+{"version":207,"changes":[{"offset":152,"length":0,"text":"="}],"doc":1,"seq":347,"ms":516580,"op":"edit"}
+{"doc":1,"seq":348,"ms":517594,"op":"save"}
+{"version":208,"changes":[{"offset":152,"length":1,"text":""}],"doc":1,"seq":349,"ms":517920,"op":"edit"}
+{"version":209,"changes":[{"offset":152,"length":0,"text":"+"}],"doc":1,"seq":350,"ms":518211,"op":"edit"}
+{"doc":1,"seq":351,"ms":519226,"op":"save"}
+{"version":210,"changes":[{"offset":153,"length":0,"text":"*"}],"doc":1,"seq":352,"ms":519446,"op":"edit"}
+{"doc":1,"seq":353,"ms":520460,"op":"save"}
+{"version":211,"changes":[{"offset":154,"length":0,"text":"/"}],"doc":1,"seq":354,"ms":520795,"op":"edit"}
+{"doc":1,"seq":355,"ms":521802,"op":"save"}
+{"executionId":"9a9ef0fe-7038-4771-83cc-2039f8bfd2a9","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"doc":2,"seq":356,"ms":525339,"op":"terminal.start"}
+{"executionId":"9a9ef0fe-7038-4771-83cc-2039f8bfd2a9","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":357,"ms":525390,"op":"terminal.output"}
+{"executionId":"9a9ef0fe-7038-4771-83cc-2039f8bfd2a9","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"the file was open\r\n1 + 2 =\r\nno match\r\n4 * 5 =\r\nno match\r\n10 - 3 =\r\nno match\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":358,"ms":525461,"op":"terminal.output"}
+{"executionId":"9a9ef0fe-7038-4771-83cc-2039f8bfd2a9","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":0,"doc":2,"seq":359,"ms":525461,"op":"terminal.end"}
