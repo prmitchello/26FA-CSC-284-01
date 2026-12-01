@@ -7,3 +7,5 @@
 {"source":"workspace","doc":1,"seq":6,"ms":17018,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":7,"ms":17097,"op":"fs.create"}
 {"text":"","version":1,"path":"regex.cpp","snapshot":true,"doc":2,"seq":8,"ms":22882,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\n#include <regex>\n\nint main() {\n    std::regex pattern(\"\\\\d+\");\n    std::string text = \"12345\";\n\n    if (std::regex_match(text, pattern)) {\n        std::cout << \"Valid number\";\n    }\n}\n"}],"doc":2,"seq":9,"ms":85162,"op":"edit"}
+{"doc":2,"seq":10,"ms":86188,"op":"save"}

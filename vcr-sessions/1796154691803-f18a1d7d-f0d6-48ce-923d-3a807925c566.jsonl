@@ -3,3 +3,20 @@
 {"text":"{\n    \"configurations\": [\n        {\n            \"name\": \"Mac\",\n            \"includePath\": [\n                \"${workspaceFolder}/**\"\n            ],\n            \"defines\": [],\n            \"compilerPath\": \"/opt/homebrew/bin/g++-16\",\n            \"cStandard\": \"c17\",\n            \"cppStandard\": \"c++20\",\n            \"intelliSenseMode\": \"macos-gcc-arm64\"\n        }\n    ],\n    \"version\": 4\n}\n","version":1,"path":".vscode/c_cpp_properties.json","snapshot":true,"doc":1,"seq":2,"ms":-4120,"op":"snap"}
 {"text":"","version":1,"path":"exercises/module_11_regularExpressions","snapshot":true,"doc":2,"seq":3,"ms":41606,"op":"snap"}
 {"doc":2,"seq":4,"ms":53335,"op":"close"}
+{"executionId":"9f41e436-8b83-434e-af2d-b8db1ef500d8","name":"C/C++: g++-16 build active file","type":"cppbuild","path":".","doc":3,"seq":5,"ms":133552,"op":"task.start"}
+{"executionId":"9f41e436-8b83-434e-af2d-b8db1ef500d8","processId":-1,"doc":3,"seq":6,"ms":133589,"op":"task.processStart"}
+{"source":"watcher","path":".vscode/build/regex.out","doc":4,"seq":7,"ms":135248,"op":"fs.create"}
+{"executionId":"9f41e436-8b83-434e-af2d-b8db1ef500d8","exitCode":0,"doc":3,"seq":8,"ms":135272,"op":"task.processEnd"}
+{"executionId":"9f41e436-8b83-434e-af2d-b8db1ef500d8","doc":3,"seq":9,"ms":135273,"op":"task.end"}
+{"executionId":"08280b0c-4170-457f-8aa6-a9d6ec23ec61","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":3,"seq":10,"ms":135290,"op":"debug.start"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM","doc":5,"seq":11,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents","doc":6,"seq":12,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Info.plist","doc":7,"seq":13,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources","doc":8,"seq":14,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/DWARF","doc":9,"seq":15,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/DWARF/regex.out","doc":10,"seq":16,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/Relocations","doc":11,"seq":17,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/Relocations/aarch64","doc":12,"seq":18,"ms":135353,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/Relocations/aarch64/regex.out.yml","doc":13,"seq":19,"ms":135353,"op":"fs.create"}
+{"executionId":"08280b0c-4170-457f-8aa6-a9d6ec23ec61","doc":3,"seq":20,"ms":135923,"op":"debug.end"}
+{"doc":1,"seq":21,"ms":175710,"op":"close"}
