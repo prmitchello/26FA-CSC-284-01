@@ -33,3 +33,13 @@
 {"executionId":"1c8eb220-ab84-4248-b02e-44d5077de2e7","terminalId":"2c13de87-d689-4ea4-88c3-a861aa194d7e","data":"\u001b]633;C\u0007","doc":1,"seq":32,"ms":863974,"op":"terminal.output"}
 {"executionId":"1c8eb220-ab84-4248-b02e-44d5077de2e7","terminalId":"2c13de87-d689-4ea4-88c3-a861aa194d7e","data":"25\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                                                             \r \r","doc":1,"seq":33,"ms":864077,"op":"terminal.output"}
 {"executionId":"1c8eb220-ab84-4248-b02e-44d5077de2e7","terminalId":"2c13de87-d689-4ea4-88c3-a861aa194d7e","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":0,"doc":1,"seq":34,"ms":864077,"op":"terminal.end"}
+{"text":"","version":1,"path":"textFile.txt","snapshot":true,"doc":3,"seq":35,"ms":1402926,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\n#include <regex>\n\nint main() {\n    std::regex pattern(\"\\\\d+\");\n    std::smatch match;\n\n    std::string text = \"Age: 25\";\n\n    if (std::regex_search(text, match, pattern)) {\n        std::cout << match.str();\n    }\n"}],"doc":3,"seq":36,"ms":1404049,"op":"edit"}
+{"doc":3,"seq":37,"ms":1405068,"op":"save"}
+{"version":3,"reason":1,"changes":[{"offset":0,"length":233,"text":""}],"doc":3,"seq":38,"ms":1405359,"op":"edit"}
+{"doc":3,"seq":39,"ms":1406886,"op":"save"}
+{"version":4,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"1 + 2 =\n4 * 5 =\n10 - 3 =\n8 / 2 =\n5 / 0 =\n"}],"doc":3,"seq":40,"ms":1410357,"op":"edit"}
+{"doc":3,"seq":41,"ms":1411373,"op":"save"}
+{"version":5,"changes":[{"offset":40,"length":1,"text":""}],"doc":3,"seq":42,"ms":1412478,"op":"edit"}
+{"version":6,"changes":[{"offset":40,"length":0,"text":"\n"}],"doc":3,"seq":43,"ms":1413870,"op":"edit"}
+{"doc":3,"seq":44,"ms":1413885,"op":"save"}

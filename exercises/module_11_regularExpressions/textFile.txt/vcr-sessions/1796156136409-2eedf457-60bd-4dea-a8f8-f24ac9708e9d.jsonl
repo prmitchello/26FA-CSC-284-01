@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_11_regularExpressions/textFile.txt","startedAt":"2026-12-01T20:15:36.410Z","attemptId":"afd55799-49d6-4a09-8a9e-88aa5b441858","segmentId":"b1cc3283-3b5c-49c7-b296-820cb656f0a4","sourceWindowId":"5e8edf06-4f8b-4fe3-b956-d81be75104d0","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"7fb70056507aa4037bdab0ac9d9df8cce3ced779","seq":1,"ms":-68,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-68,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":7,"op":"fs.create"}
