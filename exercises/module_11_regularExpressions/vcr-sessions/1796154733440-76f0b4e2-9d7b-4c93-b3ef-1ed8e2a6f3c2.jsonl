@@ -9,3 +9,19 @@
 {"text":"","version":1,"path":"regex.cpp","snapshot":true,"doc":2,"seq":8,"ms":22882,"op":"snap"}
 {"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\n#include <regex>\n\nint main() {\n    std::regex pattern(\"\\\\d+\");\n    std::string text = \"12345\";\n\n    if (std::regex_match(text, pattern)) {\n        std::cout << \"Valid number\";\n    }\n}\n"}],"doc":2,"seq":9,"ms":85162,"op":"edit"}
 {"doc":2,"seq":10,"ms":86188,"op":"save"}
+{"version":3,"changes":[{"offset":204,"length":0,"text":"\n"}],"doc":2,"seq":11,"ms":828125,"op":"edit"}
+{"version":4,"changes":[{"offset":205,"length":0,"text":"\n"}],"doc":2,"seq":12,"ms":828265,"op":"edit"}
+{"version":5,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":206,"length":0,"text":"#include <iostream>\n#include <regex>\n\nint main() {\n    std::regex pattern(\"\\\\d+\");\n    std::smatch match;\n\n    std::string text = \"Age: 25\";\n\n    if (std::regex_search(text, match, pattern)) {\n        std::cout << match.str();\n    }\n"}],"doc":2,"seq":13,"ms":828966,"op":"edit"}
+{"doc":2,"seq":14,"ms":829979,"op":"save"}
+{"version":6,"changes":[{"offset":439,"length":0,"text":"}"}],"doc":2,"seq":15,"ms":833023,"op":"edit"}
+{"version":7,"changes":[{"offset":440,"length":0,"text":"\n"}],"doc":2,"seq":16,"ms":834026,"op":"edit"}
+{"doc":2,"seq":17,"ms":834040,"op":"save"}
+{"version":8,"changes":[{"offset":439,"length":0,"text":"// "},{"offset":433,"length":0,"text":"// "},{"offset":399,"length":0,"text":"// "},{"offset":348,"length":0,"text":"// "},{"offset":313,"length":0,"text":"// "},{"offset":289,"length":0,"text":"// "},{"offset":257,"length":0,"text":"// "},{"offset":244,"length":0,"text":"// "},{"offset":226,"length":0,"text":"// "},{"offset":206,"length":0,"text":"// "}],"doc":2,"seq":18,"ms":840020,"op":"edit"}
+{"version":9,"changes":[{"offset":209,"length":261,"text":""}],"doc":2,"seq":19,"ms":840807,"op":"edit"}
+{"doc":2,"seq":20,"ms":841828,"op":"save"}
+{"version":10,"reason":1,"changes":[{"offset":209,"length":0,"text":"#include <iostream>\n// #include <regex>\n\n// int main() {\n//     std::regex pattern(\"\\\\d+\");\n//     std::smatch match;\n\n//     std::string text = \"Age: 25\";\n\n//     if (std::regex_search(text, match, pattern)) {\n//         std::cout << match.str();\n//     }\n// }"}],"doc":2,"seq":21,"ms":841963,"op":"edit"}
+{"doc":2,"seq":22,"ms":842970,"op":"save"}
+{"version":11,"changes":[{"offset":466,"length":3,"text":""},{"offset":457,"length":3,"text":""},{"offset":420,"length":3,"text":""},{"offset":366,"length":3,"text":""},{"offset":328,"length":3,"text":""},{"offset":301,"length":3,"text":""},{"offset":266,"length":3,"text":""},{"offset":250,"length":3,"text":""},{"offset":229,"length":3,"text":""},{"offset":206,"length":3,"text":""}],"doc":2,"seq":23,"ms":843524,"op":"edit"}
+{"doc":2,"seq":24,"ms":844541,"op":"save"}
+{"version":12,"changes":[{"offset":439,"length":0,"text":"// "},{"offset":433,"length":0,"text":"// "},{"offset":399,"length":0,"text":"// "},{"offset":348,"length":0,"text":"// "},{"offset":313,"length":0,"text":"// "},{"offset":289,"length":0,"text":"// "},{"offset":257,"length":0,"text":"// "},{"offset":244,"length":0,"text":"// "},{"offset":226,"length":0,"text":"// "},{"offset":206,"length":0,"text":"// "}],"doc":2,"seq":25,"ms":849058,"op":"edit"}
+{"doc":2,"seq":26,"ms":850075,"op":"save"}
