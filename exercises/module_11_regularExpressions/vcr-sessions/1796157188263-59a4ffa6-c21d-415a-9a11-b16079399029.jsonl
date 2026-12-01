@@ -47,3 +47,41 @@
 {"version":36,"changes":[{"offset":528,"length":0,"text":"c"}],"doc":1,"seq":46,"ms":55242,"op":"edit"}
 {"version":37,"changes":[{"offset":529,"length":0,"text":"h"}],"doc":1,"seq":47,"ms":55264,"op":"edit"}
 {"doc":1,"seq":48,"ms":56274,"op":"save"}
+{"version":38,"changes":[{"offset":531,"length":0,"text":":"}],"doc":1,"seq":49,"ms":56969,"op":"edit"}
+{"version":39,"changes":[{"offset":531,"length":1,"text":""}],"doc":1,"seq":50,"ms":57606,"op":"edit"}
+{"version":40,"changes":[{"offset":531,"length":0,"text":":"}],"doc":1,"seq":51,"ms":58335,"op":"edit"}
+{"doc":1,"seq":52,"ms":59343,"op":"save"}
+{"version":41,"changes":[{"offset":531,"length":1,"text":""}],"doc":1,"seq":53,"ms":61318,"op":"edit"}
+{"version":42,"changes":[{"offset":531,"length":0,"text":";"}],"doc":1,"seq":54,"ms":62001,"op":"edit"}
+{"doc":1,"seq":55,"ms":63010,"op":"save"}
+{"version":43,"changes":[{"offset":532,"length":0,"text":"6"}],"doc":1,"seq":56,"ms":64501,"op":"edit"}
+{"version":44,"changes":[{"offset":532,"length":1,"text":""}],"doc":1,"seq":57,"ms":65207,"op":"edit"}
+{"doc":1,"seq":58,"ms":66214,"op":"save"}
+{"executionId":"4bb2d968-d938-4efd-a453-d4d813af9ae0","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"path":".","doc":2,"seq":59,"ms":83023,"op":"terminal.start"}
+{"executionId":"4bb2d968-d938-4efd-a453-d4d813af9ae0","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":60,"ms":83074,"op":"terminal.output"}
+{"executionId":"4bb2d968-d938-4efd-a453-d4d813af9ae0","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":61,"ms":88545,"op":"terminal.output"}
+{"executionId":"4bb2d968-d938-4efd-a453-d4d813af9ae0","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"^C","confidence":2,"exitCode":130,"doc":2,"seq":62,"ms":88545,"op":"terminal.end"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"doc":2,"seq":63,"ms":92874,"op":"terminal.start"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":64,"ms":92924,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"s","doc":2,"seq":65,"ms":97078,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"d","doc":2,"seq":66,"ms":97232,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"f","doc":2,"seq":67,"ms":97286,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":68,"ms":97502,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"s","doc":2,"seq":69,"ms":97856,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"d","doc":2,"seq":70,"ms":97938,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"f","doc":2,"seq":71,"ms":97990,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":72,"ms":98154,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"sd","doc":2,"seq":73,"ms":98655,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"f","doc":2,"seq":74,"ms":98803,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":75,"ms":98904,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"s","doc":2,"seq":76,"ms":99318,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"df","doc":2,"seq":77,"ms":99501,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":78,"ms":99628,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"fds","doc":2,"seq":79,"ms":100356,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":80,"ms":100529,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"sfd","doc":2,"seq":81,"ms":101089,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\r\n","doc":2,"seq":82,"ms":101228,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":83,"ms":103820,"op":"terminal.output"}
+{"executionId":"11ed408b-bcef-4bb0-91cd-eabd0e8a3e5e","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":130,"doc":2,"seq":84,"ms":103820,"op":"terminal.end"}
+{"text":"1 + 2 =\n4 * 5 =\n10 - 3 =\n8 / 2 =\n5 / 0 =\n","version":1,"path":"textFile.txt","snapshot":true,"doc":3,"seq":85,"ms":106550,"op":"snap"}
+{"version":45,"changes":[{"offset":449,"length":4,"text":"l"}],"doc":1,"seq":86,"ms":116389,"op":"edit"}
