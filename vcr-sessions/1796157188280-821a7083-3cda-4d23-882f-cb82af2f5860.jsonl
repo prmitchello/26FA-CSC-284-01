@@ -251,3 +251,15 @@
 {"executionId":"3f5a768a-9677-4c83-958a-032c0729f38e","exitCode":0,"doc":2,"seq":250,"ms":1669901,"op":"task.processEnd"}
 {"executionId":"3f5a768a-9677-4c83-958a-032c0729f38e","doc":2,"seq":251,"ms":1669902,"op":"task.end"}
 {"executionId":"6ffb4319-2606-4879-a9b7-4163fac50d2f","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":252,"ms":1669904,"op":"debug.start"}
+{"executionId":"6ffb4319-2606-4879-a9b7-4163fac50d2f","doc":2,"seq":253,"ms":1681090,"op":"debug.end"}
+{"executionId":"47d01ff3-fcdb-4f3f-be30-1193bd602f03","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":254,"ms":1681464,"op":"task.start"}
+{"executionId":"47d01ff3-fcdb-4f3f-be30-1193bd602f03","processId":-1,"doc":2,"seq":255,"ms":1681467,"op":"task.processStart"}
+{"executionId":"47d01ff3-fcdb-4f3f-be30-1193bd602f03","exitCode":0,"doc":2,"seq":256,"ms":1683031,"op":"task.processEnd"}
+{"executionId":"47d01ff3-fcdb-4f3f-be30-1193bd602f03","doc":2,"seq":257,"ms":1683031,"op":"task.end"}
+{"executionId":"6ffb4319-2606-4879-a9b7-4163fac50d2f","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":258,"ms":1683047,"op":"debug.start"}
+{"executionId":"6ffb4319-2606-4879-a9b7-4163fac50d2f","doc":2,"seq":259,"ms":1718116,"op":"debug.end"}
+{"executionId":"cfe1defc-79c0-47f5-9c14-74f50276fea2","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":260,"ms":1718488,"op":"task.start"}
+{"executionId":"cfe1defc-79c0-47f5-9c14-74f50276fea2","processId":-1,"doc":2,"seq":261,"ms":1718490,"op":"task.processStart"}
+{"executionId":"cfe1defc-79c0-47f5-9c14-74f50276fea2","exitCode":0,"doc":2,"seq":262,"ms":1719844,"op":"task.processEnd"}
+{"executionId":"cfe1defc-79c0-47f5-9c14-74f50276fea2","doc":2,"seq":263,"ms":1719845,"op":"task.end"}
+{"executionId":"6ffb4319-2606-4879-a9b7-4163fac50d2f","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":264,"ms":1719850,"op":"debug.start"}
