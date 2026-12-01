@@ -20,3 +20,9 @@
 {"source":"watcher","path":".vscode/build/regex.out.dSYM/Contents/Resources/Relocations/aarch64/regex.out.yml","doc":13,"seq":19,"ms":135353,"op":"fs.create"}
 {"executionId":"08280b0c-4170-457f-8aa6-a9d6ec23ec61","doc":3,"seq":20,"ms":135923,"op":"debug.end"}
 {"doc":1,"seq":21,"ms":175710,"op":"close"}
+{"executionId":"6c1b9236-55b3-4569-add1-ebc1dab5763f","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":3,"seq":22,"ms":904014,"op":"task.start"}
+{"executionId":"6c1b9236-55b3-4569-add1-ebc1dab5763f","processId":-1,"doc":3,"seq":23,"ms":904017,"op":"task.processStart"}
+{"executionId":"6c1b9236-55b3-4569-add1-ebc1dab5763f","exitCode":0,"doc":3,"seq":24,"ms":905510,"op":"task.processEnd"}
+{"executionId":"6c1b9236-55b3-4569-add1-ebc1dab5763f","doc":3,"seq":25,"ms":905511,"op":"task.end"}
+{"executionId":"630c5562-f02c-46bb-b4e2-c6616bc16ef6","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":3,"seq":26,"ms":905517,"op":"debug.start"}
+{"executionId":"630c5562-f02c-46bb-b4e2-c6616bc16ef6","doc":3,"seq":27,"ms":905716,"op":"debug.end"}
