@@ -4,3 +4,6 @@
 {"source":"watcher","doc":1,"seq":3,"ms":74,"op":"fs.create"}
 {"source":"workspace","doc":1,"seq":4,"ms":11699,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":5,"ms":11774,"op":"fs.delete"}
+{"source":"workspace","doc":1,"seq":6,"ms":17018,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":7,"ms":17097,"op":"fs.create"}
+{"text":"","version":1,"path":"regex.cpp","snapshot":true,"doc":2,"seq":8,"ms":22882,"op":"snap"}
