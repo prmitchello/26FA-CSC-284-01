@@ -113,3 +113,9 @@
 {"executionId":"efdf10c4-4d6e-4fa2-b18e-3c7e99544d50","doc":2,"seq":112,"ms":92796,"op":"task.end"}
 {"executionId":"3d0d9e14-1386-49a1-88a5-eb40027d76ea","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":113,"ms":92799,"op":"debug.start"}
 {"executionId":"3d0d9e14-1386-49a1-88a5-eb40027d76ea","doc":2,"seq":114,"ms":103806,"op":"debug.end"}
+{"executionId":"22caf453-18d4-4a7c-a0f3-94fc0a02b1f4","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":115,"ms":139961,"op":"task.start"}
+{"executionId":"22caf453-18d4-4a7c-a0f3-94fc0a02b1f4","processId":-1,"doc":2,"seq":116,"ms":139963,"op":"task.processStart"}
+{"executionId":"22caf453-18d4-4a7c-a0f3-94fc0a02b1f4","exitCode":0,"doc":2,"seq":117,"ms":141453,"op":"task.processEnd"}
+{"executionId":"22caf453-18d4-4a7c-a0f3-94fc0a02b1f4","doc":2,"seq":118,"ms":141453,"op":"task.end"}
+{"executionId":"b7f7c904-6717-4e5b-9f14-479afe503d6d","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":119,"ms":141459,"op":"debug.start"}
+{"doc":1,"seq":120,"ms":175971,"op":"close"}
