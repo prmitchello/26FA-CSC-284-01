@@ -611,3 +611,47 @@
 {"executionId":"09722d33-6ac3-4f88-8a02-c7f85c38bf35","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":610,"ms":1604353,"op":"terminal.output"}
 {"executionId":"09722d33-6ac3-4f88-8a02-c7f85c38bf35","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"the file was open\r\n1 + 2 =\r\nthis is a match\r\n1 + 2 \r\n1 + 2\r\nthis is a match\r\n1 + 2\r\n4 * 5 =\r\nthis is a match\r\n4 * 5 \r\n10 - 3 =\r\nthis is a match\r\n10 - 3 \r\n8 / 2 =\r\nthis is a match\r\n8 / 2 \r\n5 / 0 =\r\nthis is a match\r\n5 / 0 \r\n8 + 4\r\nthis is a match\r\n8 + 4\r\n12 +4\r\nthis is a match\r\n12 +4\r\n35 /4\r\nthis is a match\r\n35 /4\r\n2314 - 134\r\nthis is a match\r\n2314 - 134\r\n324 - 2\r\nthis is a match\r\n324 - 2\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":611,"ms":1604416,"op":"terminal.output"}
 {"executionId":"09722d33-6ac3-4f88-8a02-c7f85c38bf35","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":0,"doc":2,"seq":612,"ms":1604416,"op":"terminal.end"}
+{"version":314,"changes":[{"offset":649,"length":0,"text":"\""}],"doc":1,"seq":613,"ms":1649870,"op":"edit"}
+{"doc":1,"seq":614,"ms":1650885,"op":"save"}
+{"version":315,"changes":[{"offset":650,"length":0,"text":"m"}],"doc":1,"seq":615,"ms":1650945,"op":"edit"}
+{"version":316,"changes":[{"offset":651,"length":0,"text":"a"}],"doc":1,"seq":616,"ms":1651005,"op":"edit"}
+{"version":317,"changes":[{"offset":652,"length":0,"text":"t"}],"doc":1,"seq":617,"ms":1651148,"op":"edit"}
+{"version":318,"changes":[{"offset":653,"length":0,"text":"h"}],"doc":1,"seq":618,"ms":1651265,"op":"edit"}
+{"version":319,"changes":[{"offset":654,"length":0,"text":"c"}],"doc":1,"seq":619,"ms":1651329,"op":"edit"}
+{"version":320,"changes":[{"offset":655,"length":0,"text":" "}],"doc":1,"seq":620,"ms":1651474,"op":"edit"}
+{"version":321,"changes":[{"offset":655,"length":1,"text":""}],"doc":1,"seq":621,"ms":1652441,"op":"edit"}
+{"version":322,"changes":[{"offset":654,"length":1,"text":""}],"doc":1,"seq":622,"ms":1652602,"op":"edit"}
+{"version":323,"changes":[{"offset":653,"length":1,"text":""}],"doc":1,"seq":623,"ms":1652751,"op":"edit"}
+{"version":324,"changes":[{"offset":653,"length":0,"text":"c"}],"doc":1,"seq":624,"ms":1652904,"op":"edit"}
+{"version":325,"changes":[{"offset":654,"length":0,"text":"h"}],"doc":1,"seq":625,"ms":1653045,"op":"edit"}
+{"version":326,"changes":[{"offset":655,"length":0,"text":" "}],"doc":1,"seq":626,"ms":1653199,"op":"edit"}
+{"version":327,"changes":[{"offset":656,"length":0,"text":"n"}],"doc":1,"seq":627,"ms":1653402,"op":"edit"}
+{"version":328,"changes":[{"offset":657,"length":0,"text":"o"}],"doc":1,"seq":628,"ms":1653525,"op":"edit"}
+{"version":329,"changes":[{"offset":657,"length":1,"text":""}],"doc":1,"seq":629,"ms":1654013,"op":"edit"}
+{"version":330,"changes":[{"offset":656,"length":1,"text":""}],"doc":1,"seq":630,"ms":1654165,"op":"edit"}
+{"doc":1,"seq":631,"ms":1655179,"op":"save"}
+{"version":331,"changes":[{"offset":656,"length":0,"text":"1"}],"doc":1,"seq":632,"ms":1655745,"op":"edit"}
+{"version":332,"changes":[{"offset":656,"length":1,"text":""}],"doc":1,"seq":633,"ms":1656415,"op":"edit"}
+{"doc":1,"seq":634,"ms":1657426,"op":"save"}
+{"version":333,"changes":[{"offset":656,"length":0,"text":"a"}],"doc":1,"seq":635,"ms":1657697,"op":"edit"}
+{"version":334,"changes":[{"offset":657,"length":0,"text":"r"}],"doc":1,"seq":636,"ms":1657872,"op":"edit"}
+{"version":335,"changes":[{"offset":658,"length":0,"text":"r"}],"doc":1,"seq":637,"ms":1658031,"op":"edit"}
+{"version":336,"changes":[{"offset":659,"length":0,"text":"a"}],"doc":1,"seq":638,"ms":1658242,"op":"edit"}
+{"version":337,"changes":[{"offset":660,"length":0,"text":"y"}],"doc":1,"seq":639,"ms":1659254,"op":"edit"}
+{"doc":1,"seq":640,"ms":1659271,"op":"save"}
+{"version":338,"changes":[{"offset":661,"length":0,"text":" "}],"doc":1,"seq":641,"ms":1659389,"op":"edit"}
+{"version":339,"changes":[{"offset":662,"length":0,"text":"\""}],"doc":1,"seq":642,"ms":1659911,"op":"edit"}
+{"version":340,"changes":[{"offset":663,"length":0,"text":" "}],"doc":1,"seq":643,"ms":1660403,"op":"edit"}
+{"version":341,"changes":[{"offset":663,"length":1,"text":""}],"doc":1,"seq":644,"ms":1660950,"op":"edit"}
+{"version":342,"changes":[{"offset":663,"length":0,"text":"<"}],"doc":1,"seq":645,"ms":1661471,"op":"edit"}
+{"version":343,"changes":[{"offset":664,"length":0,"text":"<"}],"doc":1,"seq":646,"ms":1661576,"op":"edit"}
+{"version":344,"changes":[{"offset":665,"length":0,"text":" "}],"doc":1,"seq":647,"ms":1662494,"op":"edit"}
+{"doc":1,"seq":648,"ms":1663507,"op":"save"}
+{"version":345,"changes":[{"offset":666,"length":0,"text":" "}],"doc":1,"seq":649,"ms":1664077,"op":"edit"}
+{"doc":1,"seq":650,"ms":1665093,"op":"save"}
+{"version":346,"changes":[{"offset":666,"length":1,"text":""}],"doc":1,"seq":651,"ms":1665899,"op":"edit"}
+{"doc":1,"seq":652,"ms":1666908,"op":"save"}
+{"executionId":"16a5e5e1-84a3-445e-906e-2897355199c7","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"doc":2,"seq":653,"ms":1669964,"op":"terminal.start"}
+{"executionId":"16a5e5e1-84a3-445e-906e-2897355199c7","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":654,"ms":1670015,"op":"terminal.output"}
+{"executionId":"16a5e5e1-84a3-445e-906e-2897355199c7","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"the file was open\r\n1 + 2 =\r\nthis is a match\r\nmatch array 1 + 2 \r\n1 + 2\r\nthis is a match\r\nmatch array 1 + 2\r\n4 * 5 =\r\nthis is a match\r\nmatch array 4 * 5 \r\n10 - 3 =\r\nthis is a match\r\nmatch array 10 - 3 \r\n8 / 2 =\r\nthis is a match\r\nmatch array 8 / 2 \r\n5 / 0 =\r\nthis is a match\r\nmatch array 5 / 0 \r\n8 + 4\r\nthis is a match\r\nmatch array 8 + 4\r\n12 +4\r\nthis is a match\r\nmatch array 12 +4\r\n35 /4\r\nthis is a match\r\nmatch array 35 /4\r\n2314 - 134\r\nthis is a match\r\nmatch array 2314 - 134\r\n324 - 2\r\nthis is a match\r\nmatch array 324 - 2\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":655,"ms":1670085,"op":"terminal.output"}
+{"executionId":"16a5e5e1-84a3-445e-906e-2897355199c7","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":0,"doc":2,"seq":656,"ms":1670085,"op":"terminal.end"}
