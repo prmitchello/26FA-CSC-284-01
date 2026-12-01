@@ -529,3 +529,32 @@
 {"executionId":"e1696697-3397-46ca-acf0-f19b5ca4a065","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"\u001b]633;C\u0007","doc":2,"seq":528,"ms":1192147,"op":"terminal.output"}
 {"executionId":"e1696697-3397-46ca-acf0-f19b5ca4a065","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","data":"the file was open\r\n1 + 2 =\r\nmatch1 + 2\r\nmatch4 * 5 =\r\nmatch10 - 3 =\r\nmatch8 / 2 =\r\nmatch5 / 0 =\r\nmatch8 + 4\r\nmatch12 +4\r\nmatch35 /4\r\nmatch2314 - 134\r\nmatch324 - 2\r\nmatch\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                 \r \r","doc":2,"seq":529,"ms":1192177,"op":"terminal.output"}
 {"executionId":"e1696697-3397-46ca-acf0-f19b5ca4a065","terminalId":"2c9e355f-84b4-4844-8d77-a841058992d5","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/regex.out","confidence":2,"exitCode":0,"doc":2,"seq":530,"ms":1192177,"op":"terminal.end"}
+{"version":254,"changes":[{"offset":603,"length":0,"text":"<"}],"doc":1,"seq":531,"ms":1212538,"op":"edit"}
+{"version":255,"changes":[{"offset":604,"length":0,"text":"<"}],"doc":1,"seq":532,"ms":1212652,"op":"edit"}
+{"version":256,"changes":[{"offset":605,"length":0,"text":"e"}],"doc":1,"seq":533,"ms":1213572,"op":"edit"}
+{"version":257,"changes":[{"offset":606,"length":0,"text":"n"}],"doc":1,"seq":534,"ms":1213654,"op":"edit"}
+{"version":258,"changes":[{"offset":607,"length":0,"text":"d"}],"doc":1,"seq":535,"ms":1213864,"op":"edit"}
+{"version":259,"changes":[{"offset":608,"length":0,"text":"l"}],"doc":1,"seq":536,"ms":1213991,"op":"edit"}
+{"doc":1,"seq":537,"ms":1215004,"op":"save"}
+{"version":260,"changes":[{"offset":597,"length":0,"text":"t"}],"doc":1,"seq":538,"ms":1215698,"op":"edit"}
+{"version":261,"changes":[{"offset":598,"length":0,"text":"h"}],"doc":1,"seq":539,"ms":1215770,"op":"edit"}
+{"version":262,"changes":[{"offset":599,"length":0,"text":"i"}],"doc":1,"seq":540,"ms":1215947,"op":"edit"}
+{"version":263,"changes":[{"offset":600,"length":0,"text":"s"}],"doc":1,"seq":541,"ms":1216053,"op":"edit"}
+{"version":264,"changes":[{"offset":601,"length":0,"text":" "}],"doc":1,"seq":542,"ms":1216069,"op":"edit"}
+{"version":265,"changes":[{"offset":602,"length":0,"text":"i"}],"doc":1,"seq":543,"ms":1216233,"op":"edit"}
+{"version":266,"changes":[{"offset":603,"length":0,"text":"s"}],"doc":1,"seq":544,"ms":1216342,"op":"edit"}
+{"version":267,"changes":[{"offset":604,"length":0,"text":" "}],"doc":1,"seq":545,"ms":1216402,"op":"edit"}
+{"version":268,"changes":[{"offset":605,"length":0,"text":"a"}],"doc":1,"seq":546,"ms":1216940,"op":"edit"}
+{"version":269,"changes":[{"offset":606,"length":0,"text":" "}],"doc":1,"seq":547,"ms":1217080,"op":"edit"}
+{"doc":1,"seq":548,"ms":1218095,"op":"save"}
+{"version":270,"changes":[{"offset":620,"length":0,"text":"\n            "}],"doc":1,"seq":549,"ms":1219771,"op":"edit"}
+{"version":271,"changes":[{"offset":633,"length":0,"text":"\n            "},{"offset":621,"length":12,"text":""}],"doc":1,"seq":550,"ms":1219932,"op":"edit"}
+{"version":272,"changes":[{"offset":634,"length":0,"text":"\n            "},{"offset":622,"length":12,"text":""}],"doc":1,"seq":551,"ms":1220067,"op":"edit"}
+{"version":273,"changes":[{"offset":635,"length":0,"text":"\n            "},{"offset":623,"length":12,"text":""}],"doc":1,"seq":552,"ms":1220225,"op":"edit"}
+{"doc":1,"seq":553,"ms":1221235,"op":"save"}
+{"version":274,"changes":[{"offset":624,"length":12,"text":""},{"offset":622,"length":0,"text":"            "}],"doc":1,"seq":554,"ms":1221526,"op":"edit"}
+{"doc":1,"seq":555,"ms":1222540,"op":"save"}
+{"version":275,"changes":[{"offset":622,"length":12,"text":""},{"offset":577,"length":0,"text":"\n            "}],"doc":1,"seq":556,"ms":1229488,"op":"edit"}
+{"doc":1,"seq":557,"ms":1230499,"op":"save"}
+{"version":276,"changes":[{"offset":635,"length":0,"text":"            "},{"offset":578,"length":12,"text":""}],"doc":1,"seq":558,"ms":1239071,"op":"edit"}
+{"doc":1,"seq":559,"ms":1240086,"op":"save"}
