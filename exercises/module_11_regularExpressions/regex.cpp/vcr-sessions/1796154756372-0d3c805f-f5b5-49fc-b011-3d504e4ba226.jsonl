@@ -2,3 +2,4 @@
 {"branch":"main","commit":"7fb70056507aa4037bdab0ac9d9df8cce3ced779","seq":1,"ms":-62,"op":"source.context"}
 {"source":"workspace","path":".","doc":1,"seq":2,"ms":-62,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":3,"ms":21,"op":"fs.create"}
+{"seq":4,"ms":1967982,"op":"end"}
