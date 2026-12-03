@@ -1,3 +1,5 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/Makefile2","startedAt":"2026-12-03T20:01:08.715Z","attemptId":"b0ff911e-ba68-498e-8d84-27f6e04ea353","segmentId":"fec6d9c9-961b-487b-be13-4e7291f0d437","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-5271,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-5271,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":1323871,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":4,"ms":1367650,"op":"fs.create"}

@@ -1,3 +1,5 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/Makefile","startedAt":"2026-12-03T20:01:09.860Z","attemptId":"ec53e5ea-7592-4714-8df6-68ac465073bd","segmentId":"d2653130-b319-4e09-b692-2fb8ff39e670","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-6416,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-6416,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":1322726,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":4,"ms":1366505,"op":"fs.create"}
