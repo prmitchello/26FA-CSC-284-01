@@ -2,3 +2,11 @@
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-64,"op":"source.context"}
 {"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"path":"Temperature.cpp","snapshot":true,"doc":1,"seq":2,"ms":-64,"op":"snap"}
 {"doc":1,"seq":3,"ms":13581,"op":"close"}
+{"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"snapshot":true,"doc":1,"seq":4,"ms":333033,"op":"snap"}
+{"doc":1,"seq":5,"ms":335618,"op":"close"}
+{"text":"#pragma once\n\ndouble fahrenheitToCelsius(double fahrenheit);\n","version":1,"path":"Temperature.h","snapshot":true,"doc":2,"seq":6,"ms":335626,"op":"snap"}
+{"doc":2,"seq":7,"ms":337374,"op":"close"}
+{"text":"#pragma once\n\ndouble fahrenheitToCelsius(double fahrenheit);\n","version":1,"snapshot":true,"doc":2,"seq":8,"ms":343229,"op":"snap"}
+{"doc":2,"seq":9,"ms":344490,"op":"close"}
+{"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"snapshot":true,"doc":1,"seq":10,"ms":344497,"op":"snap"}
+{"doc":1,"seq":11,"ms":345574,"op":"close"}
