@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/src","startedAt":"2026-12-03T19:59:43.544Z","attemptId":"d9f71feb-9486-44df-8f75-0eb94ca717e9","segmentId":"727b3364-e871-4336-963d-f11923316697","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-64,"op":"source.context"}
+{"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"path":"Temperature.cpp","snapshot":true,"doc":1,"seq":2,"ms":-64,"op":"snap"}
+{"doc":1,"seq":3,"ms":13581,"op":"close"}

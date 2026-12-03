@@ -1,3 +1,5 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/unit_testing","startedAt":"2026-12-03T19:57:38.079Z","attemptId":"670bf30f-edb9-47be-8892-6a60110f0df6","segmentId":"1c97e0b2-5abe-4be0-8ebf-fb883d737fe6","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-147,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-147,"op":"fs.create"}
+{"source":"workspace","operationId":"b6a25712-76a3-4ba3-9f55-4a511a94ee14","doc":1,"seq":3,"ms":125401,"op":"fs.moveFrom"}
+{"source":"watcher","doc":1,"seq":4,"ms":125511,"op":"fs.delete"}
