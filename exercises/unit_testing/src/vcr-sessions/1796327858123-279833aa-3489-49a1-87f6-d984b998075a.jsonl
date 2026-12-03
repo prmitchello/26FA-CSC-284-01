@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/unit_testing/src","startedAt":"2026-12-03T19:57:38.123Z","attemptId":"47dd4e69-169a-47ff-b863-52224aa8aecf","segmentId":"0c46675d-69d5-405c-8145-2eaae10c6845","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-191,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-191,"op":"fs.create"}

@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/unit_testing/src/Temperature.cpp","startedAt":"2026-12-03T19:57:38.148Z","attemptId":"fa46a433-9fe8-430b-be2d-f9b224c268dc","segmentId":"130c2dab-3edf-4072-bc74-42956e24b8f4","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-216,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-216,"op":"fs.create"}
