@@ -11,3 +11,7 @@
 {"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"snapshot":true,"doc":1,"seq":10,"ms":344497,"op":"snap"}
 {"doc":1,"seq":11,"ms":345574,"op":"close"}
 {"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"snapshot":true,"doc":1,"seq":12,"ms":1519498,"op":"snap"}
+{"doc":1,"seq":13,"ms":1824700,"op":"close"}
+{"text":"#pragma once\n\ndouble fahrenheitToCelsius(double fahrenheit);\n","version":1,"snapshot":true,"doc":2,"seq":14,"ms":1824709,"op":"snap"}
+{"doc":2,"seq":15,"ms":1827253,"op":"close"}
+{"text":"#include \"Temperature.h\"\n\ndouble fahrenheitToCelsius(double fahrenheit) {\n    return (fahrenheit - 32.0) * 5.0 / 9.0;\n}\n","version":1,"snapshot":true,"doc":1,"seq":16,"ms":1827264,"op":"snap"}
