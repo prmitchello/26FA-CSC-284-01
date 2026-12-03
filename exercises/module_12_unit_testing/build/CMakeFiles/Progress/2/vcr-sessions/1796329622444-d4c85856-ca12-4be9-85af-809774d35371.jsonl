@@ -1,3 +1,5 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/Progress/2","startedAt":"2026-12-03T20:27:02.444Z","attemptId":"8830922b-f6a0-4c3e-931b-daae49d389c1","segmentId":"15e78abd-899a-4bd2-b8fd-87a8dd32976e","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-294,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-294,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":83679,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":4,"ms":84198,"op":"fs.create"}

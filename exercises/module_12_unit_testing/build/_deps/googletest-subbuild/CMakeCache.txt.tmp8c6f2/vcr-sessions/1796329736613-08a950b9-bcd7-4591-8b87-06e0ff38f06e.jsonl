@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-subbuild/CMakeCache.txt.tmp8c6f2","startedAt":"2026-12-03T20:28:56.613Z","attemptId":"5f369b7e-6e50-4ffc-ab27-f59d75979a1c","segmentId":"73fff3fb-526a-4ee8-bd5f-2f9b2e3698e8","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-34366,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-34366,"op":"fs.delete"}

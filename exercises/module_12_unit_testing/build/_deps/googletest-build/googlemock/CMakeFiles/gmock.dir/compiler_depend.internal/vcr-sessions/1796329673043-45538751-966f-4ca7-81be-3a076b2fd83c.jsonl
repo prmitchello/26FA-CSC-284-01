@@ -1,3 +1,5 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/compiler_depend.internal","startedAt":"2026-12-03T20:27:53.043Z","attemptId":"d554cbbb-3b86-4d00-8bbd-4a49e22e330a","segmentId":"3479bcc2-4772-4349-a1a0-9b83c9b74152","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-16537,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-16537,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":29204,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":4,"ms":33599,"op":"fs.create"}

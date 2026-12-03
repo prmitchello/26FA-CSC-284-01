@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature_tests.dir/tests/TemperatureTests.cpp-0d05c456.o.tmp","startedAt":"2026-12-03T20:29:01.010Z","attemptId":"5308383e-f4e3-46e9-b88d-ffc65b3c7464","segmentId":"2a00ac47-a2da-450f-99c4-61a5b482a30c","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-34368,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-34368,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-33861,"op":"fs.delete"}

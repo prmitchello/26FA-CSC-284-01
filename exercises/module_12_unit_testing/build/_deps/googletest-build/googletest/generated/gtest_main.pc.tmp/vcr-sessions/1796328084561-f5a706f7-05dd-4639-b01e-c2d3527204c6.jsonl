@@ -5,3 +5,4 @@
 {"source":"watcher","doc":1,"seq":4,"ms":1351804,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":5,"ms":1397894,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":6,"ms":1571945,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":7,"ms":1617686,"op":"fs.delete"}

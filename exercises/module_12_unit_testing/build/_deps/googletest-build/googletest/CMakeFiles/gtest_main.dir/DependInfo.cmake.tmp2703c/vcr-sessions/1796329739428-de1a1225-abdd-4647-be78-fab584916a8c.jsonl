@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/DependInfo.cmake.tmp2703c","startedAt":"2026-12-03T20:28:59.428Z","attemptId":"71e8aa0c-1ff5-4283-b273-1234d61f8fb3","segmentId":"b84a7d34-fd50-42f1-b1c4-e8809bd8e5f3","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-37181,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-37181,"op":"fs.delete"}
