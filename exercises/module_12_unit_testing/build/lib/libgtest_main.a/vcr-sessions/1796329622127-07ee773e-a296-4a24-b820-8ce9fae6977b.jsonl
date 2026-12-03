@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/lib/libgtest_main.a","startedAt":"2026-12-03T20:27:02.127Z","attemptId":"6b078205-b7e6-4ae5-a259-de48e37e5b39","segmentId":"67befade-df4a-4a02-910c-480256241bb5","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-278,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-278,"op":"fs.create"}

@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/libtemperature.a","startedAt":"2026-12-03T20:27:00.234Z","attemptId":"6ebf8c35-29d2-4be6-9ef9-5eaf88cbebd8","segmentId":"7bd47f1c-472e-472c-8f57-779fc1a7515c","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-38,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-38,"op":"fs.create"}
