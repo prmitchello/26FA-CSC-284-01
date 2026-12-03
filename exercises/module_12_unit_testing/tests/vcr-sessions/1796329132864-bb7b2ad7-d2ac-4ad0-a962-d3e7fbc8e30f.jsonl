@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/tests","startedAt":"2026-12-03T20:18:52.865Z","attemptId":"800f9e54-bca2-4ec1-b246-492f82355b8a","segmentId":"0481e9dd-e573-45ec-8f8c-3503ddec4a83","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-155,"op":"source.context"}
+{"text":"#include <gtest/gtest.h>\n\n#include \"Temperature.h\"\n\nTEST(TemperatureTests, FreezingPoint) {\n    double result = fahrenheitToCelsius(32.0);\n\n    EXPECT_EQ(result, 0.0);\n}\n","version":1,"path":"TemperatureTests.cpp","snapshot":true,"doc":1,"seq":2,"ms":-155,"op":"snap"}
