@@ -1,5 +1,5 @@
 
-# Assignment: Multi-Client Chat Server and Client in C++
+# Assignment: Multi-Threaded Chat Server and Client
 
 ## Objective
 
