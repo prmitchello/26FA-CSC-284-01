@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CTestTestfile.cmake.tmp3e3c7","startedAt":"2026-12-03T20:24:48.286Z","attemptId":"f4013f9f-7df3-43ed-9749-c9092193dd60","segmentId":"7f0c9ec0-d4f2-43cb-9817-3b876a183023","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-5831,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-5831,"op":"fs.delete"}

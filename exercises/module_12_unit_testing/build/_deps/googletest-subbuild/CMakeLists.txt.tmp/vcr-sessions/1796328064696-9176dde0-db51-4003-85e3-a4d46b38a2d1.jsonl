@@ -3,3 +3,4 @@
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-2254,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":3,"ms":1327890,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":4,"ms":1371669,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":5,"ms":1417759,"op":"fs.delete"}

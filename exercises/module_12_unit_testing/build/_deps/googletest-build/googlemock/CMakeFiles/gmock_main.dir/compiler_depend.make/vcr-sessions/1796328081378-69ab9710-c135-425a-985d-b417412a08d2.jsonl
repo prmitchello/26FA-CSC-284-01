@@ -3,3 +3,4 @@
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-17934,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":3,"ms":1311208,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":4,"ms":1354987,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":5,"ms":1401077,"op":"fs.create"}
