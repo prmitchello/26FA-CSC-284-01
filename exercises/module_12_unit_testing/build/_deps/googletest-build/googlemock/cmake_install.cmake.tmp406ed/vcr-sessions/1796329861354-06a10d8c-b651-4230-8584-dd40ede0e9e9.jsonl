@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/googlemock/cmake_install.cmake.tmp406ed","startedAt":"2026-12-03T20:31:01.354Z","attemptId":"607e4e7a-cf11-464b-85ca-adbfab4f2f81","segmentId":"785e2ba5-5841-4a32-842d-6f7f4d1cbe90","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-22953,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-22953,"op":"fs.delete"}

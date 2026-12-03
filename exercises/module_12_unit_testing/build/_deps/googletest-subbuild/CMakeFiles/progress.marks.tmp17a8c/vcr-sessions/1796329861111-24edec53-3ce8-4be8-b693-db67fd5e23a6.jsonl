@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-subbuild/CMakeFiles/progress.marks.tmp17a8c","startedAt":"2026-12-03T20:31:01.111Z","attemptId":"8a08b5ab-5707-464e-9dca-54f01dd1ac33","segmentId":"85b216c0-1f36-447e-8509-34aef1066997","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-22710,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-22710,"op":"fs.delete"}

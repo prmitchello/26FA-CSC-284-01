@@ -6,3 +6,4 @@
 {"source":"watcher","doc":1,"seq":5,"ms":1417759,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":6,"ms":1591810,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":7,"ms":1637040,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":8,"ms":1773705,"op":"fs.delete"}

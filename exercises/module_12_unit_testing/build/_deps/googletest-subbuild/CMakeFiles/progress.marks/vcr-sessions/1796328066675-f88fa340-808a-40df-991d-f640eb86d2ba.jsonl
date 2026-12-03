@@ -6,3 +6,4 @@
 {"source":"watcher","doc":1,"seq":5,"ms":1415780,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":6,"ms":1589831,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":7,"ms":1635572,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":8,"ms":1771726,"op":"fs.create"}
