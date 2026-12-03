@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/ex-googletest-populate1234/googletest-1.17.0/googlemock/test/gmock_link_test.cc","startedAt":"2026-12-03T20:01:13.731Z","attemptId":"85c81ddd-78f3-4d8b-a750-4920e0606b80","segmentId":"6390fe2a-61ee-4b10-a5d9-c808d46834ff","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-10287,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-10287,"op":"fs.create"}

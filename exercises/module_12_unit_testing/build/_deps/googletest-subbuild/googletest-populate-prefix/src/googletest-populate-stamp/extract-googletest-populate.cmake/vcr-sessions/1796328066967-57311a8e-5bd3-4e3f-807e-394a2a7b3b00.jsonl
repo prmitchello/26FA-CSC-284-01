@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/extract-googletest-populate.cmake","startedAt":"2026-12-03T20:01:06.967Z","attemptId":"93db7598-c3f2-4c7e-bddc-31e681db33f3","segmentId":"bfa85580-9a78-4ccf-bd84-e534b3874fde","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-4014,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-4014,"op":"fs.create"}

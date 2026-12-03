@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/CMakeScratch/TryCompile-4uNMD8/Makefile.tmp7722a","startedAt":"2026-12-03T20:01:24.433Z","attemptId":"f1cb7af6-f85a-4e87-b5b1-1ed2f1502e3f","segmentId":"8ec6013b-29fe-4488-b53f-444b624a9140","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-20989,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-20989,"op":"fs.delete"}

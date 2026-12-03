@@ -8,3 +8,6 @@
 {"doc":3,"seq":7,"ms":162339,"op":"save"}
 {"doc":3,"seq":8,"ms":162340,"op":"close"}
 {"doc":1,"seq":9,"ms":175641,"op":"close"}
+{"executionId":"80db5c7e-3b9e-4db4-aeeb-8c4bb538ed07","terminalId":"cdc225d5-fcb2-46d0-816b-f353858ee351","commandLine":"cd '/Users/mitchello/Downloads/26FA-CSC-284-01/exercises/module_12_unit_testing'","confidence":2,"path":".","doc":4,"seq":10,"ms":184953,"op":"terminal.start"}
+{"executionId":"80db5c7e-3b9e-4db4-aeeb-8c4bb538ed07","terminalId":"cdc225d5-fcb2-46d0-816b-f353858ee351","data":"\u001b]633;C\u0007\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                                                                                                               \r \r","doc":4,"seq":11,"ms":184963,"op":"terminal.output"}
+{"executionId":"80db5c7e-3b9e-4db4-aeeb-8c4bb538ed07","terminalId":"cdc225d5-fcb2-46d0-816b-f353858ee351","commandLine":"cd '/Users/mitchello/Downloads/26FA-CSC-284-01/exercises/module_12_unit_testing'","confidence":2,"exitCode":0,"doc":4,"seq":12,"ms":184963,"op":"terminal.end"}

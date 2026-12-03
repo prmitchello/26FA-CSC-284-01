@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/googletest/generated/gtest.pc","startedAt":"2026-12-03T20:01:27.490Z","attemptId":"60d50b0d-3a04-482c-a6c2-ed7267ca0369","segmentId":"6a928947-0df8-497a-b782-249d1bd3914d","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-23847,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-23847,"op":"fs.create"}

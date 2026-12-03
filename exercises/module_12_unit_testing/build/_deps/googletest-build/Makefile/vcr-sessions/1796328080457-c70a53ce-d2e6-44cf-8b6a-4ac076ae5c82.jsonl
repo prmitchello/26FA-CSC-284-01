@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/Makefile","startedAt":"2026-12-03T20:01:20.457Z","attemptId":"a60d7c16-582d-4f8a-9178-ecfdef142951","segmentId":"e12b66fd-231a-4bbe-bfc4-16e26f5b3e94","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-17013,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-17013,"op":"fs.create"}

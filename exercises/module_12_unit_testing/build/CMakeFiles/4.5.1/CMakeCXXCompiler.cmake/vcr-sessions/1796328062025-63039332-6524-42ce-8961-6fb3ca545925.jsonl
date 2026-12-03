@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake","startedAt":"2026-12-03T20:01:02.025Z","attemptId":"74df614f-713e-4821-b9eb-4bdd9bcf52d1","segmentId":"8e57d4f7-b4aa-4754-b62e-be5b1615300f","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-64,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-64,"op":"fs.create"}

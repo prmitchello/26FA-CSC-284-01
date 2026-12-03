@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/Makefile.cmake.tmp03b3d","startedAt":"2026-12-03T20:01:23.320Z","attemptId":"5b43e6bd-68fd-4730-86ae-545d992663e3","segmentId":"48f7d61d-97ed-423c-85e1-3beb6a10aca3","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-19876,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-19876,"op":"fs.delete"}

@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature_tests.dir/DependInfo.cmake.tmpac7f6","startedAt":"2026-12-03T20:01:24.389Z","attemptId":"6e2a245e-952c-40c6-9f75-0fbed20b93c1","segmentId":"405ecddc-1ffb-4930-b2f5-53d2811a58fb","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-20945,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-20945,"op":"fs.delete"}

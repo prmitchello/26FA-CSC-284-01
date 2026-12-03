@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/TargetDirectories.txt.tmpbd965","startedAt":"2026-12-03T20:01:23.446Z","attemptId":"db93376a-a101-400a-b6a6-0ebeea4497f0","segmentId":"60727ed3-5e31-47d1-83dc-15b20fc7d045","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-20002,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-20002,"op":"fs.delete"}

@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/CMakeScratch/TryCompile-HVIJpL/cmake_install.cmake.tmpc748a","startedAt":"2026-12-03T20:01:04.995Z","attemptId":"4f04b4ea-55f8-4c3a-8730-8edd03b8124a","segmentId":"ffe910df-8ad6-495f-9ac5-d0e4da4380bb","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-2553,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-2553,"op":"fs.delete"}

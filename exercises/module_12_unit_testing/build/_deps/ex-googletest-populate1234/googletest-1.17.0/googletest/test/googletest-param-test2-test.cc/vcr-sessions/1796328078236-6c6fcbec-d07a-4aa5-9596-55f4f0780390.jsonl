@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/ex-googletest-populate1234/googletest-1.17.0/googletest/test/googletest-param-test2-test.cc","startedAt":"2026-12-03T20:01:18.236Z","attemptId":"79c58426-278c-419e-a28c-d842be75b003","segmentId":"e1654925-1611-4072-ae1d-655dc203ea37","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-14792,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-14792,"op":"fs.create"}

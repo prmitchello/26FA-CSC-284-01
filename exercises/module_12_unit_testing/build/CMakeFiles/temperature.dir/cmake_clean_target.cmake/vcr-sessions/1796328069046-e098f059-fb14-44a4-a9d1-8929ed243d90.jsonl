@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature.dir/cmake_clean_target.cmake","startedAt":"2026-12-03T20:01:09.046Z","attemptId":"ea614755-0e54-4dc2-ab60-887d78dee4f4","segmentId":"8b812188-9e42-4017-ad24-aff364ac28e4","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-5602,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-5602,"op":"fs.create"}

@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/ex-googletest-populate1234/googletest-1.17.0/googletest/test/googletest-global-environment-unittest_.cc","startedAt":"2026-12-03T20:01:17.529Z","attemptId":"90dea27d-47b4-4a29-9819-50a7a5a828b8","segmentId":"bc3424cb-e320-4d17-9c75-cc0636bc63ba","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-14085,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-14085,"op":"fs.create"}

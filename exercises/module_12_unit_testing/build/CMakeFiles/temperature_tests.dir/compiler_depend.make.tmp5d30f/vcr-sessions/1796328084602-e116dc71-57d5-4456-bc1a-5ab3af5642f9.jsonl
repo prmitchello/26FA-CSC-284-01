@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature_tests.dir/compiler_depend.make.tmp5d30f","startedAt":"2026-12-03T20:01:24.602Z","attemptId":"d62f6217-dba2-446d-8793-83bc9adb8b94","segmentId":"c9646049-5ede-453a-9880-c0b6fa2a6bf9","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-21158,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-21158,"op":"fs.delete"}

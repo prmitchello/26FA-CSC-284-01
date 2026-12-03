@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/ex-googletest-populate1234/googletest-1.17.0/ci/linux-presubmit.sh","startedAt":"2026-12-03T20:01:10.478Z","attemptId":"de348191-f563-4fb0-9834-a94ab64cc221","segmentId":"9ec72e96-8ee0-4ce0-94f6-16a06fc33657","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-7034,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-7034,"op":"fs.create"}

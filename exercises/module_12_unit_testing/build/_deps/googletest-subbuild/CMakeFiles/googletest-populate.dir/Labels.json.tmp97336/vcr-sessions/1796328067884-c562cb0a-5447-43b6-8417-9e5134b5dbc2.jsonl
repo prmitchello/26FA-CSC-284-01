@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir/Labels.json.tmp97336","startedAt":"2026-12-03T20:01:07.884Z","attemptId":"4e074423-687e-44cb-8c16-b248ea2a7363","segmentId":"9cfdcae6-95c6-4b08-8f9a-186190dd4e33","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-4931,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-4931,"op":"fs.delete"}

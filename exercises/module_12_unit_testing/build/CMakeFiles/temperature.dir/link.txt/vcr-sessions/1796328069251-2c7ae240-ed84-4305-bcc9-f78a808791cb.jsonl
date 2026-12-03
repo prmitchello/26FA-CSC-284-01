@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature.dir/link.txt","startedAt":"2026-12-03T20:01:09.251Z","attemptId":"e77ae084-b68f-41c5-9b93-93113f97c111","segmentId":"03773ddb-b59f-4540-931f-0aa212580d6a","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-5807,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-5807,"op":"fs.create"}

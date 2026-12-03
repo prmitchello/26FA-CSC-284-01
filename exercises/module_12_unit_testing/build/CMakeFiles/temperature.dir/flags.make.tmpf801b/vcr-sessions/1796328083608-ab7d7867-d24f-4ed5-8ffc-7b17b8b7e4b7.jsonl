@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/temperature.dir/flags.make.tmpf801b","startedAt":"2026-12-03T20:01:23.608Z","attemptId":"96ea9ccb-14f0-47d3-8948-0540d6a8eb6c","segmentId":"beb4a881-dab2-4ac9-ab94-de235fc33164","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-20164,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-20164,"op":"fs.delete"}

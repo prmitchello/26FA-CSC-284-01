@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/CMakeFiles/CMakeScratch/TryCompile-HVIJpL/CMakeFiles/cmTC_edffd.dir/build.make.tmp55dca","startedAt":"2026-12-03T20:01:05.208Z","attemptId":"2107c2ae-bd9e-4799-92b7-001c4e71cc58","segmentId":"3d97dd04-e46a-47e2-a15d-237af18de346","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-2766,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-2766,"op":"fs.delete"}

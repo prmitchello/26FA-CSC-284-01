@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/ex-googletest-populate1234/googletest-1.17.0/docs/_config.yml","startedAt":"2026-12-03T20:01:10.608Z","attemptId":"9d46e2b9-cdde-4e62-b382-bfa6a5b05475","segmentId":"69b6bff8-1ffb-4da6-9ccd-9140f25ab1c2","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-7164,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-7164,"op":"fs.create"}

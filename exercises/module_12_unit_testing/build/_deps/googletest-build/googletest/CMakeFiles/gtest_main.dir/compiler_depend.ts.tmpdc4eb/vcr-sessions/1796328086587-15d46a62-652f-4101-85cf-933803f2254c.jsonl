@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"exercises/module_12_unit_testing/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/compiler_depend.ts.tmpdc4eb","startedAt":"2026-12-03T20:01:26.587Z","attemptId":"46f09368-bc6b-46e0-b93f-f7dac4031f0c","segmentId":"a42f21db-5db5-4739-86b2-f829a85caee4","sourceWindowId":"9cdcff76-14b8-4b8b-9bf3-f6a176373266","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"71f9b0020cb5ccc853f130c87ed6bb76a7614ac1","seq":1,"ms":-23142,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-23142,"op":"fs.delete"}
