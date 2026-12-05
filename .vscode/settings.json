@@ -17,5 +17,6 @@
   "debug.terminal.clearBeforeReusing": true,
   "C_Cpp.vcFormat.newLine.beforeOpenBrace.block": "sameLine",
   "C_Cpp.vcFormat.newLine.beforeOpenBrace.function": "sameLine",
-  "C_Cpp.vcFormat.newLine.beforeOpenBrace.lambda": "sameLine"
+  "C_Cpp.vcFormat.newLine.beforeOpenBrace.lambda": "sameLine",
+  "cmake.sourceDirectory": "/Users/mitchello/Downloads/26FA-CSC-284-01/exercises/module_12_unit_testing"
 }
