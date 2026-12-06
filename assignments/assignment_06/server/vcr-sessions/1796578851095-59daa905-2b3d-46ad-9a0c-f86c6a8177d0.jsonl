@@ -1340,3 +1340,5 @@
 {"doc":2,"seq":1339,"ms":19944924,"op":"save"}
 {"version":4,"changes":[{"offset":1118,"length":11,"text":""}],"doc":2,"seq":1340,"ms":19947609,"op":"edit"}
 {"doc":2,"seq":1341,"ms":19948618,"op":"save"}
+{"version":5,"changes":[{"offset":2731,"length":0,"text":"="}],"doc":2,"seq":1342,"ms":21935287,"op":"edit"}
+{"doc":2,"seq":1343,"ms":21936301,"op":"save"}
