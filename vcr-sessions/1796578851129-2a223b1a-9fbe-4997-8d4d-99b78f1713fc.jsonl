@@ -9,3 +9,19 @@
 {"executionId":"6b718062-de43-45ac-be09-0d56be39ae0d","processId":-1,"doc":2,"seq":8,"ms":19739034,"op":"task.processStart"}
 {"executionId":"6b718062-de43-45ac-be09-0d56be39ae0d","exitCode":-1,"doc":2,"seq":9,"ms":19739634,"op":"task.processEnd"}
 {"executionId":"6b718062-de43-45ac-be09-0d56be39ae0d","doc":2,"seq":10,"ms":19739636,"op":"task.end"}
+{"executionId":"c76af521-c795-4902-80ef-057ea58a08f3","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":11,"ms":19754652,"op":"task.start"}
+{"executionId":"c76af521-c795-4902-80ef-057ea58a08f3","processId":-1,"doc":2,"seq":12,"ms":19754659,"op":"task.processStart"}
+{"executionId":"c76af521-c795-4902-80ef-057ea58a08f3","exitCode":0,"doc":2,"seq":13,"ms":19755316,"op":"task.processEnd"}
+{"executionId":"c76af521-c795-4902-80ef-057ea58a08f3","doc":2,"seq":14,"ms":19755317,"op":"task.end"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out","doc":3,"seq":15,"ms":19755318,"op":"fs.create"}
+{"executionId":"244e363d-6379-4fe4-a47e-159ad5ffa249","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":16,"ms":19755337,"op":"debug.start"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM","doc":4,"seq":17,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents","doc":5,"seq":18,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Info.plist","doc":6,"seq":19,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources","doc":7,"seq":20,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources/DWARF","doc":8,"seq":21,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources/DWARF/Assignment06_Client_Starter.out","doc":9,"seq":22,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources/Relocations","doc":10,"seq":23,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources/Relocations/aarch64","doc":11,"seq":24,"ms":19755825,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Assignment06_Client_Starter.out.dSYM/Contents/Resources/Relocations/aarch64/Assignment06_Client_Starter.out.yml","doc":12,"seq":25,"ms":19755825,"op":"fs.create"}
+{"executionId":"244e363d-6379-4fe4-a47e-159ad5ffa249","doc":2,"seq":26,"ms":19756081,"op":"debug.end"}
