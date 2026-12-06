@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"assignments/assignment_06/server/Assignment06_Server_Starter.cpp","startedAt":"2026-12-06T23:11:56.121Z","attemptId":"59fec4d9-e347-464d-a15a-e3c42118d15e","segmentId":"0024160f-3c7d-4423-b730-a5e3ea98ab9d","sourceWindowId":"a80affa4-bbe4-4edc-aeee-99d9f566a854","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"b00051b048e29356d95ff2606740edb5ae2b8acf","seq":1,"ms":-39290,"op":"source.context"}
+{"source":"workspace","operationId":"f206444f-2d63-4e43-8ee5-8cd813edd83e","path":".","doc":1,"seq":2,"ms":-39290,"op":"fs.moveFrom"}
+{"source":"watcher","doc":1,"seq":3,"ms":-39237,"op":"fs.delete"}
