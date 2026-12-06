@@ -1342,3 +1342,8 @@
 {"doc":2,"seq":1341,"ms":19948618,"op":"save"}
 {"version":5,"changes":[{"offset":2731,"length":0,"text":"="}],"doc":2,"seq":1342,"ms":21935287,"op":"edit"}
 {"doc":2,"seq":1343,"ms":21936301,"op":"save"}
+{"version":6,"changes":[{"offset":1207,"length":810,"text":""}],"doc":2,"seq":1344,"ms":22381381,"op":"edit"}
+{"doc":2,"seq":1345,"ms":22382395,"op":"save"}
+{"version":7,"changes":[{"offset":1208,"length":7,"text":""}],"doc":2,"seq":1346,"ms":22385402,"op":"edit"}
+{"version":8,"changes":[{"offset":1207,"length":1,"text":""}],"doc":2,"seq":1347,"ms":22385857,"op":"edit"}
+{"doc":2,"seq":1348,"ms":22386870,"op":"save"}
