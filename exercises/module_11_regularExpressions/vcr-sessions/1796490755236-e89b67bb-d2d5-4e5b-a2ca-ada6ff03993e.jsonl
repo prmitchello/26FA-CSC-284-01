@@ -5,3 +5,4 @@
 {"text":"1 + 2 =\n1 + 2\n4 * 5 =\n10 - 3 =\n8 / 2 =\n5 / 0 =\n8 + 4\n12 +4\n35 /4\n2314 - 134\n324 - 2\n","version":1,"path":"textFile.txt","snapshot":true,"doc":2,"seq":4,"ms":12438581,"op":"snap"}
 {"doc":2,"seq":5,"ms":12440367,"op":"close"}
 {"doc":1,"seq":6,"ms":23209093,"op":"close"}
+{"seq":7,"ms":36534009,"op":"end"}
