@@ -1981,3 +1981,15 @@
 {"version":542,"changes":[{"offset":1415,"length":0,"text":"\n"}],"doc":2,"seq":1980,"ms":87038580,"op":"edit"}
 {"version":543,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1416,"length":0,"text":"void handleClient(Socket clientSocket)"}],"doc":2,"seq":1981,"ms":87038888,"op":"edit"}
 {"doc":2,"seq":1982,"ms":87039894,"op":"save"}
+{"version":544,"changes":[{"offset":1454,"length":0,"text":";"}],"doc":2,"seq":1983,"ms":87043742,"op":"edit"}
+{"doc":2,"seq":1984,"ms":87044749,"op":"save"}
+{"version":545,"changes":[{"offset":1441,"length":12,"text":""}],"doc":2,"seq":1985,"ms":87050821,"op":"edit"}
+{"doc":2,"seq":1986,"ms":87051838,"op":"save"}
+{"version":546,"changes":[{"offset":7335,"length":1,"text":""}],"doc":2,"seq":1987,"ms":87078461,"op":"edit"}
+{"doc":2,"seq":1988,"ms":87079472,"op":"save"}
+{"version":547,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1364,"length":51,"text":"void removeClient(Socket clientSocket)"}],"doc":2,"seq":1989,"ms":87087542,"op":"edit"}
+{"doc":2,"seq":1990,"ms":87088551,"op":"save"}
+{"version":548,"changes":[{"offset":1402,"length":0,"text":";"}],"doc":2,"seq":1991,"ms":87088559,"op":"edit"}
+{"doc":2,"seq":1992,"ms":87089571,"op":"save"}
+{"version":549,"changes":[{"offset":9307,"length":1,"text":""}],"doc":2,"seq":1993,"ms":87097880,"op":"edit"}
+{"doc":2,"seq":1994,"ms":87098888,"op":"save"}
