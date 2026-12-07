@@ -2040,3 +2040,8 @@
 {"doc":2,"seq":2039,"ms":87162951,"op":"save"}
 {"version":586,"changes":[{"offset":1504,"length":1,"text":""}],"doc":2,"seq":2040,"ms":87259803,"op":"edit"}
 {"doc":2,"seq":2041,"ms":87260810,"op":"save"}
+{"version":587,"changes":[{"offset":9169,"length":10,"text":""}],"doc":2,"seq":2042,"ms":96955348,"op":"edit"}
+{"doc":2,"seq":2043,"ms":96956360,"op":"save"}
+{"version":588,"changes":[{"offset":9342,"length":8,"text":""}],"doc":2,"seq":2044,"ms":96959003,"op":"edit"}
+{"version":589,"changes":[{"offset":9341,"length":1,"text":""}],"doc":2,"seq":2045,"ms":96959727,"op":"edit"}
+{"doc":2,"seq":2046,"ms":96960736,"op":"save"}
