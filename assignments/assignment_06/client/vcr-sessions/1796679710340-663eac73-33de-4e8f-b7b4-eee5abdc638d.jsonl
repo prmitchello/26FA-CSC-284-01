@@ -1739,3 +1739,32 @@
 {"doc":1,"seq":1738,"ms":3702593,"op":"save"}
 {"version":1427,"changes":[{"offset":4465,"length":0,"text":"\n    "}],"doc":1,"seq":1739,"ms":3722128,"op":"edit"}
 {"doc":1,"seq":1740,"ms":3723136,"op":"save"}
+{"version":1428,"changes":[{"offset":4466,"length":4,"text":""},{"offset":4424,"length":9,"text":"T"}],"doc":1,"seq":1741,"ms":3771088,"op":"edit"}
+{"version":1429,"changes":[{"offset":4425,"length":0,"text":"h"}],"doc":1,"seq":1742,"ms":3771302,"op":"edit"}
+{"version":1430,"reason":1,"changes":[{"offset":4459,"length":0,"text":"    "},{"offset":4424,"length":2,"text":"Implement"}],"doc":1,"seq":1743,"ms":3772248,"op":"edit"}
+{"version":1431,"changes":[{"offset":4424,"length":0,"text":"t"}],"doc":1,"seq":1744,"ms":3775735,"op":"edit"}
+{"version":1432,"changes":[{"offset":4425,"length":0,"text":"h"}],"doc":1,"seq":1745,"ms":3775855,"op":"edit"}
+{"version":1433,"changes":[{"offset":4425,"length":1,"text":""}],"doc":1,"seq":1746,"ms":3776238,"op":"edit"}
+{"version":1434,"changes":[{"offset":4424,"length":1,"text":""}],"doc":1,"seq":1747,"ms":3776411,"op":"edit"}
+{"version":1435,"changes":[{"offset":4424,"length":0,"text":"T"}],"doc":1,"seq":1748,"ms":3776717,"op":"edit"}
+{"version":1436,"changes":[{"offset":4425,"length":0,"text":"h"}],"doc":1,"seq":1749,"ms":3777438,"op":"edit"}
+{"version":1437,"changes":[{"offset":4426,"length":0,"text":"i"}],"doc":1,"seq":1750,"ms":3777550,"op":"edit"}
+{"version":1438,"changes":[{"offset":4427,"length":0,"text":"s"}],"doc":1,"seq":1751,"ms":3777684,"op":"edit"}
+{"version":1439,"changes":[{"offset":4428,"length":0,"text":" "}],"doc":1,"seq":1752,"ms":3777760,"op":"edit"}
+{"version":1440,"changes":[{"offset":4429,"length":0,"text":"m"}],"doc":1,"seq":1753,"ms":3777947,"op":"edit"}
+{"version":1441,"changes":[{"offset":4430,"length":0,"text":"e"}],"doc":1,"seq":1754,"ms":3778022,"op":"edit"}
+{"version":1442,"changes":[{"offset":4431,"length":0,"text":"t"}],"doc":1,"seq":1755,"ms":3778247,"op":"edit"}
+{"version":1443,"changes":[{"offset":4432,"length":0,"text":"h"}],"doc":1,"seq":1756,"ms":3778327,"op":"edit"}
+{"version":1444,"changes":[{"offset":4433,"length":0,"text":"o"}],"doc":1,"seq":1757,"ms":3778546,"op":"edit"}
+{"version":1445,"changes":[{"offset":4434,"length":0,"text":"d"}],"doc":1,"seq":1758,"ms":3778668,"op":"edit"}
+{"version":1446,"changes":[{"offset":4435,"length":0,"text":" "}],"doc":1,"seq":1759,"ms":3778793,"op":"edit"}
+{"version":1447,"changes":[{"offset":4436,"length":1,"text":""}],"doc":1,"seq":1760,"ms":3779782,"op":"edit"}
+{"version":1448,"changes":[{"offset":4436,"length":0,"text":"i"}],"doc":1,"seq":1761,"ms":3780363,"op":"edit"}
+{"version":1449,"changes":[{"offset":4478,"length":4,"text":""}],"doc":1,"seq":1762,"ms":3781365,"op":"edit"}
+{"doc":1,"seq":1763,"ms":3781384,"op":"save"}
+{"version":1450,"changes":[{"offset":4422,"length":54,"text":""}],"doc":1,"seq":1764,"ms":3783825,"op":"edit"}
+{"version":1451,"changes":[{"offset":4418,"length":4,"text":""}],"doc":1,"seq":1765,"ms":3784832,"op":"edit"}
+{"doc":1,"seq":1766,"ms":3784844,"op":"save"}
+{"version":1452,"changes":[{"offset":4373,"length":0,"text":"\n"}],"doc":1,"seq":1767,"ms":3784955,"op":"edit"}
+{"version":1453,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":4374,"length":0,"text":"//This method implement the background receiving loop."}],"doc":1,"seq":1768,"ms":3785362,"op":"edit"}
+{"version":1454,"changes":[{"offset":4473,"length":1,"text":""}],"doc":1,"seq":1769,"ms":3786310,"op":"edit"}
