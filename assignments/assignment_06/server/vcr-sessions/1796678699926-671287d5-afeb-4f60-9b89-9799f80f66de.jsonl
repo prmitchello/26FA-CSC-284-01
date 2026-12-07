@@ -444,3 +444,21 @@
 {"doc":1,"seq":443,"ms":6115852,"op":"save"}
 {"version":134,"changes":[{"offset":4083,"length":0,"text":"\n    "}],"doc":1,"seq":444,"ms":6116850,"op":"edit"}
 {"version":135,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":4088,"length":0,"text":"// The original starter server calls accept() only once and then closes\n    // the listening socket. Change this to an infinite loop."}],"doc":1,"seq":445,"ms":6117180,"op":"edit"}
+{"doc":1,"seq":446,"ms":6118203,"op":"save"}
+{"version":136,"changes":[{"offset":4082,"length":1,"text":""}],"doc":1,"seq":447,"ms":6118661,"op":"edit"}
+{"doc":1,"seq":448,"ms":6119672,"op":"save"}
+{"version":137,"changes":[{"offset":4238,"length":0,"text":"\n        "}],"doc":1,"seq":449,"ms":6120154,"op":"edit"}
+{"doc":1,"seq":450,"ms":6121163,"op":"save"}
+{"version":138,"changes":[{"offset":4239,"length":8,"text":""},{"offset":3946,"length":136,"text":""}],"doc":1,"seq":451,"ms":6125139,"op":"edit"}
+{"doc":1,"seq":452,"ms":6126166,"op":"save"}
+{"version":139,"changes":[{"offset":3942,"length":4,"text":""}],"doc":1,"seq":453,"ms":6126554,"op":"edit"}
+{"version":140,"changes":[{"offset":3941,"length":1,"text":""}],"doc":1,"seq":454,"ms":6126762,"op":"edit"}
+{"version":141,"changes":[{"offset":3940,"length":1,"text":""}],"doc":1,"seq":455,"ms":6126973,"op":"edit"}
+{"doc":1,"seq":456,"ms":6128035,"op":"save"}
+{"version":142,"changes":[{"offset":3863,"length":1,"text":""}],"doc":1,"seq":457,"ms":6132894,"op":"edit"}
+{"doc":1,"seq":458,"ms":6133903,"op":"save"}
+{"version":143,"changes":[{"offset":4185,"length":0,"text":"\n        "}],"doc":1,"seq":459,"ms":6158976,"op":"edit"}
+{"version":144,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":4194,"length":0,"text":"// The main server thread must return to accept() so it can accept\n    // another client while existing client threads continue running."}],"doc":1,"seq":460,"ms":6159757,"op":"edit"}
+{"doc":1,"seq":461,"ms":6160768,"op":"save"}
+{"version":145,"changes":[{"offset":4265,"length":0,"text":"    "}],"doc":1,"seq":462,"ms":6161636,"op":"edit"}
+{"doc":1,"seq":463,"ms":6162646,"op":"save"}
