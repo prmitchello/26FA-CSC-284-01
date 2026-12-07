@@ -1496,3 +1496,14 @@
 {"version":1223,"changes":[{"offset":5397,"length":0,"text":"r"}],"doc":1,"seq":1495,"ms":3298304,"op":"edit"}
 {"version":1224,"changes":[{"offset":5398,"length":0,"text":" "}],"doc":1,"seq":1496,"ms":3298899,"op":"edit"}
 {"doc":1,"seq":1497,"ms":3299910,"op":"save"}
+{"version":1225,"changes":[{"offset":4686,"length":79,"text":""}],"doc":1,"seq":1498,"ms":3329925,"op":"edit"}
+{"version":1226,"changes":[{"offset":4685,"length":1,"text":""}],"doc":1,"seq":1499,"ms":3330366,"op":"edit"}
+{"doc":1,"seq":1500,"ms":3331372,"op":"save"}
+{"version":1227,"changes":[{"offset":4618,"length":1,"text":""}],"doc":1,"seq":1501,"ms":3334946,"op":"edit"}
+{"doc":1,"seq":1502,"ms":3335955,"op":"save"}
+{"version":1228,"changes":[{"offset":4301,"length":77,"text":""}],"doc":1,"seq":1503,"ms":3345303,"op":"edit"}
+{"doc":1,"seq":1504,"ms":3346312,"op":"save"}
+{"version":1229,"reason":1,"changes":[{"offset":4301,"length":0,"text":"\n    // Shut down the connection so a receiver blocked in recv() can wake up."}],"doc":1,"seq":1505,"ms":3355758,"op":"edit"}
+{"doc":1,"seq":1506,"ms":3356767,"op":"save"}
+{"version":1230,"changes":[{"offset":4426,"length":3,"text":""},{"offset":4406,"length":3,"text":""}],"doc":1,"seq":1507,"ms":3365314,"op":"edit"}
+{"doc":1,"seq":1508,"ms":3366326,"op":"save"}
