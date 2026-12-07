@@ -490,3 +490,19 @@
 {"doc":1,"seq":489,"ms":966445,"op":"save"}
 {"version":429,"changes":[{"offset":5711,"length":0,"text":"()"}],"doc":1,"seq":490,"ms":966537,"op":"edit"}
 {"version":430,"changes":[{"offset":5712,"length":1,"text":")"}],"doc":1,"seq":491,"ms":966592,"op":"edit"}
+{"version":431,"changes":[{"offset":5713,"length":0,"text":";"}],"doc":1,"seq":492,"ms":966979,"op":"edit"}
+{"doc":1,"seq":493,"ms":967991,"op":"save"}
+{"version":432,"changes":[{"offset":5712,"length":0,"text":"o"}],"doc":1,"seq":494,"ms":968326,"op":"edit"}
+{"version":433,"changes":[{"offset":5713,"length":0,"text":"u"}],"doc":1,"seq":495,"ms":968539,"op":"edit"}
+{"version":434,"changes":[{"offset":5714,"length":0,"text":"t"}],"doc":1,"seq":496,"ms":968700,"op":"edit"}
+{"version":435,"changes":[{"offset":5712,"length":3,"text":"outputMutex"}],"doc":1,"seq":497,"ms":969330,"op":"edit"}
+{"doc":1,"seq":498,"ms":970340,"op":"save"}
+{"version":436,"changes":[{"offset":5865,"length":0,"text":"            "}],"doc":1,"seq":499,"ms":985513,"op":"edit"}
+{"version":437,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":5877,"length":0,"text":"std::lock_guard<std::mutex> lock(outputMutex);"}],"doc":1,"seq":500,"ms":985918,"op":"edit"}
+{"doc":1,"seq":501,"ms":986936,"op":"save"}
+{"version":438,"changes":[{"offset":5864,"length":0,"text":"\n            "}],"doc":1,"seq":502,"ms":987468,"op":"edit"}
+{"version":439,"changes":[{"offset":5865,"length":12,"text":""}],"doc":1,"seq":503,"ms":988471,"op":"edit"}
+{"doc":1,"seq":504,"ms":988480,"op":"save"}
+{"version":440,"changes":[{"offset":6010,"length":0,"text":"\n            "}],"doc":1,"seq":505,"ms":988586,"op":"edit"}
+{"version":441,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":6023,"length":0,"text":"std::lock_guard<std::mutex> lock(outputMutex);"}],"doc":1,"seq":506,"ms":989219,"op":"edit"}
+{"doc":1,"seq":507,"ms":990235,"op":"save"}
