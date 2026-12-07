@@ -94,3 +94,11 @@
 {"version":47,"changes":[{"offset":1003,"length":0,"text":"\n"}],"doc":3,"seq":93,"ms":70732836,"op":"edit"}
 {"version":48,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1004,"length":0,"text":"/*<-------------------------------------------------------------->*/"}],"doc":3,"seq":94,"ms":70733458,"op":"edit"}
 {"doc":3,"seq":95,"ms":70734467,"op":"save"}
+{"version":49,"changes":[{"offset":589,"length":0,"text":"\n"}],"doc":3,"seq":96,"ms":70742256,"op":"edit"}
+{"version":50,"changes":[{"offset":590,"length":0,"text":"\n"}],"doc":3,"seq":97,"ms":70742834,"op":"edit"}
+{"doc":3,"seq":98,"ms":70743867,"op":"save"}
+{"version":51,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":591,"length":0,"text":"//option to run on windows devices"}],"doc":3,"seq":99,"ms":70747199,"op":"edit"}
+{"doc":3,"seq":100,"ms":70748207,"op":"save"}
+{"version":52,"changes":[{"offset":823,"length":0,"text":"\n"}],"doc":3,"seq":101,"ms":70753868,"op":"edit"}
+{"version":53,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":824,"length":0,"text":"//else include packages for mac/linux systems"}],"doc":3,"seq":102,"ms":70754255,"op":"edit"}
+{"doc":3,"seq":103,"ms":70755263,"op":"save"}
