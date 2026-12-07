@@ -473,3 +473,27 @@
 {"doc":1,"seq":472,"ms":6471297,"op":"save"}
 {"version":152,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2247,"length":0,"text":"#ifndef _WIN32\n        // Prevent the program from terminating if send() targets a disconnected\n        // client. Windows Winsock does not use SIGPIPE.\n        std::signal(SIGPIPE, SIG_IGN);\n    #endif"}],"doc":1,"seq":473,"ms":6475624,"op":"edit"}
 {"doc":1,"seq":474,"ms":6476636,"op":"save"}
+{"version":153,"changes":[{"offset":2442,"length":1,"text":" "}],"doc":1,"seq":475,"ms":6477665,"op":"edit"}
+{"doc":1,"seq":476,"ms":6478675,"op":"save"}
+{"version":154,"changes":[{"offset":2443,"length":0,"text":"    "}],"doc":1,"seq":477,"ms":6479059,"op":"edit"}
+{"doc":1,"seq":478,"ms":6480069,"op":"save"}
+{"version":155,"changes":[{"offset":1598,"length":1,"text":""}],"doc":1,"seq":479,"ms":6490815,"op":"edit"}
+{"version":156,"changes":[{"offset":1597,"length":1,"text":""}],"doc":1,"seq":480,"ms":6491035,"op":"edit"}
+{"version":157,"changes":[{"offset":1596,"length":1,"text":""}],"doc":1,"seq":481,"ms":6491317,"op":"edit"}
+{"version":158,"changes":[{"offset":1595,"length":1,"text":""}],"doc":1,"seq":482,"ms":6491651,"op":"edit"}
+{"doc":1,"seq":483,"ms":6492660,"op":"save"}
+{"version":159,"changes":[{"offset":1594,"length":1,"text":""}],"doc":1,"seq":484,"ms":6493182,"op":"edit"}
+{"doc":1,"seq":485,"ms":6494193,"op":"save"}
+{"version":160,"changes":[{"offset":1722,"length":1,"text":""}],"doc":1,"seq":486,"ms":6498879,"op":"edit"}
+{"doc":1,"seq":487,"ms":6499889,"op":"save"}
+{"version":161,"changes":[{"offset":5589,"length":52,"text":""}],"doc":1,"seq":488,"ms":6515191,"op":"edit"}
+{"doc":1,"seq":489,"ms":6516199,"op":"save"}
+{"version":162,"changes":[{"offset":5951,"length":0,"text":"l"}],"doc":1,"seq":490,"ms":6533962,"op":"edit"}
+{"version":163,"changes":[{"offset":5952,"length":0,"text":"i"}],"doc":1,"seq":491,"ms":6534152,"op":"edit"}
+{"version":164,"changes":[{"offset":5953,"length":0,"text":"c"}],"doc":1,"seq":492,"ms":6534275,"op":"edit"}
+{"doc":1,"seq":493,"ms":6535290,"op":"save"}
+{"version":165,"changes":[{"offset":5953,"length":1,"text":""}],"doc":1,"seq":494,"ms":6535880,"op":"edit"}
+{"version":166,"changes":[{"offset":5953,"length":0,"text":"e"}],"doc":1,"seq":495,"ms":6536341,"op":"edit"}
+{"version":167,"changes":[{"offset":5954,"length":0,"text":"n"}],"doc":1,"seq":496,"ms":6536465,"op":"edit"}
+{"version":168,"changes":[{"offset":5955,"length":0,"text":"t"}],"doc":1,"seq":497,"ms":6536693,"op":"edit"}
+{"version":169,"changes":[{"offset":5956,"length":0,"text":"s"}],"doc":1,"seq":498,"ms":6536913,"op":"edit"}
