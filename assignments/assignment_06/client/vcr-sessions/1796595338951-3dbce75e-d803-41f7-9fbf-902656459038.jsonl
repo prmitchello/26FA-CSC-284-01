@@ -102,3 +102,28 @@
 {"version":52,"changes":[{"offset":823,"length":0,"text":"\n"}],"doc":3,"seq":101,"ms":70753868,"op":"edit"}
 {"version":53,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":824,"length":0,"text":"//else include packages for mac/linux systems"}],"doc":3,"seq":102,"ms":70754255,"op":"edit"}
 {"doc":3,"seq":103,"ms":70755263,"op":"save"}
+{"version":54,"changes":[{"offset":2254,"length":421,"text":""}],"doc":3,"seq":104,"ms":70798033,"op":"edit"}
+{"doc":3,"seq":105,"ms":70799043,"op":"save"}
+{"version":55,"changes":[{"offset":5346,"length":0,"text":"\n"}],"doc":3,"seq":106,"ms":70801481,"op":"edit"}
+{"version":56,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":5347,"length":0,"text":"void receiveMessages(Socket clientSocket)\n{\n    // TODO 2: Implement the background receiving loop.\n\n    // Set connected to false when the server disconnects or recv() fails.\n}\n\n\n// TODO 3:\n// Parse and validate the optional port argument.\nbool parsePort(const char* text, unsigned short& port)\n{\n    // TODO 3: Convert text to an integer and validate the range 1-65535.\n    // Hint: std::stoi(text)\n\n    return false;\n}"}],"doc":3,"seq":107,"ms":70802187,"op":"edit"}
+{"version":57,"changes":[{"offset":5768,"length":0,"text":"\n"}],"doc":3,"seq":108,"ms":70803191,"op":"edit"}
+{"doc":3,"seq":109,"ms":70803201,"op":"save"}
+{"version":58,"changes":[{"offset":5388,"length":1,"text":""}],"doc":3,"seq":110,"ms":70808228,"op":"edit"}
+{"doc":3,"seq":111,"ms":70809238,"op":"save"}
+{"version":59,"changes":[{"offset":5388,"length":0,"text":"\n"}],"doc":3,"seq":112,"ms":70809501,"op":"edit"}
+{"version":60,"reason":1,"changes":[{"offset":5388,"length":1,"text":""}],"doc":3,"seq":113,"ms":70810419,"op":"edit"}
+{"version":61,"changes":[{"offset":5389,"length":0,"text":"\n    "}],"doc":3,"seq":114,"ms":70811335,"op":"edit"}
+{"doc":3,"seq":115,"ms":70812344,"op":"save"}
+{"version":62,"changes":[{"offset":5390,"length":4,"text":""},{"offset":2253,"length":0,"text":"\n"}],"doc":3,"seq":116,"ms":70819638,"op":"edit"}
+{"version":63,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2254,"length":0,"text":"void receiveMessages(Socket clientSocket)"}],"doc":3,"seq":117,"ms":70820242,"op":"edit"}
+{"version":64,"changes":[{"offset":2295,"length":0,"text":";"}],"doc":3,"seq":118,"ms":70821168,"op":"edit"}
+{"doc":3,"seq":119,"ms":70822179,"op":"save"}
+{"version":65,"changes":[{"offset":5685,"length":1,"text":""}],"doc":3,"seq":120,"ms":70827985,"op":"edit"}
+{"doc":3,"seq":121,"ms":70828993,"op":"save"}
+{"version":66,"changes":[{"offset":5686,"length":0,"text":"\n    "}],"doc":3,"seq":122,"ms":70830385,"op":"edit"}
+{"doc":3,"seq":123,"ms":70831394,"op":"save"}
+{"version":67,"changes":[{"offset":5687,"length":4,"text":""},{"offset":2296,"length":0,"text":"\n"}],"doc":3,"seq":124,"ms":70833983,"op":"edit"}
+{"version":68,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2297,"length":0,"text":"bool parsePort(const char* text, unsigned short& port)"}],"doc":3,"seq":125,"ms":70834320,"op":"edit"}
+{"doc":3,"seq":126,"ms":70835330,"op":"save"}
+{"version":69,"changes":[{"offset":2351,"length":0,"text":";"}],"doc":3,"seq":127,"ms":70838676,"op":"edit"}
+{"doc":3,"seq":128,"ms":70839685,"op":"save"}
