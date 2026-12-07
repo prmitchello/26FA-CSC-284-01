@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":"assignments/assignment_06/server/.DS_Store","startedAt":"2026-12-07T16:56:01.967Z","attemptId":"5b727680-53d2-47dc-b3d5-ab9c31fdbf56","segmentId":"4e46cf29-abd2-485b-a1bf-9985c2627138","sourceWindowId":"a80affa4-bbe4-4edc-aeee-99d9f566a854","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"b00051b048e29356d95ff2606740edb5ae2b8acf","seq":1,"ms":-70,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-70,"op":"fs.create"}
+{"seq":3,"ms":16132951,"op":"end"}

@@ -1,0 +1,7 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-284-01","folder":".","startedAt":"2026-12-07T21:24:59.965Z","attemptId":"893894cd-fd10-4f01-9d9a-4ed40ac2576e","segmentId":"a979401d-8889-4bcf-98f0-fd6fda79f2f8","sourceWindowId":"418e3940-3cd9-47f5-b0c9-5e8c6fde0f8c","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"b00051b048e29356d95ff2606740edb5ae2b8acf","seq":1,"ms":-2829,"op":"source.context"}
+{"text":"{\n    \"configurations\": [\n        {\n            \"name\": \"Mac\",\n            \"includePath\": [\n                \"${workspaceFolder}/**\"\n            ],\n            \"defines\": [],\n            \"compilerPath\": \"/opt/homebrew/bin/g++-16\",\n            \"cStandard\": \"c17\",\n            \"cppStandard\": \"c++20\",\n            \"intelliSenseMode\": \"macos-gcc-arm64\"\n        }\n    ],\n    \"version\": 4\n}\n","version":1,"path":".vscode/c_cpp_properties.json","snapshot":true,"doc":1,"seq":2,"ms":-2829,"op":"snap"}
+{"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","name":"C/C++: g++-16 build active file","type":"cppbuild","path":".","doc":2,"seq":3,"ms":5725,"op":"task.start"}
+{"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","processId":-1,"doc":2,"seq":4,"ms":5789,"op":"task.processStart"}
+{"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","exitCode":-1,"doc":2,"seq":5,"ms":6128,"op":"task.processEnd"}
+{"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","doc":2,"seq":6,"ms":6129,"op":"task.end"}
