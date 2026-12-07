@@ -36,3 +36,20 @@
 {"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"e","doc":2,"seq":35,"ms":216345,"op":"terminal.output"}
 {"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"r","doc":2,"seq":36,"ms":216412,"op":"terminal.output"}
 {"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\r\n","doc":2,"seq":37,"ms":217073,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","commandLine":"nc 127.0.0.1 54000","confidence":2,"doc":2,"seq":38,"ms":244934,"op":"terminal.start"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"\u001b]633;C\u0007","doc":2,"seq":39,"ms":244983,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Client connected from 127.0.0.1:57656\r\n","doc":2,"seq":40,"ms":244991,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"h","doc":2,"seq":41,"ms":268736,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"e","doc":2,"seq":42,"ms":268880,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"l","doc":2,"seq":43,"ms":269137,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"l","doc":2,"seq":44,"ms":269266,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"o","doc":2,"seq":45,"ms":269440,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"\r\n","doc":2,"seq":46,"ms":269681,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: hello\r\n\r\n","doc":2,"seq":47,"ms":269682,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"h","doc":2,"seq":48,"ms":272752,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"i","doc":2,"seq":49,"ms":272836,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"\r\n","doc":2,"seq":50,"ms":273112,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: hi\r\n\r\n","doc":2,"seq":51,"ms":273114,"op":"terminal.output"}
+{"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Assignment06_Client_Starter.cpp -o server","confidence":2,"doc":2,"seq":52,"ms":289049,"op":"terminal.start"}
+{"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\u001b]633;C\u0007clang++: \u001b[0;1;31merror: \u001b[0m\u001b[1mno such file or directory: 'Assignment06_Client_Starter.cpp'\u001b[0m\r\nclang++: \u001b[0;1;31merror: \u001b[0m\u001b[1mno input files\u001b[0m\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                             \r \r","doc":2,"seq":53,"ms":289068,"op":"terminal.output"}
+{"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Assignment06_Client_Starter.cpp -o server","confidence":2,"exitCode":1,"doc":2,"seq":54,"ms":289068,"op":"terminal.end"}
