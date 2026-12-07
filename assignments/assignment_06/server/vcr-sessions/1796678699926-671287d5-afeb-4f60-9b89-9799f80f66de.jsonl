@@ -497,3 +497,41 @@
 {"version":167,"changes":[{"offset":5954,"length":0,"text":"n"}],"doc":1,"seq":496,"ms":6536465,"op":"edit"}
 {"version":168,"changes":[{"offset":5955,"length":0,"text":"t"}],"doc":1,"seq":497,"ms":6536693,"op":"edit"}
 {"version":169,"changes":[{"offset":5956,"length":0,"text":"s"}],"doc":1,"seq":498,"ms":6536913,"op":"edit"}
+{"doc":1,"seq":499,"ms":6537943,"op":"save"}
+{"version":170,"changes":[{"offset":5983,"length":0,"text":"l"}],"doc":1,"seq":500,"ms":6542404,"op":"edit"}
+{"version":171,"changes":[{"offset":5984,"length":0,"text":"i"}],"doc":1,"seq":501,"ms":6542595,"op":"edit"}
+{"version":172,"changes":[{"offset":5985,"length":0,"text":"e"}],"doc":1,"seq":502,"ms":6542659,"op":"edit"}
+{"version":173,"changes":[{"offset":5986,"length":0,"text":"n"}],"doc":1,"seq":503,"ms":6542815,"op":"edit"}
+{"version":174,"changes":[{"offset":5987,"length":0,"text":"t"}],"doc":1,"seq":504,"ms":6542870,"op":"edit"}
+{"version":175,"changes":[{"offset":5988,"length":0,"text":"s"}],"doc":1,"seq":505,"ms":6543098,"op":"edit"}
+{"doc":1,"seq":506,"ms":6544106,"op":"save"}
+{"version":176,"changes":[{"offset":5969,"length":0,"text":"\n        "}],"doc":1,"seq":507,"ms":6550165,"op":"edit"}
+{"doc":1,"seq":508,"ms":6551176,"op":"save"}
+{"version":177,"changes":[{"offset":5970,"length":8,"text":""},{"offset":5695,"length":26,"text":""}],"doc":1,"seq":509,"ms":6554176,"op":"edit"}
+{"doc":1,"seq":510,"ms":6555183,"op":"save"}
+{"version":178,"changes":[{"offset":5982,"length":0,"text":"\n            "}],"doc":1,"seq":511,"ms":6559304,"op":"edit"}
+{"version":179,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":5995,"length":0,"text":"//   3. Skip senderSocket."}],"doc":1,"seq":512,"ms":6559897,"op":"edit"}
+{"doc":1,"seq":513,"ms":6560908,"op":"save"}
+{"version":180,"changes":[{"offset":5998,"length":5,"text":""}],"doc":1,"seq":514,"ms":6562135,"op":"edit"}
+{"doc":1,"seq":515,"ms":6563142,"op":"save"}
+{"version":181,"changes":[{"offset":6079,"length":0,"text":"l"}],"doc":1,"seq":516,"ms":6564273,"op":"edit"}
+{"version":182,"changes":[{"offset":6080,"length":0,"text":"i"}],"doc":1,"seq":517,"ms":6564451,"op":"edit"}
+{"version":183,"changes":[{"offset":6081,"length":0,"text":"e"}],"doc":1,"seq":518,"ms":6564514,"op":"edit"}
+{"version":184,"changes":[{"offset":6082,"length":0,"text":"n"}],"doc":1,"seq":519,"ms":6564618,"op":"edit"}
+{"version":185,"changes":[{"offset":6083,"length":0,"text":"t"}],"doc":1,"seq":520,"ms":6564748,"op":"edit"}
+{"version":186,"changes":[{"offset":6084,"length":0,"text":"s"}],"doc":1,"seq":521,"ms":6564922,"op":"edit"}
+{"doc":1,"seq":522,"ms":6565930,"op":"save"}
+{"version":187,"changes":[{"offset":6048,"length":0,"text":"\n        "}],"doc":1,"seq":523,"ms":6569592,"op":"edit"}
+{"doc":1,"seq":524,"ms":6570600,"op":"save"}
+{"version":188,"changes":[{"offset":6049,"length":8,"text":""},{"offset":5696,"length":46,"text":""}],"doc":1,"seq":525,"ms":6581284,"op":"edit"}
+{"doc":1,"seq":526,"ms":6582294,"op":"save"}
+{"version":189,"changes":[{"offset":6003,"length":0,"text":"\n        "}],"doc":1,"seq":527,"ms":6582809,"op":"edit"}
+{"version":190,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":6012,"length":0,"text":"//   4. Send the message to every other client"}],"doc":1,"seq":528,"ms":6583320,"op":"edit"}
+{"doc":1,"seq":529,"ms":6584328,"op":"save"}
+{"version":191,"changes":[{"offset":6018,"length":2,"text":""}],"doc":1,"seq":530,"ms":6585465,"op":"edit"}
+{"version":192,"changes":[{"offset":6017,"length":1,"text":""}],"doc":1,"seq":531,"ms":6585627,"op":"edit"}
+{"version":193,"changes":[{"offset":6016,"length":1,"text":""}],"doc":1,"seq":532,"ms":6585992,"op":"edit"}
+{"doc":1,"seq":533,"ms":6587001,"op":"save"}
+{"version":194,"changes":[{"offset":5695,"length":39,"text":""}],"doc":1,"seq":534,"ms":6590608,"op":"edit"}
+{"doc":1,"seq":535,"ms":6591616,"op":"save"}
+{"version":195,"changes":[{"offset":5644,"length":50,"text":""}],"doc":1,"seq":536,"ms":6596667,"op":"edit"}
