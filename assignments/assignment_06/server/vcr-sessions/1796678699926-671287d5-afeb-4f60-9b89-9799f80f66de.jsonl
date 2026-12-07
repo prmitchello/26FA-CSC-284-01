@@ -465,3 +465,11 @@
 {"version":146,"changes":[{"offset":5210,"length":0,"text":"\n        "}],"doc":1,"seq":464,"ms":6208122,"op":"edit"}
 {"version":147,"changes":[{"offset":5211,"length":8,"text":""}],"doc":1,"seq":465,"ms":6209124,"op":"edit"}
 {"doc":1,"seq":466,"ms":6209133,"op":"save"}
+{"version":148,"changes":[{"offset":1601,"length":202,"text":""}],"doc":1,"seq":467,"ms":6466599,"op":"edit"}
+{"doc":1,"seq":468,"ms":6467610,"op":"save"}
+{"version":149,"changes":[{"offset":2241,"length":0,"text":"\n        "}],"doc":1,"seq":469,"ms":6470023,"op":"edit"}
+{"version":150,"changes":[{"offset":2250,"length":0,"text":"\n        "},{"offset":2242,"length":8,"text":""}],"doc":1,"seq":470,"ms":6470287,"op":"edit"}
+{"version":151,"changes":[{"offset":1597,"length":4,"text":""}],"doc":1,"seq":471,"ms":6471289,"op":"edit"}
+{"doc":1,"seq":472,"ms":6471297,"op":"save"}
+{"version":152,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2247,"length":0,"text":"#ifndef _WIN32\n        // Prevent the program from terminating if send() targets a disconnected\n        // client. Windows Winsock does not use SIGPIPE.\n        std::signal(SIGPIPE, SIG_IGN);\n    #endif"}],"doc":1,"seq":473,"ms":6475624,"op":"edit"}
+{"doc":1,"seq":474,"ms":6476636,"op":"save"}
