@@ -22,3 +22,8 @@
 {"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/Relocations/aarch64/Server_Starter.out.yml","doc":12,"seq":21,"ms":122997,"op":"fs.create"}
 {"executionId":"40e08c8c-f5c9-4f0b-ad02-6f83d9f30dbe","doc":2,"seq":22,"ms":129642,"op":"debug.end"}
 {"doc":1,"seq":23,"ms":176299,"op":"close"}
+{"executionId":"45735de6-eb12-471d-8c6c-7e24993f7060","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":24,"ms":207619,"op":"task.start"}
+{"executionId":"45735de6-eb12-471d-8c6c-7e24993f7060","processId":-1,"doc":2,"seq":25,"ms":207622,"op":"task.processStart"}
+{"executionId":"45735de6-eb12-471d-8c6c-7e24993f7060","exitCode":0,"doc":2,"seq":26,"ms":208310,"op":"task.processEnd"}
+{"executionId":"45735de6-eb12-471d-8c6c-7e24993f7060","doc":2,"seq":27,"ms":208311,"op":"task.end"}
+{"executionId":"f122a76c-014e-4435-ad34-1ed6b488eced","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":28,"ms":208313,"op":"debug.start"}
