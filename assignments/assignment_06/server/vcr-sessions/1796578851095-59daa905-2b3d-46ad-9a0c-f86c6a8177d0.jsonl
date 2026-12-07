@@ -1360,3 +1360,45 @@
 {"doc":2,"seq":1359,"ms":22663491,"op":"save"}
 {"version":17,"changes":[{"offset":2204,"length":1,"text":""}],"doc":2,"seq":1360,"ms":22686686,"op":"edit"}
 {"doc":2,"seq":1361,"ms":22687702,"op":"save"}
+{"version":18,"changes":[{"offset":2238,"length":0,"text":" "}],"doc":2,"seq":1362,"ms":22699323,"op":"edit"}
+{"version":19,"changes":[{"offset":2239,"length":0,"text":"l"}],"doc":2,"seq":1363,"ms":22699761,"op":"edit"}
+{"version":20,"changes":[{"offset":2240,"length":0,"text":"o"}],"doc":2,"seq":1364,"ms":22699916,"op":"edit"}
+{"version":21,"changes":[{"offset":2241,"length":0,"text":"c"}],"doc":2,"seq":1365,"ms":22700032,"op":"edit"}
+{"version":22,"changes":[{"offset":2242,"length":0,"text":"k"}],"doc":2,"seq":1366,"ms":22700136,"op":"edit"}
+{"version":23,"changes":[{"offset":2239,"length":4,"text":"lock"}],"doc":2,"seq":1367,"ms":22700775,"op":"edit"}
+{"doc":2,"seq":1368,"ms":22701790,"op":"save"}
+{"version":24,"changes":[{"offset":2243,"length":0,"text":"()"}],"doc":2,"seq":1369,"ms":22701973,"op":"edit"}
+{"version":25,"changes":[{"offset":2244,"length":1,"text":")"}],"doc":2,"seq":1370,"ms":22702035,"op":"edit"}
+{"doc":2,"seq":1371,"ms":22703047,"op":"save"}
+{"version":26,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2244,"length":0,"text":"clientsMutex"}],"doc":2,"seq":1372,"ms":22707622,"op":"edit"}
+{"doc":2,"seq":1373,"ms":22708634,"op":"save"}
+{"version":27,"changes":[{"offset":2225,"length":12,"text":"s"}],"doc":2,"seq":1374,"ms":22708773,"op":"edit"}
+{"version":28,"changes":[{"offset":2226,"length":0,"text":"t"}],"doc":2,"seq":1375,"ms":22709075,"op":"edit"}
+{"version":29,"changes":[{"offset":2227,"length":0,"text":"d"}],"doc":2,"seq":1376,"ms":22709303,"op":"edit"}
+{"version":30,"changes":[{"offset":2228,"length":0,"text":":"}],"doc":2,"seq":1377,"ms":22709778,"op":"edit"}
+{"version":31,"changes":[{"offset":2229,"length":0,"text":":"}],"doc":2,"seq":1378,"ms":22709918,"op":"edit"}
+{"version":32,"changes":[{"offset":2230,"length":0,"text":"m"}],"doc":2,"seq":1379,"ms":22710870,"op":"edit"}
+{"version":33,"changes":[{"offset":2231,"length":0,"text":"e"}],"doc":2,"seq":1380,"ms":22711068,"op":"edit"}
+{"version":34,"changes":[{"offset":2231,"length":1,"text":""}],"doc":2,"seq":1381,"ms":22711631,"op":"edit"}
+{"version":35,"changes":[{"offset":2231,"length":0,"text":"y"}],"doc":2,"seq":1382,"ms":22712110,"op":"edit"}
+{"version":36,"changes":[{"offset":2231,"length":1,"text":""}],"doc":2,"seq":1383,"ms":22712473,"op":"edit"}
+{"version":37,"changes":[{"offset":2231,"length":0,"text":"u"}],"doc":2,"seq":1384,"ms":22712979,"op":"edit"}
+{"version":38,"changes":[{"offset":2232,"length":0,"text":"t"}],"doc":2,"seq":1385,"ms":22713174,"op":"edit"}
+{"doc":2,"seq":1386,"ms":22714192,"op":"save"}
+{"version":39,"changes":[{"offset":2230,"length":3,"text":"mutex"}],"doc":2,"seq":1387,"ms":22714295,"op":"edit"}
+{"doc":2,"seq":1388,"ms":22715306,"op":"save"}
+{"version":40,"changes":[{"offset":2235,"length":1,"text":""}],"doc":2,"seq":1389,"ms":22728914,"op":"edit"}
+{"version":41,"changes":[{"offset":2235,"length":0,"text":">"}],"doc":2,"seq":1390,"ms":22729596,"op":"edit"}
+{"doc":2,"seq":1391,"ms":22730607,"op":"save"}
+{"version":42,"changes":[{"offset":2224,"length":1,"text":""}],"doc":2,"seq":1392,"ms":22730997,"op":"edit"}
+{"version":43,"changes":[{"offset":2224,"length":0,"text":"<"}],"doc":2,"seq":1393,"ms":22731603,"op":"edit"}
+{"doc":2,"seq":1394,"ms":22732616,"op":"save"}
+{"version":44,"changes":[{"offset":2224,"length":0,"text":" "}],"doc":2,"seq":1395,"ms":22733944,"op":"edit"}
+{"doc":2,"seq":1396,"ms":22734960,"op":"save"}
+{"version":45,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1517,"length":14,"text":"<std::mutex> lock(clientsMutex)"}],"doc":2,"seq":1397,"ms":22743052,"op":"edit"}
+{"doc":2,"seq":1398,"ms":22744065,"op":"save"}
+{"version":46,"changes":[{"offset":1517,"length":0,"text":" "}],"doc":2,"seq":1399,"ms":22744466,"op":"edit"}
+{"doc":2,"seq":1400,"ms":22745479,"op":"save"}
+{"version":47,"changes":[{"offset":2360,"length":1,"text":""}],"doc":2,"seq":1401,"ms":22753508,"op":"edit"}
+{"version":48,"changes":[{"offset":2360,"length":0,"text":"!"}],"doc":2,"seq":1402,"ms":22754110,"op":"edit"}
+{"doc":2,"seq":1403,"ms":22755130,"op":"save"}
