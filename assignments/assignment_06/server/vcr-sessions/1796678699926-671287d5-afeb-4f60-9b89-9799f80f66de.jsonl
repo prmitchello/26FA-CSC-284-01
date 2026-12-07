@@ -610,3 +610,33 @@
 {"doc":1,"seq":609,"ms":6867026,"op":"save"}
 {"version":246,"changes":[{"offset":8101,"length":1,"text":""}],"doc":1,"seq":610,"ms":6867417,"op":"edit"}
 {"doc":1,"seq":611,"ms":6868426,"op":"save"}
+{"version":247,"changes":[{"offset":6798,"length":47,"text":""}],"doc":1,"seq":612,"ms":6921122,"op":"edit"}
+{"doc":1,"seq":613,"ms":6922131,"op":"save"}
+{"version":248,"changes":[{"offset":7514,"length":0,"text":"\n        "}],"doc":1,"seq":614,"ms":6923042,"op":"edit"}
+{"version":249,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":7523,"length":0,"text":"//   2. Repeatedly call recv() on clientSocket."}],"doc":1,"seq":615,"ms":6923518,"op":"edit"}
+{"doc":1,"seq":616,"ms":6924527,"op":"save"}
+{"version":250,"changes":[{"offset":7527,"length":4,"text":""}],"doc":1,"seq":617,"ms":6925777,"op":"edit"}
+{"doc":1,"seq":618,"ms":6926787,"op":"save"}
+{"version":251,"changes":[{"offset":7526,"length":1,"text":""}],"doc":1,"seq":619,"ms":6927164,"op":"edit"}
+{"doc":1,"seq":620,"ms":6928174,"op":"save"}
+{"version":252,"changes":[{"offset":7552,"length":0,"text":"t"}],"doc":1,"seq":621,"ms":6930403,"op":"edit"}
+{"version":253,"changes":[{"offset":7553,"length":0,"text":"h"}],"doc":1,"seq":622,"ms":6930570,"op":"edit"}
+{"version":254,"changes":[{"offset":7554,"length":0,"text":"e"}],"doc":1,"seq":623,"ms":6930630,"op":"edit"}
+{"version":255,"changes":[{"offset":7555,"length":0,"text":" "}],"doc":1,"seq":624,"ms":6930756,"op":"edit"}
+{"doc":1,"seq":625,"ms":6931766,"op":"save"}
+{"version":256,"changes":[{"offset":7568,"length":1,"text":""}],"doc":1,"seq":626,"ms":6932410,"op":"edit"}
+{"doc":1,"seq":627,"ms":6933417,"op":"save"}
+{"version":257,"changes":[{"offset":6922,"length":37,"text":""}],"doc":1,"seq":628,"ms":6944292,"op":"edit"}
+{"doc":1,"seq":629,"ms":6945300,"op":"save"}
+{"version":258,"changes":[{"offset":7759,"length":0,"text":"\n            "}],"doc":1,"seq":630,"ms":6945723,"op":"edit"}
+{"version":259,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":7772,"length":0,"text":"b. Display the message on the server."}],"doc":1,"seq":631,"ms":6946229,"op":"edit"}
+{"version":260,"changes":[{"offset":6914,"length":8,"text":""}],"doc":1,"seq":632,"ms":6947231,"op":"edit"}
+{"doc":1,"seq":633,"ms":6947239,"op":"save"}
+{"version":261,"changes":[{"offset":7764,"length":0,"text":"/"}],"doc":1,"seq":634,"ms":6947894,"op":"edit"}
+{"version":262,"changes":[{"offset":7765,"length":0,"text":"/"}],"doc":1,"seq":635,"ms":6948003,"op":"edit"}
+{"doc":1,"seq":636,"ms":6949012,"op":"save"}
+{"version":263,"changes":[{"offset":7767,"length":1,"text":""}],"doc":1,"seq":637,"ms":6949272,"op":"edit"}
+{"version":264,"changes":[{"offset":7766,"length":1,"text":""}],"doc":1,"seq":638,"ms":6949413,"op":"edit"}
+{"version":265,"changes":[{"offset":7766,"length":1,"text":""}],"doc":1,"seq":639,"ms":6950291,"op":"edit"}
+{"doc":1,"seq":640,"ms":6951301,"op":"save"}
+{"version":266,"changes":[{"offset":6914,"length":59,"text":""}],"doc":1,"seq":641,"ms":6956490,"op":"edit"}
