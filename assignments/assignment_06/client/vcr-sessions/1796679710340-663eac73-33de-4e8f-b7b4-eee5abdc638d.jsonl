@@ -1768,3 +1768,7 @@
 {"version":1452,"changes":[{"offset":4373,"length":0,"text":"\n"}],"doc":1,"seq":1767,"ms":3784955,"op":"edit"}
 {"version":1453,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":4374,"length":0,"text":"//This method implement the background receiving loop."}],"doc":1,"seq":1768,"ms":3785362,"op":"edit"}
 {"version":1454,"changes":[{"offset":4473,"length":1,"text":""}],"doc":1,"seq":1769,"ms":3786310,"op":"edit"}
+{"version":1455,"changes":[{"offset":4472,"length":1,"text":""}],"doc":1,"seq":1770,"ms":3786962,"op":"edit"}
+{"doc":1,"seq":1771,"ms":3787973,"op":"save"}
+{"version":1456,"changes":[{"offset":2038,"length":1,"text":""}],"doc":1,"seq":1772,"ms":3806439,"op":"edit"}
+{"doc":1,"seq":1773,"ms":3807450,"op":"save"}
