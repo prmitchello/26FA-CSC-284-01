@@ -53,3 +53,46 @@
 {"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Assignment06_Client_Starter.cpp -o server","confidence":2,"doc":2,"seq":52,"ms":289049,"op":"terminal.start"}
 {"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\u001b]633;C\u0007clang++: \u001b[0;1;31merror: \u001b[0m\u001b[1mno such file or directory: 'Assignment06_Client_Starter.cpp'\u001b[0m\r\nclang++: \u001b[0;1;31merror: \u001b[0m\u001b[1mno input files\u001b[0m\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                             \r \r","doc":2,"seq":53,"ms":289068,"op":"terminal.output"}
 {"executionId":"539da49b-20f4-4f2f-a707-3defa9af5bdd","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Assignment06_Client_Starter.cpp -o server","confidence":2,"exitCode":1,"doc":2,"seq":54,"ms":289068,"op":"terminal.end"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","commandLine":"nc 127.0.01 54000","confidence":2,"doc":2,"seq":55,"ms":299786,"op":"terminal.start"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\u001b]633;C\u0007","doc":2,"seq":56,"ms":299837,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Client connected from 127.0.0.1:57661\r\n","doc":2,"seq":57,"ms":299840,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\r\n","doc":2,"seq":58,"ms":299917,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: \r\n\r\n","doc":2,"seq":59,"ms":299917,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"\r\n","doc":2,"seq":60,"ms":299918,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"r","doc":2,"seq":61,"ms":308873,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"g","doc":2,"seq":62,"ms":309065,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\r\n","doc":2,"seq":63,"ms":309762,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: rg\r\n\r\n","doc":2,"seq":64,"ms":309764,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"rg\r\n","doc":2,"seq":65,"ms":309764,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"h","doc":2,"seq":66,"ms":313675,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"o","doc":2,"seq":67,"ms":313835,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"w","doc":2,"seq":68,"ms":313894,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":" ","doc":2,"seq":69,"ms":314063,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"a","doc":2,"seq":70,"ms":314886,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"r","doc":2,"seq":71,"ms":315158,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"e","doc":2,"seq":72,"ms":315241,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":" ","doc":2,"seq":73,"ms":315419,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"y","doc":2,"seq":74,"ms":315665,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"o","doc":2,"seq":75,"ms":315819,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"u","doc":2,"seq":76,"ms":316109,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"\r\n","doc":2,"seq":77,"ms":316566,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: how are you\r\n\r\n","doc":2,"seq":78,"ms":316566,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"how are you\r\n","doc":2,"seq":79,"ms":316566,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"th","doc":2,"seq":80,"ms":345273,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"i","doc":2,"seq":81,"ms":345457,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"s","doc":2,"seq":82,"ms":345560,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":" ","doc":2,"seq":83,"ms":345640,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"i","doc":2,"seq":84,"ms":345824,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"s","doc":2,"seq":85,"ms":346469,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":" ","doc":2,"seq":86,"ms":346584,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"c","doc":2,"seq":87,"ms":346719,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"l","doc":2,"seq":88,"ms":346810,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"i","doc":2,"seq":89,"ms":346980,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"e","doc":2,"seq":90,"ms":347057,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"n","doc":2,"seq":91,"ms":347209,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"t","doc":2,"seq":92,"ms":347319,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":" ","doc":2,"seq":93,"ms":347498,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"1","doc":2,"seq":94,"ms":347806,"op":"terminal.output"}
+{"executionId":"326bc938-085b-49de-8879-5e6f80ff1d63","terminalId":"28021d02-1f96-419c-82d2-57b3546b919e","data":"\r\n","doc":2,"seq":95,"ms":348286,"op":"terminal.output"}
+{"executionId":"1811d5cb-1e57-4a3e-9cff-b983ba950fba","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: this is client 1\r\n\r\n","doc":2,"seq":96,"ms":348286,"op":"terminal.output"}
+{"executionId":"f5bb801b-42e9-4bdb-b4c2-afe7c7d0e25a","terminalId":"06f03c8f-f737-497e-a395-d0b4f9b3f7a6","data":"this is client 1\r\n","doc":2,"seq":97,"ms":348287,"op":"terminal.output"}
