@@ -2193,3 +2193,9 @@
 {"doc":2,"seq":2192,"ms":97259670,"op":"save"}
 {"version":716,"changes":[{"offset":3492,"length":9,"text":""}],"doc":2,"seq":2193,"ms":97264330,"op":"edit"}
 {"doc":2,"seq":2194,"ms":97265343,"op":"save"}
+{"version":717,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":5838,"length":0,"text":"clientSocket"}],"doc":2,"seq":2195,"ms":97365812,"op":"edit"}
+{"doc":2,"seq":2196,"ms":97366823,"op":"save"}
+{"version":718,"changes":[{"offset":5850,"length":12,"text":""}],"doc":2,"seq":2197,"ms":97369435,"op":"edit"}
+{"doc":2,"seq":2198,"ms":97370443,"op":"save"}
+{"version":719,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":5824,"length":12,"text":"handleClient"}],"doc":2,"seq":2199,"ms":97370896,"op":"edit"}
+{"doc":2,"seq":2200,"ms":97371903,"op":"save"}
