@@ -132,3 +132,17 @@
 {"executionId":"f8461f28-74d0-441a-846a-ccff7c60ee13","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Server_Starter.cpp -o server","confidence":2,"exitCode":1,"doc":2,"seq":131,"ms":415303,"op":"terminal.end"}
 {"version":14,"changes":[{"offset":5514,"length":9,"text":""}],"doc":1,"seq":132,"ms":529743,"op":"edit"}
 {"doc":1,"seq":133,"ms":530762,"op":"save"}
+{"version":15,"changes":[{"offset":5603,"length":0,"text":"\n        "}],"doc":1,"seq":134,"ms":545859,"op":"edit"}
+{"doc":1,"seq":135,"ms":546909,"op":"save"}
+{"version":16,"changes":[{"offset":5612,"length":0,"text":"{}"}],"doc":1,"seq":136,"ms":547069,"op":"edit"}
+{"version":17,"changes":[{"offset":5614,"length":0,"text":"\\"}],"doc":1,"seq":137,"ms":548155,"op":"edit"}
+{"doc":1,"seq":138,"ms":548182,"op":"save"}
+{"version":18,"changes":[{"offset":5614,"length":1,"text":""}],"doc":1,"seq":139,"ms":548213,"op":"edit"}
+{"version":19,"changes":[{"offset":5613,"length":1,"text":""}],"doc":1,"seq":140,"ms":548792,"op":"edit"}
+{"doc":1,"seq":141,"ms":549805,"op":"save"}
+{"version":20,"changes":[{"offset":5710,"length":0,"text":"\n        "}],"doc":1,"seq":142,"ms":550258,"op":"edit"}
+{"doc":1,"seq":143,"ms":551266,"op":"save"}
+{"version":21,"changes":[{"offset":5711,"length":8,"text":"        }"}],"doc":1,"seq":144,"ms":551354,"op":"edit"}
+{"doc":1,"seq":145,"ms":552369,"op":"save"}
+{"version":22,"changes":[{"offset":5732,"length":10,"text":""}],"doc":1,"seq":146,"ms":557435,"op":"edit"}
+{"doc":1,"seq":147,"ms":558443,"op":"save"}
