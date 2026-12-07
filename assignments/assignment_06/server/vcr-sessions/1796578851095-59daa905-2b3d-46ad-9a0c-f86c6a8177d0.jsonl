@@ -2330,3 +2330,5 @@
 {"doc":2,"seq":2329,"ms":99161000,"op":"save"}
 {"version":806,"changes":[{"offset":7525,"length":4,"text":"        "},{"offset":7509,"length":8,"text":"            "},{"offset":7503,"length":4,"text":"        "},{"offset":7494,"length":4,"text":"        "},{"offset":7488,"length":4,"text":"        "},{"offset":7461,"length":8,"text":"            "},{"offset":7455,"length":4,"text":"        "},{"offset":7426,"length":4,"text":"        "},{"offset":7354,"length":4,"text":"        "},{"offset":7300,"length":4,"text":"        "}],"doc":2,"seq":2330,"ms":99163273,"op":"edit"}
 {"doc":2,"seq":2331,"ms":99164285,"op":"save"}
+{"version":807,"changes":[{"offset":7662,"length":10,"text":""}],"doc":2,"seq":2332,"ms":99310611,"op":"edit"}
+{"doc":2,"seq":2333,"ms":99311626,"op":"save"}
