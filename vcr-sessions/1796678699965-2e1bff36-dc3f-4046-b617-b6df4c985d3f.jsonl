@@ -5,3 +5,20 @@
 {"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","processId":-1,"doc":2,"seq":4,"ms":5789,"op":"task.processStart"}
 {"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","exitCode":-1,"doc":2,"seq":5,"ms":6128,"op":"task.processEnd"}
 {"executionId":"27acde49-94db-4426-a80d-516df0f8fdc0","doc":2,"seq":6,"ms":6129,"op":"task.end"}
+{"executionId":"d2ed7908-1d7e-4b08-a35f-0d1ef92e4259","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":7,"ms":121685,"op":"task.start"}
+{"executionId":"d2ed7908-1d7e-4b08-a35f-0d1ef92e4259","processId":-1,"doc":2,"seq":8,"ms":121690,"op":"task.processStart"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out","doc":3,"seq":9,"ms":122480,"op":"fs.create"}
+{"executionId":"d2ed7908-1d7e-4b08-a35f-0d1ef92e4259","exitCode":0,"doc":2,"seq":10,"ms":122482,"op":"task.processEnd"}
+{"executionId":"d2ed7908-1d7e-4b08-a35f-0d1ef92e4259","doc":2,"seq":11,"ms":122483,"op":"task.end"}
+{"executionId":"40e08c8c-f5c9-4f0b-ad02-6f83d9f30dbe","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":12,"ms":122500,"op":"debug.start"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM","doc":4,"seq":13,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents","doc":5,"seq":14,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Info.plist","doc":6,"seq":15,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources","doc":7,"seq":16,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/DWARF","doc":8,"seq":17,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/DWARF/Server_Starter.out","doc":9,"seq":18,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/Relocations","doc":10,"seq":19,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/Relocations/aarch64","doc":11,"seq":20,"ms":122997,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Server_Starter.out.dSYM/Contents/Resources/Relocations/aarch64/Server_Starter.out.yml","doc":12,"seq":21,"ms":122997,"op":"fs.create"}
+{"executionId":"40e08c8c-f5c9-4f0b-ad02-6f83d9f30dbe","doc":2,"seq":22,"ms":129642,"op":"debug.end"}
+{"doc":1,"seq":23,"ms":176299,"op":"close"}
