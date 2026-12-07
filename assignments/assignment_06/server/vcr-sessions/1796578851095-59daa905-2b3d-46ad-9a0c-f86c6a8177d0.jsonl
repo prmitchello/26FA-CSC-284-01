@@ -1592,3 +1592,6 @@
 {"doc":2,"seq":1591,"ms":85627345,"op":"save"}
 {"version":215,"changes":[{"offset":9063,"length":0,"text":"    "},{"offset":9045,"length":4,"text":"        "},{"offset":9031,"length":0,"text":"    "}],"doc":2,"seq":1592,"ms":85648913,"op":"edit"}
 {"doc":2,"seq":1593,"ms":85649922,"op":"save"}
+{"version":216,"changes":[{"offset":1229,"length":1,"text":""}],"doc":2,"seq":1594,"ms":85698451,"op":"edit"}
+{"version":217,"changes":[{"offset":1228,"length":1,"text":""}],"doc":2,"seq":1595,"ms":85698632,"op":"edit"}
+{"doc":2,"seq":1596,"ms":85699639,"op":"save"}
