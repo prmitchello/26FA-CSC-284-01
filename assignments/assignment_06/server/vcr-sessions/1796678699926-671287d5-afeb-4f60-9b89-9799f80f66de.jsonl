@@ -808,3 +808,92 @@
 {"version":400,"changes":[{"offset":3315,"length":0,"text":":"}],"doc":1,"seq":807,"ms":20082838,"op":"edit"}
 {"text":"// Assignment 06 - Multi-Client Chat Server\n\n// Compile on macOS/Linux:\n//   g++ -std=c++20 -Wall -Wextra -pthread ChatServer.cpp -o server\n\n// Compile on Windows (MinGW):\n//   g++ -std=c++20 -Wall -Wextra ChatServer.cpp -o server.exe -lws2_32\n\n#include <iostream>\n#include <string>\n#include <vector>\n#include <mutex>\n#include <thread>\n#include <algorithm>\n#include <cstdlib>\n#include <cstring>\n\nusing namespace std;\n\n\n/*<-------------------------------------------------------------->*/\n/*<-------------------Pre-processor initiatives------------------>*/\n\n//option to run on windows devices\n#ifdef _WIN32\n    #include <winsock2.h>\n    #include <ws2tcpip.h>\n    #pragma comment(lib, \"Ws2_32.lib\")\n    using Socket = SOCKET;\n    using SocketLength = int;\n    constexpr Socket INVALID_SOCKET_VALUE = INVALID_SOCKET;\n#else\n    //else include packages for macOS/linux systems\n    #include <sys/socket.h>\n    #include <netinet/in.h>\n    #include <arpa/inet.h>\n    #include <unistd.h>\n    #include <csignal>\n    using Socket = int;\n    using SocketLength = socklen_t;\n    constexpr Socket INVALID_SOCKET_VALUE = -1;\n#define closesocket close\n#endif\n\n/*<-------------------------------------------------------------->*/\n\n\n//Function prototypes\nvoid broadcastMessage(Socket, const std::string &);\nvoid removeClient(Socket );\nvoid handleClient(Socket );\nbool parsePort(const char * , unsigned short & );\n\n// Create a shared collection that stores the socket for every connected client.\n// Create a mutex to protect that collection.\nstd::vector<Socket> clients;\nstd::mutex clientsMutex;\n\n\nint main(int argc, char *argv[]){\n        // Support these command-line forms:\n        //   ./server\n        //   ./server <ip>\n        //   ./server <ip> <port>\n\n        // Defaults:\n        std::string ip = \"127.0.0.1\";\n        unsigned short port = 54000;\n\n        //Read argv values and validate the port.\n        if(argc > 3){\n\n            std::cout<<\"The correct usage: ./server <ip> <port>\"<<std::endl;\n            return 1;\n        }\n        if(argc >= 2){\n\n            ip=argv[1];\n        }\n        if(argc == 3){\n\n            if(!parsePort(argv[2], port)){\n                std::cout<<\"invalid port\"<<std::endl;\n                return 1;\n            }\n        }\n\n        #ifndef _WIN32\n        // Prevent the program from terminating if send() targets a disconnected\n        // client. Windows Winsock does not use SIGPIPE.\n        std::signal(SIGPIPE, SIG_IGN);\n        #endif\n\n\n    #ifdef _WIN32\n        WSADATA data;\n        if (WSAStartup(MAKEWORD(2, 2), &data) != 0){\n            std::cerr << \"WSAStartup failed\\n\";\n            return 1;\n        }\n    #endif\n\n        // Create the listening socket.\n        Socket Server_listenSocket = socket(AF_INET, SOCK_STREAM, 0);\n\n        if (Server_listenSocket == INVALID_SOCKET_VALUE){\n\n            std::cerr << \"Cannot create socket\\n\";\n\n            #ifdef _WIN32\n                WSACleanup();\n            #endif\n\n            return 1;\n        }\n\n    sockaddr_in serverAddr{};\n    serverAddr.sin_family = AF_INET;\n\n\n    // Set the port using htons(port).\n    // Convert the IP string into serverAddr.sin_addr using inet_pton().\n    serverAddr.sin_port = htons(port);\n    if( inet_pton(AF_INET, ip.c_str(), &serverAddr.sin_addr) <= 0){\n        std::cout<<\"invalid IP address\"std::\n    }\n\n    //try to bind the socket, send error message if unsuccessful\n    if (bind(Server_listenSocket, reinterpret_cast<sockaddr *>(&serverAddr), sizeof(serverAddr)) < 0) {\n\n        std::cerr << \"Bind failed\\n\";\n        closesocket(Server_listenSocket);\n\n        #ifdef _WIN32\n            WSACleanup();\n        #endif\n\n        return 1;\n    }\n\n    //start listening, send error message if unsuccessful\n    if (listen(Server_listenSocket, SOMAXCONN) < 0){\n\n        std::cerr << \"Listen failed\\n\";\n        closesocket(Server_listenSocket);\n\n        #ifdef _WIN32\n            WSACleanup();\n        #endif\n\n        return 1;\n    }\n        std::cout << \"Server listening on \" << ip << ':' << port << '\\n';\n\n\n    // The original starter server calls accept() only once and then closes\n    // the listening socket. Change this to an infinite loop.\n    while (true){\n\n        sockaddr_in clientAddr{};\n        SocketLength clientSize = sizeof(clientAddr);\n\n        // The main server thread must return to accept() so it can accept\n        // another client while existing client threads continue running.\n        Socket clientSocket = accept(Server_listenSocket, reinterpret_cast<sockaddr *>(&clientAddr), &clientSize);\n\n        if (clientSocket == INVALID_SOCKET_VALUE){\n            std::cerr << \"Accept failed\\n\";\n            continue;\n        }\n\n        char clientIp[INET_ADDRSTRLEN]{};\n        inet_ntop(AF_INET, &clientAddr.sin_addr, clientIp, sizeof(clientIp));\n\n        // For every successful accept():\n        //Display the client's IP address and port.\n        std::cout << \"Client connected from \"<< clientIp << ':' << ntohs(clientAddr.sin_port) << '\\n';\n\n        // Add clientSocket to the shared clients vector.\n        //lock clientsMutex.\n        {\n        std::lock_guard<std::mutex> lock(clientsMutex);\n        clients.push_back(clientSocket);\n        }\n\n        //Start a new thread to handle this client.\n        std::thread worker(handleClient, clientSocket);\n\n        // Pass clientSocket to handleClient().\n        // Detach or otherwise manage the thread.\n        worker.detach();\n    }\n\n    // The loop above runs until the server is stopped.\n    // A production server would also need an orderly server-shutdown strategy.\n    closesocket(Server_listenSocket);\n\n    #ifdef _WIN32\n        WSACleanup();\n    #endif\n\n    return 0;\n}\n\nvoid broadcastMessage(Socket senderSocket, const std::string &message){\n\n    std::lock_guard <std::mutex> lock(clientsMutex);\n\n    //Loop through the connected client sockets.\n    for (Socket client : clients){\n\n        if (client == senderSocket){\n            // Skip senderSocket.\n            continue;\n        }\n\n        //  Send the message to every other client\n        int bytesSent = send(client, message.c_str(), static_cast<int>((message.size())), 0);\n\n        if (bytesSent < 0){\n            std::cout << \"message sent failure\"<<std::endl;\n        }\n    }\n}\n\nvoid removeClient(Socket clientSocket){\n    {\n        std::lock_guard <std::mutex> lock(clientsMutex);\n\n        // Find clientSocket in clients.\n        auto it = std::find(clients.begin(), clients.end(), clientSocket);\n\n        if (it != clients.end())\n        {\n            // Remove the socket from the vector.\n            clients.erase(it);\n        }\n        else\n        {\n            return;\n        }\n    }\n\n    // Close & clean up the socket.\n    closesocket(clientSocket);\n}\n\nvoid handleClient(Socket clientSocket){\n\n    char buffer[4096];\n\n    // This function will run in a separate thread for ONE connected client.\n    while (true){\n\n        // Repeatedly call recv() on the clientSocket\n        int bytesReceived = recv(clientSocket, buffer, sizeof(buffer), 0);\n\n        if (bytesReceived > 0){\n\n            std::string message(buffer, bytesReceived);\n\n            std::cout << \"client: \" << message << std::endl;\n\n            //Display the message on the server.\n            broadcastMessage(clientSocket, message);\n        }\n        else if (bytesReceived == 0){\n\n            std::cout<<\"client disconnected\"<<std::endl;\n            break;\n\n        }else{\n            std::cout << \"error\" << std::endl;\n\n            break;\n        }\n    }\n    //socket removal and cleanup\n    removeClient(clientSocket);\n}\n\n// Parse the optional port argument.\nbool parsePort(const char *text, unsigned short &port){\n\n    try{\n        //Convert text to an integer and validate the range.\n        int portID = std::stoi(text);\n\n        if (portID > 0 && portID < 65536){\n\n            port = static_cast<unsigned short>(portID);\n            return true;\n        }\n    }\n    catch(const std::exception& e){\n        return false;\n    }\n\n    return false;\n}\n","version":401,"snapshot":true,"doc":1,"seq":808,"ms":20082993,"op":"edit"}
 {"doc":1,"seq":809,"ms":20084007,"op":"save"}
+{"version":402,"changes":[{"offset":3317,"length":0,"text":"e"}],"doc":1,"seq":810,"ms":20084791,"op":"edit"}
+{"version":403,"changes":[{"offset":3318,"length":0,"text":"n"}],"doc":1,"seq":811,"ms":20084906,"op":"edit"}
+{"version":404,"changes":[{"offset":3319,"length":0,"text":"d"}],"doc":1,"seq":812,"ms":20085070,"op":"edit"}
+{"version":405,"changes":[{"offset":3320,"length":0,"text":"l"}],"doc":1,"seq":813,"ms":20085217,"op":"edit"}
+{"version":406,"changes":[{"offset":3321,"length":0,"text":";"}],"doc":1,"seq":814,"ms":20086107,"op":"edit"}
+{"doc":1,"seq":815,"ms":20087118,"op":"save"}
+{"version":407,"changes":[{"offset":3312,"length":0,"text":"<"}],"doc":1,"seq":816,"ms":20093775,"op":"edit"}
+{"version":408,"changes":[{"offset":3313,"length":0,"text":"<"}],"doc":1,"seq":817,"ms":20093905,"op":"edit"}
+{"doc":1,"seq":818,"ms":20094975,"op":"save"}
+{"version":409,"changes":[{"offset":3324,"length":0,"text":"\n        "}],"doc":1,"seq":819,"ms":20097554,"op":"edit"}
+{"version":410,"changes":[{"offset":3333,"length":0,"text":"\n        "},{"offset":3325,"length":8,"text":""}],"doc":1,"seq":820,"ms":20097737,"op":"edit"}
+{"doc":1,"seq":821,"ms":20098748,"op":"save"}
+{"version":411,"changes":[{"offset":3334,"length":0,"text":"i"}],"doc":1,"seq":822,"ms":20098821,"op":"edit"}
+{"version":412,"changes":[{"offset":3335,"length":0,"text":"f"}],"doc":1,"seq":823,"ms":20099036,"op":"edit"}
+{"doc":1,"seq":824,"ms":20100047,"op":"save"}
+{"version":413,"changes":[{"offset":3336,"length":0,"text":"d"}],"doc":1,"seq":825,"ms":20100918,"op":"edit"}
+{"doc":1,"seq":826,"ms":20101933,"op":"save"}
+{"version":414,"changes":[{"offset":3337,"length":0,"text":"e"}],"doc":1,"seq":827,"ms":20102229,"op":"edit"}
+{"version":415,"changes":[{"offset":3338,"length":0,"text":"f"}],"doc":1,"seq":828,"ms":20102846,"op":"edit"}
+{"doc":1,"seq":829,"ms":20103856,"op":"save"}
+{"version":416,"changes":[{"offset":3337,"length":1,"text":""}],"doc":1,"seq":830,"ms":20103910,"op":"edit"}
+{"version":417,"changes":[{"offset":3336,"length":1,"text":""}],"doc":1,"seq":831,"ms":20104269,"op":"edit"}
+{"version":418,"changes":[{"offset":3336,"length":1,"text":""}],"doc":1,"seq":832,"ms":20104730,"op":"edit"}
+{"version":419,"changes":[{"offset":3335,"length":1,"text":""}],"doc":1,"seq":833,"ms":20104917,"op":"edit"}
+{"version":420,"changes":[{"offset":3334,"length":1,"text":""}],"doc":1,"seq":834,"ms":20105168,"op":"edit"}
+{"version":421,"changes":[{"offset":3334,"length":0,"text":"#"}],"doc":1,"seq":835,"ms":20106142,"op":"edit"}
+{"version":422,"changes":[{"offset":3335,"length":0,"text":"i"}],"doc":1,"seq":836,"ms":20106592,"op":"edit"}
+{"version":423,"changes":[{"offset":3336,"length":0,"text":"f"}],"doc":1,"seq":837,"ms":20106822,"op":"edit"}
+{"version":424,"changes":[{"offset":3335,"length":2,"text":"if"}],"doc":1,"seq":838,"ms":20107796,"op":"edit"}
+{"doc":1,"seq":839,"ms":20108810,"op":"save"}
+{"version":425,"changes":[{"offset":3337,"length":0,"text":"d"}],"doc":1,"seq":840,"ms":20108837,"op":"edit"}
+{"version":426,"changes":[{"offset":3338,"length":0,"text":"e"}],"doc":1,"seq":841,"ms":20108939,"op":"edit"}
+{"version":427,"changes":[{"offset":3339,"length":0,"text":"f"}],"doc":1,"seq":842,"ms":20109156,"op":"edit"}
+{"version":428,"changes":[{"offset":3335,"length":5,"text":"ifdef"}],"doc":1,"seq":843,"ms":20109738,"op":"edit"}
+{"doc":1,"seq":844,"ms":20110750,"op":"save"}
+{"version":429,"changes":[{"offset":3340,"length":0,"text":"\n        "}],"doc":1,"seq":845,"ms":20110936,"op":"edit"}
+{"doc":1,"seq":846,"ms":20111948,"op":"save"}
+{"version":430,"changes":[{"offset":3345,"length":4,"text":""}],"doc":1,"seq":847,"ms":20112520,"op":"edit"}
+{"version":431,"changes":[{"offset":3341,"length":4,"text":""}],"doc":1,"seq":848,"ms":20112682,"op":"edit"}
+{"version":432,"changes":[{"offset":3340,"length":1,"text":""}],"doc":1,"seq":849,"ms":20112851,"op":"edit"}
+{"version":433,"changes":[{"offset":3340,"length":0,"text":" "}],"doc":1,"seq":850,"ms":20113551,"op":"edit"}
+{"version":434,"changes":[{"offset":3341,"length":0,"text":"_"}],"doc":1,"seq":851,"ms":20114120,"op":"edit"}
+{"version":435,"changes":[{"offset":3342,"length":0,"text":"W"}],"doc":1,"seq":852,"ms":20114933,"op":"edit"}
+{"version":436,"changes":[{"offset":3343,"length":0,"text":"I"}],"doc":1,"seq":853,"ms":20115105,"op":"edit"}
+{"version":437,"changes":[{"offset":3344,"length":0,"text":"N"}],"doc":1,"seq":854,"ms":20115285,"op":"edit"}
+{"version":438,"changes":[{"offset":3345,"length":0,"text":"3"}],"doc":1,"seq":855,"ms":20115724,"op":"edit"}
+{"version":439,"changes":[{"offset":3346,"length":0,"text":"2"}],"doc":1,"seq":856,"ms":20115852,"op":"edit"}
+{"doc":1,"seq":857,"ms":20116864,"op":"save"}
+{"version":440,"changes":[{"offset":3347,"length":0,"text":"\n        "}],"doc":1,"seq":858,"ms":20118614,"op":"edit"}
+{"version":441,"changes":[{"offset":3356,"length":0,"text":"\n        "},{"offset":3348,"length":8,"text":""}],"doc":1,"seq":859,"ms":20119007,"op":"edit"}
+{"version":442,"changes":[{"offset":3357,"length":0,"text":"#"}],"doc":1,"seq":860,"ms":20119869,"op":"edit"}
+{"version":443,"changes":[{"offset":3358,"length":0,"text":"e"}],"doc":1,"seq":861,"ms":20120801,"op":"edit"}
+{"version":444,"changes":[{"offset":3359,"length":0,"text":"n"}],"doc":1,"seq":862,"ms":20120978,"op":"edit"}
+{"version":445,"changes":[{"offset":3360,"length":0,"text":"d"}],"doc":1,"seq":863,"ms":20121168,"op":"edit"}
+{"doc":1,"seq":864,"ms":20122179,"op":"save"}
+{"version":446,"changes":[{"offset":3358,"length":3,"text":"endif"}],"doc":1,"seq":865,"ms":20122770,"op":"edit"}
+{"doc":1,"seq":866,"ms":20123782,"op":"save"}
+{"version":447,"changes":[{"offset":3348,"length":0,"text":"        "}],"doc":1,"seq":867,"ms":20125099,"op":"edit"}
+{"doc":1,"seq":868,"ms":20126110,"op":"save"}
+{"version":448,"changes":[{"offset":3356,"length":0,"text":"    "}],"doc":1,"seq":869,"ms":20126346,"op":"edit"}
+{"version":449,"changes":[{"offset":3360,"length":0,"text":"w"}],"doc":1,"seq":870,"ms":20127074,"op":"edit"}
+{"version":450,"changes":[{"offset":3361,"length":0,"text":"s"}],"doc":1,"seq":871,"ms":20127421,"op":"edit"}
+{"version":451,"changes":[{"offset":3362,"length":0,"text":"a"}],"doc":1,"seq":872,"ms":20127585,"op":"edit"}
+{"doc":1,"seq":873,"ms":20128597,"op":"save"}
+{"version":452,"changes":[{"offset":3362,"length":1,"text":""}],"doc":1,"seq":874,"ms":20133650,"op":"edit"}
+{"version":453,"changes":[{"offset":3361,"length":1,"text":""}],"doc":1,"seq":875,"ms":20133802,"op":"edit"}
+{"doc":1,"seq":876,"ms":20134815,"op":"save"}
+{"version":454,"changes":[{"offset":3360,"length":1,"text":""}],"doc":1,"seq":877,"ms":20135282,"op":"edit"}
+{"doc":1,"seq":878,"ms":20136292,"op":"save"}
+{"version":455,"changes":[{"offset":3360,"length":0,"text":"W"}],"doc":1,"seq":879,"ms":20136960,"op":"edit"}
+{"version":456,"changes":[{"offset":3361,"length":0,"text":"A"}],"doc":1,"seq":880,"ms":20137149,"op":"edit"}
+{"version":457,"changes":[{"offset":3362,"length":0,"text":"S"}],"doc":1,"seq":881,"ms":20137303,"op":"edit"}
+{"version":458,"changes":[{"offset":3362,"length":1,"text":""}],"doc":1,"seq":882,"ms":20137771,"op":"edit"}
+{"version":459,"changes":[{"offset":3361,"length":1,"text":""}],"doc":1,"seq":883,"ms":20137932,"op":"edit"}
+{"version":460,"changes":[{"offset":3361,"length":0,"text":"S"}],"doc":1,"seq":884,"ms":20138016,"op":"edit"}
+{"version":461,"changes":[{"offset":3362,"length":0,"text":"A"}],"doc":1,"seq":885,"ms":20138112,"op":"edit"}
+{"version":462,"changes":[{"offset":3363,"length":0,"text":"C"}],"doc":1,"seq":886,"ms":20138683,"op":"edit"}
+{"version":463,"changes":[{"offset":3364,"length":0,"text":"L"}],"doc":1,"seq":887,"ms":20138969,"op":"edit"}
+{"version":464,"changes":[{"offset":3364,"length":1,"text":""}],"doc":1,"seq":888,"ms":20139672,"op":"edit"}
+{"doc":1,"seq":889,"ms":20140686,"op":"save"}
+{"version":465,"changes":[{"offset":3364,"length":0,"text":"l"}],"doc":1,"seq":890,"ms":20140816,"op":"edit"}
+{"version":466,"changes":[{"offset":3365,"length":0,"text":"e"}],"doc":1,"seq":891,"ms":20140952,"op":"edit"}
+{"version":467,"changes":[{"offset":3366,"length":0,"text":"a"}],"doc":1,"seq":892,"ms":20141134,"op":"edit"}
+{"version":468,"changes":[{"offset":3367,"length":0,"text":"n"}],"doc":1,"seq":893,"ms":20141306,"op":"edit"}
+{"version":469,"changes":[{"offset":3368,"length":0,"text":"u"}],"doc":1,"seq":894,"ms":20142283,"op":"edit"}
+{"version":470,"changes":[{"offset":3369,"length":0,"text":"p"}],"doc":1,"seq":895,"ms":20142538,"op":"edit"}
+{"version":471,"changes":[{"offset":3370,"length":0,"text":"()"}],"doc":1,"seq":896,"ms":20143036,"op":"edit"}
+{"version":472,"changes":[{"offset":3371,"length":1,"text":")"}],"doc":1,"seq":897,"ms":20143108,"op":"edit"}
+{"version":473,"changes":[{"offset":3372,"length":0,"text":";"}],"doc":1,"seq":898,"ms":20144061,"op":"edit"}
