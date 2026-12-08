@@ -1778,3 +1778,9 @@
 {"doc":1,"seq":1777,"ms":6065115,"op":"save"}
 {"version":1459,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2634,"length":53,"text":"if( inet_pton(AF_INET, ip.c_str(), &serverAddr.sin_addr) <= 0){\n\n        std::cout<<\"invalid IP address\"<<std::endl;\n        closesocket(Server_listenSocket);\n\n        #ifdef _WIN32\n            WSACleanup();\n        #endif\n\n        return 1;\n    }"}],"doc":1,"seq":1778,"ms":19252419,"op":"edit"}
 {"doc":1,"seq":1779,"ms":19253431,"op":"save"}
+{"version":1460,"changes":[{"offset":2771,"length":19,"text":"c"}],"doc":1,"seq":1780,"ms":19265623,"op":"edit"}
+{"version":1461,"changes":[{"offset":2772,"length":0,"text":"l"}],"doc":1,"seq":1781,"ms":19265810,"op":"edit"}
+{"version":1462,"changes":[{"offset":2773,"length":0,"text":"i"}],"doc":1,"seq":1782,"ms":19266029,"op":"edit"}
+{"version":1463,"changes":[{"offset":2774,"length":0,"text":"e"}],"doc":1,"seq":1783,"ms":19266573,"op":"edit"}
+{"version":1464,"changes":[{"offset":2771,"length":4,"text":"clientSocket"}],"doc":1,"seq":1784,"ms":19267309,"op":"edit"}
+{"doc":1,"seq":1785,"ms":19268320,"op":"save"}
