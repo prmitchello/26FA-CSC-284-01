@@ -1078,3 +1078,55 @@
 {"version":505,"changes":[{"offset":396,"length":1,"text":""}],"doc":1,"seq":1077,"ms":20702844,"op":"edit"}
 {"version":506,"changes":[{"offset":395,"length":1,"text":""}],"doc":1,"seq":1078,"ms":20703282,"op":"edit"}
 {"doc":1,"seq":1079,"ms":20704289,"op":"save"}
+{"executionId":"73041a8f-d17b-41c9-bae8-7dbee3f0c8ec","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                           \r \r","doc":2,"seq":1080,"ms":20749007,"op":"terminal.output"}
+{"executionId":"73041a8f-d17b-41c9-bae8-7dbee3f0c8ec","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"exitCode":130,"doc":2,"seq":1081,"ms":20749007,"op":"terminal.end"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"doc":2,"seq":1082,"ms":20749144,"op":"terminal.start"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\u001b]633;C\u0007","doc":2,"seq":1083,"ms":20749196,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Server listening on 127.0.0.1:54000\r\n","doc":2,"seq":1084,"ms":20749264,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"h","doc":2,"seq":1085,"ms":20754656,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"i","doc":2,"seq":1086,"ms":20755014,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\r\n","doc":2,"seq":1087,"ms":20755326,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","commandLine":"nc 127.0.0.1 54000","confidence":2,"doc":2,"seq":1088,"ms":20757729,"op":"terminal.start"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"\u001b]633;C\u0007","doc":2,"seq":1089,"ms":20757780,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Client connected from 127.0.0.1:58555\r\n","doc":2,"seq":1090,"ms":20757781,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"h","doc":2,"seq":1091,"ms":20759600,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"i","doc":2,"seq":1092,"ms":20759713,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"\r\n","doc":2,"seq":1093,"ms":20760000,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: hi\r\n\r\n","doc":2,"seq":1094,"ms":20760001,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"c","doc":2,"seq":1095,"ms":20762444,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"l","doc":2,"seq":1096,"ms":20762837,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"i","doc":2,"seq":1097,"ms":20763019,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"e","doc":2,"seq":1098,"ms":20763150,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"n","doc":2,"seq":1099,"ms":20763212,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"t","doc":2,"seq":1100,"ms":20763339,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":" ","doc":2,"seq":1101,"ms":20763988,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"1","doc":2,"seq":1102,"ms":20764100,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"\r\n","doc":2,"seq":1103,"ms":20764294,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: client 1\r\n\r\n","doc":2,"seq":1104,"ms":20764294,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","commandLine":"nc 127.0.0.1 54000","confidence":2,"doc":2,"seq":1105,"ms":20766291,"op":"terminal.start"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"\u001b]633;C\u0007","doc":2,"seq":1106,"ms":20766342,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Client connected from 127.0.0.1:58567\r\n","doc":2,"seq":1107,"ms":20766343,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"h","doc":2,"seq":1108,"ms":20769300,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"e","doc":2,"seq":1109,"ms":20769621,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"l","doc":2,"seq":1110,"ms":20769798,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"l","doc":2,"seq":1111,"ms":20769931,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"o","doc":2,"seq":1112,"ms":20770091,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"\r\n","doc":2,"seq":1113,"ms":20770375,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client: hello\r\n\r\n","doc":2,"seq":1114,"ms":20770376,"op":"terminal.output"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"hello\r\n","doc":2,"seq":1115,"ms":20770377,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                           \r \r","doc":2,"seq":1116,"ms":20772560,"op":"terminal.output"}
+{"executionId":"6312f03f-c6c6-4b2e-ad08-82782765a3d3","terminalId":"7dd9057b-71cd-4e71-b0b7-21e18425127f","commandLine":"nc 127.0.0.1 54000","confidence":2,"exitCode":130,"doc":2,"seq":1117,"ms":20772560,"op":"terminal.end"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"client disconnected\r\n","doc":2,"seq":1118,"ms":20772613,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out\r\n","doc":2,"seq":1119,"ms":20791628,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"h","doc":2,"seq":1120,"ms":20795683,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"e","doc":2,"seq":1121,"ms":20795767,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"y","doc":2,"seq":1122,"ms":20795933,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\r\n","doc":2,"seq":1123,"ms":20796279,"op":"terminal.output"}
+{"executionId":"4258237d-4d52-4406-822a-8e9975fcc0b7","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"exitCode":null,"doc":2,"seq":1124,"ms":20803547,"op":"terminal.end"}
+{"executionId":"ccf087d2-e8c5-4d3a-8b91-a13dcdd6e321","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"doc":2,"seq":1125,"ms":20803547,"op":"terminal.start"}
+{"executionId":"ccf087d2-e8c5-4d3a-8b91-a13dcdd6e321","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                           \r \r","doc":2,"seq":1126,"ms":20803548,"op":"terminal.output"}
+{"executionId":"ccf087d2-e8c5-4d3a-8b91-a13dcdd6e321","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"exitCode":130,"doc":2,"seq":1127,"ms":20803548,"op":"terminal.end"}
+{"executionId":"74cbd9c5-b6b5-409d-a0a7-c0d2408600ad","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","commandLine":"nc 127.0.0.1 54000","confidence":2,"exitCode":null,"doc":2,"seq":1128,"ms":20803549,"op":"terminal.end"}
+{"executionId":"b54e19fc-46dd-4eec-b659-b285467ee042","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","commandLine":"","confidence":2,"doc":2,"seq":1129,"ms":20803549,"op":"terminal.start"}
+{"executionId":"b54e19fc-46dd-4eec-b659-b285467ee042","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","data":"\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                           \r \r","doc":2,"seq":1130,"ms":20803549,"op":"terminal.output"}
+{"executionId":"b54e19fc-46dd-4eec-b659-b285467ee042","terminalId":"4bb26206-f04e-4051-b9c7-0bdfc52d6c4a","commandLine":"","confidence":2,"exitCode":0,"doc":2,"seq":1131,"ms":20803549,"op":"terminal.end"}
