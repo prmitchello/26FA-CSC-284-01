@@ -1071,3 +1071,10 @@
 {"executionId":"c2c51730-5fa8-450d-a384-132af63c4066","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\u001b]633;C\u0007","doc":2,"seq":1070,"ms":20680173,"op":"terminal.output"}
 {"executionId":"c2c51730-5fa8-450d-a384-132af63c4066","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                           \r \r","doc":2,"seq":1071,"ms":20680479,"op":"terminal.output"}
 {"executionId":"c2c51730-5fa8-450d-a384-132af63c4066","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"g++ -std=c++20 -Wall -Wextra -pthread Server_Starter.cpp -o server","confidence":2,"exitCode":0,"doc":2,"seq":1072,"ms":20680479,"op":"terminal.end"}
+{"executionId":"73041a8f-d17b-41c9-bae8-7dbee3f0c8ec","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","commandLine":"/Users/mitchello/Downloads/26FA-CSC-284-01/.vscode/build/Server_Starter.out","confidence":2,"doc":2,"seq":1073,"ms":20695180,"op":"terminal.start"}
+{"executionId":"73041a8f-d17b-41c9-bae8-7dbee3f0c8ec","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"\u001b]633;C\u0007","doc":2,"seq":1074,"ms":20695232,"op":"terminal.output"}
+{"executionId":"73041a8f-d17b-41c9-bae8-7dbee3f0c8ec","terminalId":"5a5757fb-088b-4b1e-a8ce-75abc31c297f","data":"Server listening on 127.0.0.1:54000\r\n","doc":2,"seq":1075,"ms":20695363,"op":"terminal.output"}
+{"version":504,"changes":[{"offset":396,"length":22,"text":""}],"doc":1,"seq":1076,"ms":20702037,"op":"edit"}
+{"version":505,"changes":[{"offset":396,"length":1,"text":""}],"doc":1,"seq":1077,"ms":20702844,"op":"edit"}
+{"version":506,"changes":[{"offset":395,"length":1,"text":""}],"doc":1,"seq":1078,"ms":20703282,"op":"edit"}
+{"doc":1,"seq":1079,"ms":20704289,"op":"save"}
