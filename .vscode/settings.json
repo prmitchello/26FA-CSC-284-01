@@ -10,7 +10,7 @@
     "**/.vscode/build": true
   },
   "files.autoSave": "afterDelay",
-  "workbench.colorTheme": "Light Modern",
+  "workbench.colorTheme": "Dark 2026",
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.enablePersistentSessions": false,
   "debug.onTaskErrors": "showErrors",
