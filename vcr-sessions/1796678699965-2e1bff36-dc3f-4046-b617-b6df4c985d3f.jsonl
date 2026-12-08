@@ -80,3 +80,25 @@
 {"executionId":"f5648068-442e-465c-b423-a2d3fc87bb1c","doc":2,"seq":79,"ms":20791519,"op":"task.end"}
 {"executionId":"4747cc0d-7c95-4f8d-8017-ed78dacece1b","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":80,"ms":20791524,"op":"debug.start"}
 {"executionId":"4747cc0d-7c95-4f8d-8017-ed78dacece1b","doc":2,"seq":81,"ms":20799949,"op":"debug.end"}
+{"executionId":"ab876b6e-c095-466f-9280-070d17833d9a","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":82,"ms":21239384,"op":"task.start"}
+{"executionId":"ab876b6e-c095-466f-9280-070d17833d9a","processId":-1,"doc":2,"seq":83,"ms":21239395,"op":"task.processStart"}
+{"executionId":"ab876b6e-c095-466f-9280-070d17833d9a","exitCode":0,"doc":2,"seq":84,"ms":21239998,"op":"task.processEnd"}
+{"executionId":"ab876b6e-c095-466f-9280-070d17833d9a","doc":2,"seq":85,"ms":21240000,"op":"task.end"}
+{"executionId":"cc3ee9cc-4272-48d0-8116-057516ce0324","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":86,"ms":21240004,"op":"debug.start"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out","doc":14,"seq":87,"ms":21240071,"op":"fs.create"}
+{"executionId":"cc3ee9cc-4272-48d0-8116-057516ce0324","doc":2,"seq":88,"ms":21240343,"op":"debug.end"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM","doc":15,"seq":89,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents","doc":16,"seq":90,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Info.plist","doc":17,"seq":91,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources","doc":18,"seq":92,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources/DWARF","doc":19,"seq":93,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources/DWARF/Client_Starter.out","doc":20,"seq":94,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources/Relocations","doc":21,"seq":95,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources/Relocations/aarch64","doc":22,"seq":96,"ms":21240574,"op":"fs.create"}
+{"source":"watcher","path":".vscode/build/Client_Starter.out.dSYM/Contents/Resources/Relocations/aarch64/Client_Starter.out.yml","doc":23,"seq":97,"ms":21240574,"op":"fs.create"}
+{"executionId":"010a3ff5-afe9-4f89-8a68-bc5c917f6558","name":"C/C++: g++-16 build active file","type":"cppbuild","doc":2,"seq":98,"ms":21245655,"op":"task.start"}
+{"executionId":"010a3ff5-afe9-4f89-8a68-bc5c917f6558","processId":-1,"doc":2,"seq":99,"ms":21245658,"op":"task.processStart"}
+{"executionId":"010a3ff5-afe9-4f89-8a68-bc5c917f6558","exitCode":0,"doc":2,"seq":100,"ms":21246154,"op":"task.processEnd"}
+{"executionId":"010a3ff5-afe9-4f89-8a68-bc5c917f6558","doc":2,"seq":101,"ms":21246154,"op":"task.end"}
+{"executionId":"d3eb6e6c-2072-4f33-848e-8832e35ad7f9","name":"C/C++: g++-16 build and debug active file","type":"cppdbg","noDebug":true,"doc":2,"seq":102,"ms":21246157,"op":"debug.start"}
+{"executionId":"d3eb6e6c-2072-4f33-848e-8832e35ad7f9","doc":2,"seq":103,"ms":21268810,"op":"debug.end"}
