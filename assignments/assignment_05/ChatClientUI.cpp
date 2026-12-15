@@ -65,7 +65,6 @@ int main(){
         switch(typingInput){
 
 
-
             case KEY_UP:{
 
                 //change the highlight amount base on the current cursor position
