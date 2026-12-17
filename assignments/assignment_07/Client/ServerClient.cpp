@@ -2,6 +2,7 @@
 
 
 ServerClient::ServerClient(int argc, char* argv[]){
+    connected = false;
     initializeConnection(argc,argv);
 }
 ServerClient::~ServerClient(){
@@ -10,30 +11,33 @@ ServerClient::~ServerClient(){
 void ServerClient::receiveMessages(){
 
     char buffer[4096];
+    std::string pendingMessage;
 
-
-    while(true){
+    while(connected){
 
         int bytesReceived = recv(clientSocket, buffer, sizeof(buffer), 0);
 
-        if(bytesReceived > 0){
-
-            std::lock_guard<std::mutex> lock(outputMutex);
-            std::string message(buffer, bytesReceived);
-            std::cout<< message<<std::endl;
-
-        }else if(bytesReceived == 0){
-
-            std::lock_guard<std::mutex> lock(outputMutex);
-            std::cout<<"server disconnected"<<std::endl;
+        if(bytesReceived <= 0){
             break;
+        }
 
-        }else{
+        pendingMessage.append(buffer,bytesReceived);
 
-            std::lock_guard<std::mutex> lock(outputMutex);
-            std::cout<<"error on receiving message"<<std::endl;
-            break;
 
+        size_t position;
+
+        //Pull out every complete message
+        while( (position = pendingMessage.find("\n")) != std::string::npos ){
+
+            std::string message = pendingMessage.substr(0, position);
+            pendingMessage.erase(0, position + 1);
+
+
+            {
+                //adding the message to the queue FIFO
+                std::lock_guard<std::mutex> lock(messageMutex);
+                incomingMessages.push(message);
+            }
         }
 
     }
@@ -41,30 +45,59 @@ void ServerClient::receiveMessages(){
     //Set connected to false when the server disconnects or recv() fails.
     connected =false;
 }
-void ServerClient::sendMessages(std::string message){
+bool ServerClient::sendMessages(std::string message){
 
-    std::string outgoing = message +"\n";
+    if(!connected){
+        return false;
+    }
 
-    std::lock_guard<std::mutex> lock(messageMutex);
+    std::string outgoing = message + "\n";
 
-    sizet totalCharSent=0;
+    std::lock_guard<std::mutex> lock(sendMutex);
+
+    size_t totalCharSent=0;
 
     while(totalCharSent < outgoing.size()){
-        int bytesSent = send(clientSocket, outgoing..c_str(), totalCharSent,static_cast<int>(outgoing.size()-totalCharSent), 0);
+        int bytesSent = send(clientSocket, outgoing.c_str() + totalCharSent, static_cast<int>(outgoing.size()-totalCharSent), 0);
 
         if(bytesSent <=0 ){
+            connected =false;
             return false;
         }
 
-        totalCharSent += outgoing;
+        totalCharSent += static_cast<size_t>(bytesSent);
     }
     return true;
+
 }
 void ServerClient::disconnect(){
+    connected = false;
 
+    // Shut down the connection so a receiver blocked in recv() can wake up.
+
+    #ifdef _WIN32
+        //Windows:
+        shutdown(clientSocket, SD_BOTH);
+
+    #else
+        //macOS/Linux:
+        shutdown(clientSocket, SHUT_RDWR);
+    #endif
+
+    // Then join the receiving thread:
+    if(receiver.joinable()){
+        receiver.join();
+    }
+
+    // Finally close the socket and call WSACleanup() on Windows.
+    closesocket(clientSocket);
+
+    #ifdef _WIN32
+        WSACleanup();
+    #endif
 }
 
-void ServerClient::initializeConnection(int argc, char* argv[]){
+bool ServerClient::initializeConnection(int argc, char* argv[]){
 
     // Support these command-line forms:
     //   ./client
@@ -80,7 +113,7 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
     if(argc > 3){
 
         std::cout<<"the correct usage is ./client <ip> <port>"<<std::endl;
-        return 1;
+        return false;
 
     }
     if(argc >= 2){
@@ -92,7 +125,7 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
         if(!parsePort(argv[2], port)){
 
             std::cout<<"invalid port"<<std::endl;
-            return 1;
+            return false;
         }
     }
 
@@ -101,12 +134,12 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
         WSADATA data;
         if (WSAStartup(MAKEWORD(2, 2), &data) != 0){
             std::cerr << "WSAStartup failed\n";
-            return 1;
+            return false;
         }
     #endif
 
 
-    Socket clientSocket = socket(AF_INET, SOCK_STREAM, 0);
+    clientSocket = socket(AF_INET, SOCK_STREAM, 0);
 
     if (clientSocket == INVALID_SOCKET_VALUE){
 
@@ -116,7 +149,7 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     sockaddr_in serverAddr{};
@@ -133,7 +166,7 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     //try and connect the client socket to the server
@@ -146,16 +179,17 @@ void ServerClient::initializeConnection(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     std::cout << "Connected to " << ip << ':' << port << '\n';
-    std::cout << "Type messages. Enter 'quit' to exit.\n";
+    connected = true;
 
 
     // Start a receiving thread AFTER the connection succeeds.
-    std::thread receiver(ServerClient::receiveMessages, clientSocket);
+    receiver = std::thread(&ServerClient::receiveMessages, this);
 
+    return true;
 }
 
 // Parse the optional port argument.
@@ -176,4 +210,25 @@ bool ServerClient::parsePort(const char *text, unsigned short &port){
     }
 
     return false;
+}
+bool ServerClient::isConnected(){
+    return connected;
+}
+
+std::vector<std::string> ServerClient::getListofMessages(){
+
+    std::vector<std::string> messages;
+
+    std::lock_guard<std::mutex> lock(messageMutex);
+
+    //copy over the messages in the queue to a vector
+    while(!incomingMessages.empty()){
+
+        //the front of the contains the oldest messages
+        messages.push_back(incomingMessages.front());
+
+        incomingMessages.pop();
+    }
+
+    return messages;
 }

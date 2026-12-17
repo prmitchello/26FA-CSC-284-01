@@ -1,47 +1,30 @@
 #pragma once
 
-
 #include <iostream>
 #include <thread>
 #include <mutex>
 #include <vector>
 #include <algorithm>
 #include <cstring>
+#include <unordered_map>
+#include <memory>
 
-//#include "User.h"
+#include "Socket.h"
+#include "User.h"
+#include "Room.h"
 
 using namespace std;
-
-/*<-------------------------------------------------------------->*/
-/*<-------------------Pre-processor initiatives------------------>*/
-
-//option to run on windows devices
-#ifdef _WIN32
-    #include <winsock2.h>
-    #include <ws2tcpip.h>
-    #pragma comment(lib, "Ws2_32.lib")
-    using Socket = SOCKET;
-    using SocketLength = int;
-    constexpr Socket INVALID_SOCKET_VALUE = INVALID_SOCKET;
-#else
-    //else include packages for macOS/linux systems
-    #include <sys/socket.h>
-    #include <netinet/in.h>
-    #include <arpa/inet.h>
-    #include <unistd.h>
-    #include <csignal>
-    using Socket = int;
-    using SocketLength = socklen_t;
-    constexpr Socket INVALID_SOCKET_VALUE = -1;
-#define closesocket close
-#endif
-
-/*<-------------------------------------------------------------->*/
-
 
 class Server{
 
     private:
+
+        //A list of users on the server, that can be identified by their socket
+        unordered_map<Socket, std::shared_ptr<User>> clients;
+
+        //List of rooms, identified by their names
+        unordered_map<std::string , shared_ptr<Room>> rooms;
+
         Socket serverSocket;
         std::vector<Socket> clients;
         std::mutex clientsMutex;
@@ -62,5 +45,19 @@ class Server{
         void handleClient(Socket clientSocket);
 
         bool parsePort(const char *text, unsigned short &port);
+
+        void assignUsername();
+
+        std::shared_ptr<User> findUser();
+
+        void createRoom(std::string roomName);
+
+        void listRooms(Socket );
+
+        bool joinRoom(Socket user , std::string roonName);
+
+        void sendRoomHistory(Socket user, std::string roomName);
+
+        std::shared_ptr<Room> findRoom(std::string roomName);
 
 };

@@ -17,7 +17,7 @@
 #include "MessageArea.h"
 #include "FriendsWindow.h"
 
-#include "Client/ServerClient.h"
+#include "ServerClient.h"
 
 
 using namespace std;
@@ -26,6 +26,10 @@ using namespace std;
 int main(int argc, char* argv[]){
 
     ServerClient clientServer(argc, argv);
+
+    if(!clientServer.isConnected()){
+        cout<<"Could not connect to the server"<<endl;
+    }
 
     //initialize the screen
     initscr();
@@ -58,11 +62,25 @@ int main(int argc, char* argv[]){
 
     //allow keyboard input in the bottom window
     keypad(ui.getChatWindow(),true);
+    //this alows main to check the server every 100ms
+    wtimeout(ui.getChatWindow(),100);
 
     while (true){
 
+        std::vector<std::string> messages = clientServer.getListofMessages();
+
+        for(string messages : messages){
+            activeChat->textInput(messages);
+            activeChat->drawChat(ui.getMainWindow());
+        }
+
         //we then read the keyboard inputs to do operation with
         int typingInput = wgetch(ui.getChatWindow());
+
+        //user can press escape to exit
+        if(typingInput ==27 ){
+            break;
+        }
 
 
         //depending on certain input we have to do specific tasks, --example enter should send the message
@@ -149,6 +167,8 @@ int main(int argc, char* argv[]){
                 //hitting ENTER only prints is the string is not empty
                 if(!input.empty()){
 
+                    clientServer.sendMessages(input);
+
                     activeChat->textInput("You: "+input);
 
                     activeChat->drawChat(ui.getMainWindow());
@@ -161,7 +181,7 @@ int main(int argc, char* argv[]){
                 //delete enter line and mvoe the cursor to the beginning position, waitting for another typed message
                 wclrtoeol(ui.getChatWindow());
 
-                mvwprintw(ui.getChatWindow(),1,1,"Type > %s");
+                mvwprintw(ui.getChatWindow(),1,1,"Type > %s", input.c_str());
 
                 wrefresh(ui.getChatWindow());
 

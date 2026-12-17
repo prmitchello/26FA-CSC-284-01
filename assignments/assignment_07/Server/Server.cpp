@@ -2,10 +2,13 @@
 
 
 Server::Server(int argc, char* argv[]){
-    initialize( argc,  argv);
-    acceptClients();
-}
 
+    //only accept cleints, if the socket setup is done properly
+    if(initialize( argc,  argv)){
+        acceptClients();
+    }
+
+}
 
 void Server::broadcastMessage(Socket senderSocket, const std::string &message){
 
@@ -19,11 +22,19 @@ void Server::broadcastMessage(Socket senderSocket, const std::string &message){
             continue;
         }
 
-        //  Send the message to every other client
-        int bytesSent = send(client, message.c_str(), static_cast<int>((message.size())), 0);
+        size_t totalSent = 0;
 
-        if (bytesSent < 0){
-            std::cout << "message sent failure"<<std::endl;
+        while(totalSent < message.size()){
+
+            //  Send the message to every other client
+            int bytesSent = send(client, message.c_str() + totalSent, static_cast<int>(message.size() - totalSent), 0);
+
+            if (bytesSent <= 0){
+                std::cout << "message sent failure"<<std::endl;
+                break;
+            }
+
+            totalSent += static_cast<size_t>(bytesSent);
         }
     }
 }
@@ -43,7 +54,7 @@ bool Server::initialize(int argc, char* argv[]){
     if(argc > 3){
 
         std::cout<<"The correct usage: ./server <ip> <port>"<<std::endl;
-        return 1;
+        return false;
     }
     if(argc >= 2){
 
@@ -53,7 +64,7 @@ bool Server::initialize(int argc, char* argv[]){
 
         if(!parsePort(argv[2], port)){
             std::cout<<"invalid port"<<std::endl;
-            return 1;
+            return false;
         }
     }
 
@@ -68,12 +79,12 @@ bool Server::initialize(int argc, char* argv[]){
         WSADATA data;
         if (WSAStartup(MAKEWORD(2, 2), &data) != 0){
             std::cerr << "WSAStartup failed\n";
-            return 1;
+            return false;
         }
     #endif
 
     // Create the listening socket.
-    Socket serverSocket = socket(AF_INET, SOCK_STREAM, 0);
+    serverSocket = socket(AF_INET, SOCK_STREAM, 0);
 
     if (serverSocket == INVALID_SOCKET_VALUE){
 
@@ -83,7 +94,7 @@ bool Server::initialize(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     sockaddr_in serverAddr{};
@@ -103,7 +114,7 @@ bool Server::initialize(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     //try to bind the socket, send error message if unsuccessful
@@ -116,7 +127,7 @@ bool Server::initialize(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
 
     //start listening, send error message if unsuccessful
@@ -129,9 +140,11 @@ bool Server::initialize(int argc, char* argv[]){
             WSACleanup();
         #endif
 
-        return 1;
+        return false;
     }
-        std::cout << "Server listening on " << ip << ':' << port << '\n';
+
+    std::cout << "Server listening on " << ip << ':' << port << '\n';
+
     return true;
 }
 
@@ -210,31 +223,36 @@ void Server::handleClient(Socket clientSocket){
 
     char buffer[4096];
 
+    std::string pendingMessage;
+
     // This function will run in a separate thread for ONE connected client.
     while (true){
 
         // Repeatedly call recv() on the clientSocket
         int bytesReceived = recv(clientSocket, buffer, sizeof(buffer), 0);
 
-        if (bytesReceived > 0){
-
-            std::string message(buffer, bytesReceived);
-
-            std::cout << "client: " << message << std::endl;
-
-            //Display the message on the server.
-            broadcastMessage(clientSocket, message);
-        }
-        else if (bytesReceived == 0){
-
-            std::cout<<"client disconnected"<<std::endl;
-            break;
-
-        }else{
-            std::cout << "error" << std::endl;
-
+        if (bytesReceived <= 0){
             break;
         }
+
+        pendingMessage.append(buffer, bytesReceived);
+
+        size_t position;
+
+        while( (position = pendingMessage.find("\n")) != std::string::npos ){
+
+            //find the sub-string from 0 to pos = "\n"
+            //store it in a string to then braodcast to other clients
+            std::string message = pendingMessage.substr(0, position);
+
+            //erase and reset the pos, so the while loop can continue finding
+            //other sub strings
+            pendingMessage.erase(0, position + 1);
+
+            broadcastMessage(clientSocket, message + "\n");
+
+        }
+
     }
     //socket removal and cleanup
     removeClient(clientSocket);
@@ -258,6 +276,13 @@ bool Server::parsePort(const char *text, unsigned short &port){
     }
 
     return false;
+}
+
+void Server::assignRoom(){
+
+}
+void Server::assignRoom(){
+
 }
 
 

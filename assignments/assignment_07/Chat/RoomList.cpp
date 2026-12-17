@@ -15,14 +15,14 @@ using namespace std;
 
     void RoomList::selectUp(){
 
-                    //if highlight is the top-most topic hitting UP again will send you back to the last, else UP goes up by one
+        //if highlight is the top-most topic hitting UP again will send you back to the last, else UP goes up by one
         highlight = (highlight == 0)? topicList.size() -1: highlight-1;
     }
 
     void RoomList::selectDown(){
 
-                    //if highlight is the lower-most topic pressing DOWN again will send you back to the top, else DOWN goes down by one
-        highlight = (highlight == topicList.size()-1)? 0: highlight+1;
+        //if highlight is the lower-most topic pressing DOWN again will send you back to the top, else DOWN goes down by one
+        highlight = (highlight == (static_cast<int>(topicList.size())-1))? 0: (highlight+1);
 
     }
 
