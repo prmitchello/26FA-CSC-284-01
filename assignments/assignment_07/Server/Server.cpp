@@ -5,6 +5,13 @@ Server::Server(int argc, char* argv[]){
 
     //only accept cleints, if the socket setup is done properly
     if(initialize( argc,  argv)){
+
+        createRoom("Lobby");
+        createRoom("General");
+        createRoom("Sports");
+        createRoom("Programming");
+        createRoom("Music");
+        createRoom("Random");
         acceptClients();
     }
 
@@ -12,30 +19,39 @@ Server::Server(int argc, char* argv[]){
 
 void Server::broadcastMessage(Socket senderSocket, const std::string &message){
 
-    std::lock_guard <std::mutex> lock(clientsMutex);
+    shared_ptr<User> sender = findUser(senderSocket);
+    //if there's no client socket, return
+    if(!sender){
+        return;
+    }
 
-    //Loop through the connected client sockets.
-    for (Socket client : clients){
+    std::string roomName = sender->getCurrentRoom();
 
-        if (client == senderSocket){
-            // Skip senderSocket.
+    shared_ptr<Room> room = findRoom(roomName);
+    //If the chatroom cant be found, return
+    if(!room){
+        return;
+    }
+
+    //attched the user'sname to the begin of the message
+    std::string formatMessage = sender->getName() + ": " + message;
+
+    //adding message to room history
+    room->addMessages(formatMessage);
+
+    std::vector<Socket> members = room->getMembers();
+
+    //for loop to every client thats connect and send them the message
+    for(Socket client : members){
+
+        //don't exclude the sender from seeing their own message
+        //but have a special indication that it it them sending that message
+        if(client == senderSocket){
+            sendToClient(client, "You: "+ message);
             continue;
         }
 
-        size_t totalSent = 0;
-
-        while(totalSent < message.size()){
-
-            //  Send the message to every other client
-            int bytesSent = send(client, message.c_str() + totalSent, static_cast<int>(message.size() - totalSent), 0);
-
-            if (bytesSent <= 0){
-                std::cout << "message sent failure"<<std::endl;
-                break;
-            }
-
-            totalSent += static_cast<size_t>(bytesSent);
-        }
+        sendToClient(client, formatMessage);
     }
 }
 
@@ -45,13 +61,15 @@ bool Server::initialize(int argc, char* argv[]){
     //   ./server
     //   ./server <ip>
     //   ./server <ip> <port>
+    //   ./server <ip> <port> <username>
 
     // Defaults:
     std::string ip = "127.0.0.1";
     unsigned short port = 54000;
+    username="";
 
     //Read argv values and validate the port.
-    if(argc > 3){
+    if(argc > 4){
 
         std::cout<<"The correct usage: ./server <ip> <port>"<<std::endl;
         return false;
@@ -66,6 +84,9 @@ bool Server::initialize(int argc, char* argv[]){
             std::cout<<"invalid port"<<std::endl;
             return false;
         }
+    }
+    if(argc == 4){
+        username =argv[3];
     }
 
     #ifndef _WIN32
@@ -173,12 +194,9 @@ void Server::acceptClients(){
         //Display the client's IP address and port.
         std::cout << "Client connected from "<< clientIp << ':' << ntohs(clientAddr.sin_port) << '\n';
 
-        // Add clientSocket to the shared clients vector.
-        //lock clientsMutex.
-        {
-        std::lock_guard<std::mutex> lock(clientsMutex);
-        clients.push_back(clientSocket);
-        }
+        std::string username = "";
+        assignUsername(clientSocket, username);
+
 
         //Start a new thread to handle this client.
         std::thread worker(&Server::handleClient, this, clientSocket);
@@ -198,22 +216,26 @@ void Server::acceptClients(){
 }
 
 void Server::removeClient(Socket clientSocket){
-    {
-        std::lock_guard <std::mutex> lock(clientsMutex);
+
 
         // Find clientSocket in clients.
-        auto it = std::find(clients.begin(), clients.end(), clientSocket);
+        std::shared_ptr<User> user = findUser(clientSocket);
 
-        if (it != clients.end())
-        {
-            // Remove the socket from the vector.
-            clients.erase(it);
+        if(user){
+
+            //if you exist find the current room and remove user from it
+            shared_ptr<Room> room = findRoom(user->getCurrentRoom());
+
+            if(room){
+                room->removeMember(clientSocket);
+            }
+            {
+                std::lock_guard <std::mutex> lock(clientsMutex);
+                // Remove the socket from the vector.
+                clients.erase(clientSocket);
+            }
         }
-        else
-        {
-            return;
-        }
-    }
+
 
     // Close & clean up the socket.
     closesocket(clientSocket);
@@ -249,7 +271,28 @@ void Server::handleClient(Socket clientSocket){
             //other sub strings
             pendingMessage.erase(0, position + 1);
 
-            broadcastMessage(clientSocket, message + "\n");
+
+            //try and differentiate between regular message and commands
+            if(message.rfind(".JOIN_ROOM ", 0) == 0){
+
+                std::string roomName = message.substr(11);
+
+                if(!joinRoom(clientSocket, roomName)){
+                    sendToClient(clientSocket, "ERROR: room could not be joined\n");
+                }
+
+                //we have e way to exit the program
+            }else if(message == ".EXIT"){
+
+                removeClient(clientSocket);
+                return;
+            }else{
+
+                //send a regular message
+                broadcastMessage(clientSocket, message + "\n");
+            }
+
+
 
         }
 
@@ -278,11 +321,192 @@ bool Server::parsePort(const char *text, unsigned short &port){
     return false;
 }
 
-void Server::assignRoom(){
+bool Server::joinRoom(Socket userSocket, std::string roomName){
+
+    shared_ptr<User> user = findUser(userSocket);
+    //if there's no client socket, return
+    if(!user){
+        return false;
+    }
+
+    shared_ptr<Room> newRoom = findRoom(roomName);
+    //If the chatroom cant be found, return
+    if(!newRoom){
+        return false;
+    }
+
+    std::string old_Room = user->getCurrentRoom();
+
+    if(old_Room == roomName){
+        std::cout<<"already in the room"<<endl;
+        return true;
+    }
+
+    //removing the user from the old room chat
+    shared_ptr<Room> oldRoom = findRoom(old_Room);
+    if(oldRoom){
+        oldRoom->removeMember(userSocket);
+    }
+
+    //add the new user to room
+    newRoom->addMember(userSocket);
+    user->setCurrentRoom(roomName);
+
+    sendToClient(userSocket, "JOINED: "+ roomName + "\n");
+
+
+    //the user gets to see the previous messages sent
+    sendRoomHistory(userSocket, roomName);
+
+
+    return true;
+}
+
+void Server::sendToClient(Socket clientSocket, std::string message){
+    size_t totalSent =0;
+
+    while(totalSent < message.size()){
+        int bytesSent = send(clientSocket, message.c_str() + totalSent, static_cast<int>(message.size()-totalSent), 0);
+
+        if(bytesSent <= 0){
+            std::cout<<"message sending faillure"<<endl;
+            return;
+        }
+
+        totalSent += static_cast<size_t>(bytesSent);
+    }
+}
+
+void Server::sendRoomHistory(Socket userSocket, string roomName){
+
+    shared_ptr<Room> room = findRoom(roomName);
+
+    if(!room){
+        return;
+    }
+
+    std::vector<std::string> history = room->getHistory();
+
+    sendToClient(userSocket, "HISTORY_START\n");
+
+    //go through the room vector storage and share it all with the client
+    for(std::string messages : history){
+        sendToClient(userSocket, messages);
+    }
+
+    sendToClient(userSocket, "HISTORY_END\n");
+}
+
+void Server::assignUsername(Socket userSocket, std::string& username){
+
+    std::string assigned;
+    shared_ptr<User> newUser;
+
+    {
+        std::lock_guard<std::mutex> lock(clientsMutex);
+
+        auto nameTaken = [&](std::string name){
+
+            //loop through the User map-list
+            //if names match then its already taken
+            for( pair<Socket, std::shared_ptr<User>> client : clients){
+
+               //.second refers to the second data type in the map pair
+                if(client.second->getName() == name){
+                    return true;
+                }
+            }
+            return false;
+        };
+
+        if(!username.empty() && !nameTaken(username)){
+            assigned = username;
+        }else{
+            int userNumber = static_cast<int>(clients.size()+1);
+
+
+            assigned = "anon" + std::to_string(userNumber);
+
+            while(nameTaken(assigned)){
+                ++userNumber;
+                assigned = "anon" + std::to_string(userNumber);
+            }
+        }
+
+
+        //register the new user
+        newUser = std::make_shared<User>(userSocket);
+        newUser->setUser(assigned);
+        newUser->setCurrentRoom("Lobby");
+
+        //add user to the map list of existing users
+        clients[userSocket] = newUser;
+
+    }
+
+
+    //add the user to the lobby
+    shared_ptr<Room> room = findRoom("Lobby");
+
+    if(room){
+        room->addMember(userSocket);
+    }
+
+    sendToClient(userSocket, "USERNAME: " + assigned + "\n");
 
 }
-void Server::assignRoom(){
+
+std::shared_ptr<User> Server::findUser(Socket user){
+
+    std::lock_guard<std::mutex> lock(clientsMutex);
+
+    auto it = clients.find(user);
+
+    if(it != clients.end()){
+        return it->second;
+    }
+
+    return nullptr;
+}
+
+std::shared_ptr<Room> Server::findRoom(std::string roomName){
+
+    std::lock_guard<std::mutex> lock(roomMutex);
+
+    auto it = rooms.find(roomName);
+
+    if( it != rooms.end()){
+        return it->second;
+    }
+
+    return nullptr;
+}
+
+void Server::createRoom(std::string roomName){
+
+    //only one room can be create at a time
+    std::lock_guard<std::mutex> lock(roomMutex);
+
+    //we will only create it the roomName cant be found in the map list
+    if(rooms.find(roomName) == rooms.end()){
+        rooms[roomName] = make_shared<Room>(roomName);
+    }
 
 }
 
+std::string Server::getuserName(){
+    return username;
+}
+
+std::string Server::getClientName(Socket userSocket){
+
+    std::shared_ptr<User> user = findUser(userSocket);
+
+    //is findUser return false return an empty string
+    if(!user){
+        return "";
+    }
+
+    return user->getName();
+}
 

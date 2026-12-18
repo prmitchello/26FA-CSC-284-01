@@ -2,7 +2,7 @@
 
 #include <vector>
 #include <string>
-#include <ncurses.h>
+#include <curses.h>
 
 
 using namespace std;
@@ -20,6 +20,8 @@ class MessageArea {
         void textInput( string input );
 
         void drawChat(WINDOW* mainInner);
+
+        void clearMessages();
 
 };
 

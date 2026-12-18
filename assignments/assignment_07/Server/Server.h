@@ -21,13 +21,14 @@ class Server{
 
         //A list of users on the server, that can be identified by their socket
         unordered_map<Socket, std::shared_ptr<User>> clients;
-
         //List of rooms, identified by their names
         unordered_map<std::string , shared_ptr<Room>> rooms;
 
         Socket serverSocket;
-        std::vector<Socket> clients;
         std::mutex clientsMutex;
+        std::mutex roomMutex;
+
+        std::string username;
 
     public:
 
@@ -35,6 +36,8 @@ class Server{
 
 
         void broadcastMessage(Socket senderSocket, const std::string &message);
+
+        void sendToClient(Socket clientSocket, std::string message);
 
         bool initialize(int argc, char* argv[]);
 
@@ -46,18 +49,20 @@ class Server{
 
         bool parsePort(const char *text, unsigned short &port);
 
-        void assignUsername();
+        void assignUsername(Socket userSocket, std::string& username);
 
-        std::shared_ptr<User> findUser();
+        std::shared_ptr<User> findUser(Socket );
 
         void createRoom(std::string roomName);
 
-        void listRooms(Socket );
-
-        bool joinRoom(Socket user , std::string roonName);
+        bool joinRoom(Socket user , std::string roomName);
 
         void sendRoomHistory(Socket user, std::string roomName);
 
         std::shared_ptr<Room> findRoom(std::string roomName);
+
+        std::string getuserName();
+
+        std::string getClientName(Socket userSocket);
 
 };

@@ -1,8 +1,8 @@
-#pragma once;
+#pragma once
 
 #include <mutex>
 #include <string>
-#include "Socket.h"
+#include "Server/Socket.h"
 
 class User{
 
@@ -11,7 +11,7 @@ class User{
         Socket userSocket;
         std::mutex userMutex;
         std::string name;
-        std::string currentRoom;
+        std::string currentRoom = "Lobby";
 
 
     public:

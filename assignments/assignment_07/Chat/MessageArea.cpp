@@ -43,11 +43,15 @@ void MessageArea::drawChat(WINDOW* mainInner){
     //print the chat history starting at appropriate index and the chat grows
     for(int i=displayStart; i< numMessages; i++){
 
-        mvwprintw( mainInner, rowTotal++, 1, messages[i].c_str());
+        mvwprintw( mainInner, rowTotal++, 1,"%s", messages[i].c_str());
 
     }
 
-    wrefresh(mainInner);
+    wnoutrefresh(mainInner);
+}
+
+void MessageArea::clearMessages(){
+    messages.clear();
 }
 
 

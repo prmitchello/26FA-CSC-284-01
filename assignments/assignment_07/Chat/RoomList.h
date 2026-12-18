@@ -2,7 +2,7 @@
 
 #include <vector>
 #include <string>
-#include <ncurses.h>
+#include <curses.h>
 
 
 using namespace std;
@@ -25,5 +25,7 @@ class RoomList {
         int getHighlight();
 
         void drawLeft(WINDOW* );
+
+        std::string getSelectedRoom();
 
 };

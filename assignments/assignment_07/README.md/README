@@ -1,0 +1,37 @@
+How to run the program
+
+Run commands
+
+1. run compile and run the server
+
+g++ -std=c++20 -Wall -Wextra -pthread `
+Server/main.cpp Server/Server.cpp `
+room-user_attributes/User.cpp room-user_attributes/Room.cpp `
+-I. -Iroom-user_attributes -IServer `
+-o chat_server.exe -lws2_32
+
+run ./chat_server
+
+
+2. run and compile the client and curses window together
+
+g++ -std=c++20 -Wall -Wextra -pthread `
+-DNCURSES_STATIC `
+Client/ServerClient.cpp `
+Chat/chatUI.cpp `
+Chat/ChatWindows.cpp `
+Chat/RoomList.cpp `
+Chat/MessageArea.cpp `
+Chat/FriendsWindow.cpp `
+-I. -IClient -IChat `
+-IC:/msys64/ucrt64/include/ncurses `
+-LC:/msys64/ucrt64/lib `
+-lncurses `
+-lws2_32 `
+-o chat_client.exe
+
+run ./chat_client
+
+
+
+

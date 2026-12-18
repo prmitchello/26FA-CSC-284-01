@@ -24,7 +24,7 @@ void ServerClient::receiveMessages(){
         pendingMessage.append(buffer,bytesReceived);
 
 
-        size_t position;
+        std::size_t position;
 
         //Pull out every complete message
         while( (position = pendingMessage.find("\n")) != std::string::npos ){
@@ -32,8 +32,11 @@ void ServerClient::receiveMessages(){
             std::string message = pendingMessage.substr(0, position);
             pendingMessage.erase(0, position + 1);
 
+            if(message.rfind("USERNAME: ", 0) == 0){
 
-            {
+                std::lock_guard<std::mutex> lock(usernameMutex);
+                username = message.substr(10);
+            }else{
                 //adding the message to the queue FIFO
                 std::lock_guard<std::mutex> lock(messageMutex);
                 incomingMessages.push(message);
@@ -55,7 +58,7 @@ bool ServerClient::sendMessages(std::string message){
 
     std::lock_guard<std::mutex> lock(sendMutex);
 
-    size_t totalCharSent=0;
+    std::size_t totalCharSent=0;
 
     while(totalCharSent < outgoing.size()){
         int bytesSent = send(clientSocket, outgoing.c_str() + totalCharSent, static_cast<int>(outgoing.size()-totalCharSent), 0);
@@ -65,7 +68,7 @@ bool ServerClient::sendMessages(std::string message){
             return false;
         }
 
-        totalCharSent += static_cast<size_t>(bytesSent);
+        totalCharSent += static_cast<std::size_t>(bytesSent);
     }
     return true;
 
@@ -231,4 +234,9 @@ std::vector<std::string> ServerClient::getListofMessages(){
     }
 
     return messages;
+}
+
+std::string ServerClient::getUsername(){
+    std::lock_guard<std::mutex> lock(usernameMutex);
+    return username;
 }

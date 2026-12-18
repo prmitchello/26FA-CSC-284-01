@@ -21,7 +21,7 @@ void Room::removeMember(Socket socket){
     std::lock_guard<std::mutex> lock(chatRoomMutex);
     roomMembers.erase(socket);
 }
-std::vector<std::string> Room::getMembers(){
+std::vector<Socket> Room::getMembers(){
     std::lock_guard<std::mutex> lock(chatRoomMutex);
 
     std::vector<Socket> memberList(roomMembers.begin(),roomMembers.end());
@@ -37,20 +37,6 @@ void Room::addMessages(std::string message){
 std::vector<std::string> Room::getHistory(){
     std::lock_guard<std::mutex> lock(chatRoomMutex);
     return roomMessage_History;
-
-}
-void createRooms(std::string roomName){
-
-}
-void joinRooms(){
-
-}
-void listRoom(){
-    for(auto :){
-
-    }
-}
-void Room::exitRoom(){
 
 }
 

@@ -1,15 +1,21 @@
-#pragma once;
+#pragma once
 
 /*<-------------------------------------------------------------->*/
 /*<-------------------Pre-processor initiatives------------------>*/
 
 //option to run on windows devices
 #ifdef _WIN32
+
+    #ifndef WIN32_LEAN_AND_MEAN
+        #define WIN32_LEAN_AND_MEAN
+    #endif
+
     #include <winsock2.h>
     #include <ws2tcpip.h>
-    #pragma comment(lib, "Ws2_32.lib")
+    //#pragma comment(lib, "Ws2_32.lib")
     using Socket = SOCKET;
     using SocketLength = int;
+
     constexpr Socket INVALID_SOCKET_VALUE = INVALID_SOCKET;
 #else
     //else include packages for macOS/linux systems

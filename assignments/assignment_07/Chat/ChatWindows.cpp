@@ -1,8 +1,8 @@
-#include "Windows.h"
+#include "ChatWindows.h"
 
 
     //default constructor to set to null
-    Windows::Windows(){
+    ChatWindows::ChatWindows(){
 
         mainWin=nullptr;
         mainInner=nullptr;
@@ -19,7 +19,7 @@
     }
 
 
-    void Windows::initialize(){
+    void ChatWindows::initialize(){
 
         //COLS/LINES is defined in the curses library and returns the size of the computer screen its running in
         int terminalWidth=COLS;
@@ -70,18 +70,22 @@
         wrefresh(leftWin);
         wrefresh(leftInner);
 
+        //keep the cursor in the message input box
+        wmove(bottomInner,1,8);
+        wrefresh(bottomInner);
+
     }
 
     //getters to acces in the main
-    WINDOW* Windows::getTopicsWindow(){
+    WINDOW* ChatWindows::getTopicsWindow(){
         return leftInner;
     }
-    WINDOW* Windows::getMainWindow(){
+    WINDOW* ChatWindows::getMainWindow(){
         return mainInner;
     }
-    WINDOW* Windows::getChatWindow(){
+    WINDOW* ChatWindows::getChatWindow(){
         return bottomInner;
     }
-    WINDOW* Windows::getFriendsWindow(){
+    WINDOW* ChatWindows::getFriendsWindow(){
         return rightInner;
     }

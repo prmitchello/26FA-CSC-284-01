@@ -8,16 +8,18 @@
 */
 
 #include <iostream>
+#include <vector>
 #include <string>
-#include <ncurses.h>
 
+#include <curses.h>
 //OOP design importing all the window components from outside classes
-#include "Windows.h"
+#include "ChatWindows.h"
 #include "RoomList.h"
 #include "MessageArea.h"
 #include "FriendsWindow.h"
 
 #include "ServerClient.h"
+
 
 
 using namespace std;
@@ -28,14 +30,15 @@ int main(int argc, char* argv[]){
     ServerClient clientServer(argc, argv);
 
     if(!clientServer.isConnected()){
-        cout<<"Could not connect to the server"<<endl;
+        std::cout<<"Could not connect to the server"<<std::endl;
+        return 1;
     }
 
     //initialize the screen
     initscr();
 
     //create the window object and initialize them with the correct window their responsible for
-    Windows ui;
+    ChatWindows ui;
     ui.initialize();
 
     RoomList topics;
@@ -46,6 +49,7 @@ int main(int argc, char* argv[]){
 
     //The list of chat that the user can navigate to
     //each chat stores unique conversation chain
+    MessageArea lobbyChat;
     MessageArea generalChat;
     MessageArea sportChat;
     MessageArea musicChat;
@@ -54,7 +58,7 @@ int main(int argc, char* argv[]){
 
     //when UP or DOWN arraw keys are hit the pointer reference the correct chat
     //we set the general chat as default but that changes as the user see fit
-    MessageArea* activeChat=&generalChat;
+    MessageArea* activeChat=&lobbyChat;
 
 
     string input="";
@@ -69,10 +73,55 @@ int main(int argc, char* argv[]){
 
         std::vector<std::string> messages = clientServer.getListofMessages();
 
-        for(string messages : messages){
-            activeChat->textInput(messages);
-            activeChat->drawChat(ui.getMainWindow());
+        static int currentRoom =0 ;
+
+        for(std::string message : messages){
+
+            if(message.rfind("JOINED: ", 0)==0){
+                std::string roomName = message.substr(8);
+
+                if(roomName == "Lobby") currentRoom = 0;
+                else if(roomName == "General") currentRoom = 1;
+                else if(roomName == "Sports") currentRoom = 2;
+                else if(roomName == "Programming") currentRoom = 3;
+                else if(roomName == "Music") currentRoom = 4;
+                else if(roomName == "Random") currentRoom = 5;
+
+            }else if(message == "HISTORY_START" ){
+
+                //this clear the curses windown before displaying history
+                activeChat->clearMessages();
+
+
+                continue;
+
+            }else if( message == "HISTORY_END" ){
+                //dont print the welcome or join room messages
+                continue;
+            }else{
+
+                std::string username = clientServer.getUsername();
+
+                //find which message contians my username
+                if(message.rfind(username + ": ", 0) == 0){
+
+                    //and replace that length with the word "You:""
+                    message.replace(0, username.length(), "You");
+                }
+
+                switch(currentRoom){
+                    case 0: lobbyChat.textInput(message); break;
+                    case 1: generalChat.textInput(message); break;
+                    case 2: sportChat.textInput(message); break;
+                    case 3: programmingChat.textInput(message); break;
+                    case 4: musicChat.textInput(message); break;
+                    case 5: randomChat.textInput(message); break;
+                }
+            }
+
         }
+
+        activeChat->drawChat(ui.getMainWindow());
 
         //we then read the keyboard inputs to do operation with
         int typingInput = wgetch(ui.getChatWindow());
@@ -87,80 +136,49 @@ int main(int argc, char* argv[]){
         switch(typingInput){
 
 
-            case KEY_UP:{
-
-                //change the highlight amount base on the current cursor position
-                topics.selectUp();
-
-                //the highlight amout correlates to specific chats, and the switch case handles the movement of chat
-                switch(topics.getHighlight()){
-                    case 0:{
-                        activeChat = &generalChat;
-                        break;
-                    }
-                    case 1:{
-                        activeChat = &sportChat;
-                        break;
-                    }
-                    case 2:{
-                        activeChat = &programmingChat;
-                        break;
-                    }
-                    case 3:{
-                        activeChat = &musicChat;
-                        break;
-                    }
-                    case 4:{
-                        activeChat = &randomChat;
-                        break;
-                    }
-                }
-
-                //draw and update the room that was selected
-                topics.drawLeft(ui.getTopicsWindow());
-                //point to the referenced chat
-                activeChat->drawChat(ui.getMainWindow());
-
-                break;
-            }
+            case KEY_UP:
             case KEY_DOWN:{
 
-                //change the highlight amount base on the current cursor position
-                topics.selectDown();
+                if(typingInput == KEY_DOWN){
+
+                    //change the highlight amount base on the current cursor position
+                    topics.selectDown();
+                }else{
+
+                    //change the highlight amount base on the current cursor position
+                    topics.selectUp();
+                }
+
+
 
                 //the highlight amout correlates to specific chats, and the switch case handles the movement of chat
                 switch(topics.getHighlight()){
-                    case 0:{
-                        activeChat = &generalChat;
-                        break;
-                    }
-                    case 1:{
-                        activeChat = &sportChat;
-                        break;
-                    }
-                    case 2:{
-                        activeChat = &programmingChat;
-                        break;
-                    }
-                    case 3:{
-                        activeChat = &musicChat;
-                        break;
-                    }
-                    case 4:{
-                        activeChat = &randomChat;
-                        break;
-                    }
+
+                    case 0: activeChat = &lobbyChat; break;
+                    case 1: activeChat = &generalChat; break;
+                    case 2: activeChat = &sportChat; break;
+                    case 3: activeChat = &programmingChat; break;
+                    case 4: activeChat = &musicChat; break;
+                    case 5: activeChat = &randomChat; break;
                 }
+
+
+                //join the selected room
+                std::string roomName = topics.getSelectedRoom();
+
+                clientServer.sendMessages(".JOIN_ROOM " + roomName);
 
                 //draw and update the room that was selected
                 topics.drawLeft(ui.getTopicsWindow());
                 //point to the referenced chat
                 activeChat->drawChat(ui.getMainWindow());
 
+                //keep the cursor in the message input box
+                wmove(ui.getChatWindow(),1,8);
+                wrefresh(ui.getChatWindow());
 
                 break;
             }
-
             case KEY_ENTER:
             case '\n':{
 
@@ -168,11 +186,7 @@ int main(int argc, char* argv[]){
                 if(!input.empty()){
 
                     clientServer.sendMessages(input);
-
-                    activeChat->textInput("You: "+input);
-
                     activeChat->drawChat(ui.getMainWindow());
-
                 }
 
                 //once entered the clear the current string-building cursor, not the chat history vector
@@ -202,7 +216,7 @@ int main(int argc, char* argv[]){
                 wmove(ui.getChatWindow(),1,2);
 
                 //re-print the string and refresh the window to have it displayed
-                mvwprintw(ui.getChatWindow(),1,1,"type > %s", input.c_str());
+                mvwprintw(ui.getChatWindow(),1,1,"Type > %s", input.c_str());
                 wrefresh(ui.getChatWindow());
 
                 break;
@@ -227,6 +241,9 @@ int main(int argc, char* argv[]){
 
 
         }
+        //keep the cursor in the message input box
+        wmove(ui.getChatWindow(),1 , 8 + static_cast<int>(input.length()));
+        wrefresh(ui.getChatWindow());
     }
 
     clientServer.disconnect();

@@ -1,8 +1,8 @@
 #pragma once
 
-#include <ncurses.h>
+#include <curses.h>
 
-class Windows {
+class ChatWindows {
 
     private:
 
@@ -20,7 +20,7 @@ class Windows {
 
 public:
 
-        Windows();
+        ChatWindows();
 
         void initialize();
 

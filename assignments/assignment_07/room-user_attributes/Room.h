@@ -1,10 +1,11 @@
-#pragma once;
+#pragma once
 
 #include <vector>
 #include <mutex>
+#include <string>
 #include <set>
 
-#include "Socket.h"
+#include "Server/Socket.h"
 
 class Room{
 
@@ -21,9 +22,7 @@ class Room{
         std::string getRoomName();
         void removeMember(Socket );
         void addMember(Socket );
-        std::vector<std::string> getMembers();
+        std::vector<Socket> getMembers();
         void addMessages(std::string message);
         std::vector<std::string> getHistory();
-        void exitRoom();
-
 };

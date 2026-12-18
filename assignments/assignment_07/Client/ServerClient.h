@@ -1,13 +1,15 @@
 #pragma once
 
+#include <iostream>
 #include <string>
 #include <mutex>
 #include <atomic>
 #include <cstring>
 #include <queue>
+#include <thread>
 #include <vector>
 
-#include "Socket.h"
+#include "Server/Socket.h"
 
 class ServerClient{
 
@@ -17,7 +19,9 @@ class ServerClient{
         std::atomic<bool> connected;
         std::mutex messageMutex;
         std::mutex sendMutex;
+        std::mutex usernameMutex;
         std::queue<std::string> incomingMessages;
+        std::string username;
 
     public:
         ServerClient(int argc, char* argv[]);
@@ -29,5 +33,6 @@ class ServerClient{
         bool parsePort(const char *text, unsigned short &port);
         bool isConnected();
         std::vector<std::string> getListofMessages();
+        std::string getUsername();
 
 };
